@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://down1982.github.io/phobia-safe-gaming-hub/spec/rule-pack.schema.json",
+  "title": "Phobia-Safe Gaming Hub Rule Pack v2",
+  "description": "Standardized engine-extensible rule pack schema isolating internal game matching tokens from public docs, UI, and source code.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "gameId",
+    "gameTitleEn",
+    "gameTitleZh",
+    "engine",
+    "categoryCode",
+    "packVersion",
+    "verificationStatus",
+    "verifiedBy",
+    "coreEntityIds",
+    "extendedEntityIds",
+    "themedEntityIds",
+    "assetNameTokens",
+    "extendedAssetNameTokens",
+    "textureNameTokens",
+    "textKeys",
+    "dialoguePortraitIds"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 2
+    },
+    "gameId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "gameTitleEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gameTitleZh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine": {
+      "type": "string",
+      "enum": [
+        "unity-mono-bepinex5",
+        "unity-il2cpp-bepinex6",
+        "unreal-ue4ss",
+        "godot"
+      ]
+    },
+    "categoryCode": {
+      "type": "string",
+      "pattern": "^Category-[A-Z]{2}[0-9]{2}$"
+    },
+    "packVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "verificationStatus": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "community-tested",
+        "draft"
+      ]
+    },
+    "verifiedBy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "coreEntityIds": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "extendedEntityIds": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "themedEntityIds": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "assetNameTokens": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "extendedAssetNameTokens": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "textureNameTokens": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "textKeys": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "dialoguePortraitIds": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "gameSpecific": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

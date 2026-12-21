@@ -1,0 +1,8 @@
+<Project>
+  <!-- Copy this file to Directory.Build.props.user and point GameDir to a local Unity Mono BepInEx 5 game. -->
+  <PropertyGroup>
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\For The King</GameDir>
+    <ManagedDir>$(GameDir)\FTK_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(GameDir)\BepInEx\core</BepInExCoreDir>
+  </PropertyGroup>
+</Project>

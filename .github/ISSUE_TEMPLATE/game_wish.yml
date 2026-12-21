@@ -1,0 +1,42 @@
+name: Game Wish / 匿名零接触许愿
+description: Request protection for a game using abstract category codes only / 仅使用抽象类别编号提交游戏无障碍许愿
+labels: ["wish", "zero-contact"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Zero-Contact Notice / 零接触提示**: You do **not** need to name, link, or describe any triggering entity. Simply pick an abstract category code below.
+  - type: input
+    id: game
+    attributes:
+      label: Game Title / 游戏名称
+      placeholder: e.g., Example Indie RPG
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Game Engine (if known) / 游戏引擎（选填）
+      options:
+        - Unknown / Not Sure
+        - Unity Mono (BepInEx 5)
+        - Unity IL2CPP (BepInEx 6)
+        - Unreal Engine (UE4SS)
+        - Godot
+  - type: dropdown
+    id: category
+    attributes:
+      label: Abstract Protection Category / 抽象保护类别
+      options:
+        - Category-LR01
+        - Category-AR01
+        - Category-IN01
+        - Category-AQ01
+        - Category-CL01
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional Neutral Notes / 补充说明（无需描述细节）
+      placeholder: e.g., Single-player mode, latest Steam build

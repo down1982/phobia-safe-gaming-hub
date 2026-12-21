@@ -1,0 +1,53 @@
+name: Deploy Portal to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate platform before publishing
+        shell: pwsh
+        run: ./tools/validate-platform.ps1
+
+      - name: Assemble zero-contact static site (_site)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path _site/catalog, _site/locales | Out-Null
+          Copy-Item portal/* _site/ -Recurse -Force
+          Copy-Item catalog/*.json _site/catalog/ -Force
+          Copy-Item locales/*.json _site/locales/ -Force
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

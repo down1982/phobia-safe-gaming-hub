@@ -1,0 +1,14 @@
+# 更新日志
+
+[English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
+
+本项目的所有重要变更都会记录在此文件中。
+
+## [0.1.0] - 2026-12-21
+### 新增
+- 初始化三大支柱平台 MVP 架构（`adapters/`、`spec/` 与 `rule-packs/`、`portal/` 与 `catalog/`）。
+- 发布标准化规则包 JSON Schema v2 规范（`spec/rule-pack.schema.json`）。
+- 静默迁移 0 号样板游戏《为了吾王（初代）》已验证规则包至 `rule-packs/for-the-king-1/category-lr01.rules.json`。
+- 完成游戏无关的 Unity BepInEx 5 通用适配器内核（`PhobiaSafe.Unity.Core`，`net35`，零 `Assembly-CSharp` 依赖）及可选通用场景兜底守卫。
+- 新增可复用静默资产扫描脚本（`tools/silent-unity-scanner.ps1`）与跨平台平台校验脚本（`tools/validate-platform.ps1`）。
+- 上线零接触双语静态门户站（`portal/`）与 GitHub Pages 自动部署工作流。

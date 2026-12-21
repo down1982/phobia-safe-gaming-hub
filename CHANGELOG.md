@@ -1,0 +1,14 @@
+# Changelog
+
+[English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
+
+All notable changes to Phobia-Safe Gaming Hub will be documented in this file.
+
+## [0.1.0] - 2026-12-21
+### Added
+- Initialized the three-pillar platform MVP (`adapters/`, `spec/` & `rule-packs/`, `portal/` & `catalog/`).
+- Defined formal Rule Pack JSON Schema v2 (`spec/rule-pack.schema.json`).
+- Migrated Game #0 (*For The King*) verified rule pack silently to `rule-packs/for-the-king-1/category-lr01.rules.json`.
+- Built game-agnostic universal Unity BepInEx 5 adapter (`PhobiaSafe.Unity.Core`, `net35`, zero `Assembly-CSharp` dependency) with generic scene fallback guardian.
+- Added reusable silent Unity asset scanner (`tools/silent-unity-scanner.ps1`) and cross-platform validator (`tools/validate-platform.ps1`).
+- Launched zero-contact bilingual static portal (`portal/`) with GitHub Pages deployment workflow.

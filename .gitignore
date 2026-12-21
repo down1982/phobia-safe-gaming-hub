@@ -1,0 +1,26 @@
+# Build & static outputs
+bin/
+obj/
+dist/
+_site/
+*.user
+Directory.Build.props.user
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.suo
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+
+# Never commit copyrighted game assemblies, private keywords, or runtime logs
+Managed/
+BepInEx/
+*.log
+*.dll
+!libs/*.dll
+private-keywords*
+*.keywords.local.*

@@ -1,0 +1,25 @@
+name: Bug Report / 脱敏问题反馈
+description: Report a bug or neutralizer gap without sensitive descriptions / 脱敏报告 Bug 或兼容问题
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Sanitization Notice / 脱敏提示**: Please avoid naming or describing specific sensitive creatures/triggers. Use abstract labels such as `FilteredUnit` or `Category-LR01`.
+  - type: input
+    id: game
+    attributes:
+      label: Game & Version / 游戏与版本
+      placeholder: e.g., For The King v1.0.x
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Sanitized Log Snippet / 脱敏日志片段

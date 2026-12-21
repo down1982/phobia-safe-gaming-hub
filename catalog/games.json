@@ -1,0 +1,51 @@
+{
+  "games": [
+    {
+      "id": "for-the-king-1",
+      "titleEn": "For The King",
+      "titleZh": "为了吾王（初代）",
+      "status": "verified",
+      "engine": "unity-mono-bepinex5",
+      "engineLabelEn": "Unity Mono (BepInEx 5)",
+      "engineLabelZh": "Unity Mono（BepInEx 5）",
+      "categories": ["Category-LR01"],
+      "modes": ["singleplayer-spawn-replace", "coop-visual-only"],
+      "summaryEn": "Game #0 verified pilot. Supports direct single-player biome/level spawn replacement and multiplayer-safe translucent 3D placeholders with 2D unknown-target icons.",
+      "summaryZh": "0 号已验证样板游戏。支持单人同区域同等级刷怪池直接替换，以及联机 100% 同步安全的半透明 3D 几何占位体与 2D 未知图标保护。",
+      "repoUrl": "https://github.com/down1982/FTK-TargetEntityFilter",
+      "releaseUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/tag/v1.0.0",
+      "fomodUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.0.0/FTKTargetEntityFilter-v1.0.0-FOMOD.zip",
+      "standaloneUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.0.0/FTKTargetEntityFilter-v1.0.0-Standalone.zip",
+      "rulePackPath": "rule-packs/for-the-king-1/category-lr01.rules.json",
+      "version": "1.0.0"
+    },
+    {
+      "id": "unity-community-slot-ar01",
+      "titleEn": "Open Volunteer Slot — Unity RPG",
+      "titleZh": "志愿者认领槽位 — Unity 角色扮演",
+      "status": "seeking-volunteer",
+      "engine": "unity-mono-bepinex5",
+      "engineLabelEn": "Unity Mono (BepInEx 5)",
+      "engineLabelZh": "Unity Mono（BepInEx 5）",
+      "categories": ["Category-AR01"],
+      "modes": ["generic-scene-fallback"],
+      "summaryEn": "Template slot for a community-requested Unity Mono title needing a Category-AR01 v2 rule pack via the silent scanner.",
+      "summaryZh": "面向社区许愿 Unity Mono 游戏的示范认领槽位，欢迎志愿者配合静默扫描脚本提交 Category-AR01 v2 规则包。",
+      "volunteerIssueUrl": "https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=volunteer_rulepack.yml&title=%5BVolunteer%5D%20Unity%20RPG%20%28Category-AR01%29"
+    },
+    {
+      "id": "unreal-community-slot-in01",
+      "titleEn": "Open Volunteer Slot — Unreal Action",
+      "titleZh": "志愿者认领槽位 — Unreal 动作游戏",
+      "status": "seeking-volunteer",
+      "engine": "unreal-ue4ss",
+      "engineLabelEn": "Unreal Engine (UE4SS Roadmap)",
+      "engineLabelZh": "Unreal 引擎（UE4SS 路线图）",
+      "categories": ["Category-IN01", "Category-CL01"],
+      "modes": ["roadmap-adapter"],
+      "summaryEn": "Roadmap slot awaiting the Unreal UE4SS adapter milestone and community rule pack verification.",
+      "summaryZh": "预留给 Unreal UE4SS 通用适配器里程碑与社区规则包验证的示范槽位。",
+      "volunteerIssueUrl": "https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=volunteer_rulepack.yml&title=%5BVolunteer%5D%20Unreal%20Action%20%28Category-IN01%29"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+name: Volunteer Rule Pack Report / 志愿者规则包认领与验收
+description: Claim a wish or report silent scan verification counts / 认领游戏许愿或提交静默扫描验证计数
+labels: ["volunteer", "rule-pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Zero-Contact Reminder / 脱敏提醒**: Paste **numeric counts only** here. Never paste raw internal IDs or trigger descriptions into public issues.
+  - type: input
+    id: game_id
+    attributes:
+      label: Game ID / 游戏英文短 ID
+      placeholder: e.g., for-the-king-1
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Abstract Category / 抽象类别
+      options:
+        - Category-LR01
+        - Category-AR01
+        - Category-IN01
+        - Category-AQ01
+        - Category-CL01
+    validations:
+      required: true
+  - type: textarea
+    id: counts
+    attributes:
+      label: Silent Scanner Summary Counts / 静默扫描计数摘要
+      placeholder: |
+        coreEntityIds count: 0
+        assetNameTokens count: 0
+        assets scanned: 0
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: In-Game Verification Notes / 实机验收说明（脱敏）
+      placeholder: Describe whether placeholders, targeting, UI portraits, and saves worked cleanly.

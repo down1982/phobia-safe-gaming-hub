@@ -1,0 +1,71 @@
+{
+    "schemaVersion":  2,
+    "gameId":  "for-the-king-1",
+    "gameTitleEn":  "For The King",
+    "gameTitleZh":  "为了吾王（初代）",
+    "engine":  "unity-mono-bepinex5",
+    "categoryCode":  "Category-LR01",
+    "packVersion":  "1.0.0",
+    "verificationStatus":  "verified",
+    "verifiedBy":  "Agent + Pilot Repository (FTK-TargetEntityFilter v1.0.0)",
+    "coreEntityIds":  [
+                          "snakeDesertA",
+                          "snakeDesertB",
+                          "snakeJungleA",
+                          "snakeJungleB",
+                          "snakeJungleC"
+                      ],
+    "extendedEntityIds":  [
+                              "bossCockatrice",
+                              "cockatriceA",
+                              "cockatriceB",
+                              "cockatriceC"
+                          ],
+    "themedEntityIds":  [
+                            "warriorE",
+                            "warriorE02"
+                        ],
+    "assetNameTokens":  [
+                            "enBananaSnake",
+                            "enBaseySnake",
+                            "enBaseySnakeAvatar",
+                            "enDesertSnakeA",
+                            "enDesertSnakeB",
+                            "enJungleSnakeA",
+                            "enJungleSnakeB",
+                            "enJungleSnakeC",
+                            "enSnake_Basey",
+                            "enSnakeDesertA",
+                            "enSnakeDesertB",
+                            "enSnakeEntangle",
+                            "enSnakeJungleA",
+                            "enSnakeJungleB",
+                            "enSnakeJungleC",
+                            "EntangleSnake",
+                            "fxFollowEntangleSnake",
+                            "fxSnakePosion"
+                        ],
+    "extendedAssetNameTokens":  [
+                                    "baseyCockatrice",
+                                    "enBaseyCockatrice",
+                                    "enBaseyCockatriceAvatar",
+                                    "enBaseyCockatriceBoss",
+                                    "enBaseyCockatriceSmall",
+                                    "enBossCockatrice",
+                                    "enCockatrice",
+                                    "enCockatriceA_minion",
+                                    "enCockatriceB_boss",
+                                    "enCockatriceC",
+                                    "portraitCockatriceBaby"
+                                ],
+    "textureNameTokens":  [
+
+                          ],
+    "textKeys":  [
+
+                 ],
+    "dialoguePortraitIds":  [
+                                "Cockatrice",
+                                "cockatriceBaby"
+                            ]
+}
