@@ -2,46 +2,41 @@
   "categories": [
     {
       "code": "Category-LR01",
-      "labelEn": "Limbless Crawling Entities",
-      "labelZh": "无足爬行类实体",
-      "summaryEn": "Neutralizes matching ground-crawling entity models, portraits, and optional spawn pools.",
-      "summaryZh": "屏蔽或替换符合该抽象类别的地面爬行类实体模型、头像与可选刷怪池。",
+      "shortCode": "LR01",
+      "labelEn": "Limbless Crawling",
+      "labelZh": "无足爬行",
       "icon": "wave",
       "accent": "#5B8FB9"
     },
     {
       "code": "Category-AR01",
-      "labelEn": "Multi-Legged Web Entities",
-      "labelZh": "多足织网类实体",
-      "summaryEn": "Neutralizes matching multi-legged units, silhouettes, and related UI icons.",
-      "summaryZh": "屏蔽或替换符合该抽象类别的多足单位、轮廓与相关界面图标。",
+      "shortCode": "AR01",
+      "labelEn": "Multi-Legged Web",
+      "labelZh": "多足织网",
       "icon": "hex",
       "accent": "#7C83BC"
     },
     {
       "code": "Category-IN01",
-      "labelEn": "Winged Swarm Entities",
-      "labelZh": "翅类群集实体",
-      "summaryEn": "Neutralizes matching fast-moving winged groups and ambient particle effects.",
-      "summaryZh": "屏蔽或替换符合该抽象类别的群集飞行单位及环境粒子特效。",
+      "shortCode": "IN01",
+      "labelEn": "Winged Swarm",
+      "labelZh": "翅类群集",
       "icon": "diamond",
       "accent": "#6FA88E"
     },
     {
       "code": "Category-AQ01",
-      "labelEn": "Deep-Water Tentacled Entities",
-      "labelZh": "深水触须类实体",
-      "summaryEn": "Neutralizes matching aquatic entities and sweeping appendage animations.",
-      "summaryZh": "屏蔽或替换符合该抽象类别的水域实体与相关动作表现。",
+      "shortCode": "AQ01",
+      "labelEn": "Deep-Water Tentacles",
+      "labelZh": "深水触须",
       "icon": "ring",
       "accent": "#4F8A8B"
     },
     {
       "code": "Category-CL01",
-      "labelEn": "Clustered Pore Patterns",
-      "labelZh": "密集孔洞纹理",
-      "summaryEn": "Smooths or replaces dense repeating circular surface textures and decals.",
-      "summaryZh": "平滑或替换密集重复圆孔状的表面贴图与环境装饰纹理。",
+      "shortCode": "CL01",
+      "labelEn": "Clustered Pores",
+      "labelZh": "密集孔洞",
       "icon": "grid",
       "accent": "#A084CA"
     }

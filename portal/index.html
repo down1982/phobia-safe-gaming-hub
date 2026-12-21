@@ -3,177 +3,80 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Phobia-Safe Gaming Hub — Zero-Contact Accessibility Platform</title>
-  <meta name="description" content="Open-source zero-contact bilingual accessibility mod platform using abstract category codes and client-side protection." />
+  <title>Phobia-Safe Hub</title>
+  <meta name="description" content="Zero-contact visual filter mods — install safely without seeing triggers." />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Phobia-Safe Gaming Hub">
-        <span class="brand-icon" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
-            <path d="M16 3L5 7.5V15.5C5 22.1 9.7 27.6 16 29.5C22.3 27.6 27 22.1 27 15.5V7.5L16 3Z" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.12"/>
-            <circle cx="16" cy="15.5" r="4.5" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <strong data-i18n="portal.brand.title">Phobia-Safe Gaming Hub</strong>
-          <span data-i18n="portal.brand.subtitle">Zero-Contact Accessibility Platform</span>
-        </span>
+      <a class="brand" href="#top" aria-label="Phobia-Safe Hub">
+        <svg viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
+          <path d="M14 2.5L4 6.5V13.8C4 19.6 8.3 24.4 14 26C19.7 24.4 24 19.6 24 13.8V6.5L14 2.5Z" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.12"/>
+          <circle cx="14" cy="13.8" r="3.6" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <strong data-i18n="portal.brand">Phobia-Safe Hub</strong>
       </a>
-      <nav class="header-actions">
-        <button id="langToggle" class="btn btn-ghost" type="button" data-i18n="portal.nav.langToggle">中文</button>
-        <a class="btn btn-outline" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer" data-i18n="portal.nav.github">GitHub</a>
-      </nav>
+      <div class="header-actions">
+        <button id="openWishBtn" class="btn btn-primary btn-sm" type="button" data-i18n="portal.nav.wish">+ Request</button>
+        <button id="langToggle" class="btn btn-ghost btn-sm" type="button" data-i18n="portal.nav.langToggle">中文</button>
+        <a class="btn btn-outline btn-sm" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer" data-i18n="portal.nav.github">GitHub</a>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-inner">
-        <span class="pill" data-i18n="portal.hero.badge">Open-Source · MIT · Zero-Contact</span>
-        <h1 data-i18n="portal.hero.title">Beyond Trigger Warnings — Direct Client-Side Protection</h1>
-        <p class="hero-desc" data-i18n="portal.hero.desc">
-          Existing accessibility sites warn you whether a game contains distressing content. We close the final gap with free, zero-contact mods and standardized rule packs that neutralize specific entity categories before you ever see them.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#games" data-i18n="portal.hero.ctaBrowse">Browse Protected Games</a>
-          <a class="btn btn-secondary" href="#wish" data-i18n="portal.hero.ctaWish">Submit Anonymous Wish</a>
-        </div>
-      </div>
-    </section>
+  <main id="top" class="container main-shell">
+    <p class="tagline" data-i18n="portal.tagline">Zero-contact visual filter mods — install safely without seeing triggers.</p>
 
-    <section class="section section-muted" aria-labelledby="ethicsHeading">
-      <div class="container">
-        <h2 id="ethicsHeading" class="section-title" data-i18n="portal.ethics.title">Zero-Contact Ethics Pledge</h2>
-        <div class="grid-3">
-          <article class="card pledge-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><polygon points="12,3 21,12 12,21 3,12" stroke="currentColor" stroke-width="2"/></svg>
-            </div>
-            <h3 data-i18n="portal.ethics.p1.title">No Trigger Names or Imagery</h3>
-            <p data-i18n="portal.ethics.p1.desc">Our portal, source code, configs, and logs strictly use abstract category codes and pure geometric emblems.</p>
-          </article>
-          <article class="card pledge-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.3"/></svg>
-            </div>
-            <h3 data-i18n="portal.ethics.p2.title">No Auditing by Affected Players</h3>
-            <p data-i18n="portal.ethics.p2.desc">You never have to open raw rule files or inspect original models. Volunteers and AI agents handle all silent scanning.</p>
-          </article>
-          <article class="card pledge-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="2"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </div>
-            <h3 data-i18n="portal.ethics.p3.title">Open-Source &amp; Forever Free</h3>
-            <p data-i18n="portal.ethics.p3.desc">Reusable engine adapters and community rule packs stay free under the MIT License for players worldwide.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    <div class="toolbar">
+      <input id="searchInput" class="input search-input" type="search" data-i18n-placeholder="portal.searchPlaceholder" placeholder="Search games..." />
+      <div id="categoryBar" class="category-bar" role="group" aria-label="Categories"></div>
+    </div>
 
-    <section class="section" aria-labelledby="categoriesHeading">
-      <div class="container">
-        <h2 id="categoriesHeading" class="section-title" data-i18n="portal.categories.title">Abstract Protection Categories</h2>
-        <div id="categoryBar" class="category-bar" role="group" aria-label="Category filter"></div>
-      </div>
-    </section>
-
-    <section id="games" class="section section-muted" aria-labelledby="gamesHeading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="gamesHeading" class="section-title" data-i18n="portal.games.title">Game Directory</h2>
-          <div class="filters">
-            <input id="searchInput" class="input" type="search" data-i18n-placeholder="portal.games.searchPlaceholder" placeholder="Search by game title or ID..." />
-            <select id="engineFilter" class="select" aria-label="Engine filter">
-              <option value="all" data-i18n="portal.games.engineAll">All Engines</option>
-              <option value="unity-mono-bepinex5">Unity Mono (BepInEx 5)</option>
-              <option value="unity-il2cpp-bepinex6">Unity IL2CPP (BepInEx 6)</option>
-              <option value="unreal-ue4ss">Unreal (UE4SS)</option>
-              <option value="godot">Godot</option>
-            </select>
-            <select id="statusFilter" class="select" aria-label="Status filter">
-              <option value="all" data-i18n="portal.games.statusAll">All Statuses</option>
-              <option value="verified" data-i18n="portal.games.statusVerified">Verified &amp; Ready</option>
-              <option value="seeking-volunteer" data-i18n="portal.games.statusSeeking">Seeking Volunteer</option>
-            </select>
-          </div>
-        </div>
-        <div id="gamesGrid" class="games-grid"></div>
-        <p id="gamesEmpty" class="empty-state" hidden data-i18n="portal.games.empty">No games match the current filters.</p>
-      </div>
-    </section>
-
-    <section id="wish" class="section" aria-labelledby="wishHeading">
-      <div class="container container-narrow">
-        <div class="card wish-card">
-          <h2 id="wishHeading" class="section-title" data-i18n="portal.wish.title">Anonymous Zero-Contact Wish Wall</h2>
-          <p class="muted" data-i18n="portal.wish.desc">
-            Want to play a game safely without describing any trigger details? Fill in the neutral fields below to generate a pre-sanitized GitHub Issue link.
-          </p>
-          <form id="wishForm" class="wish-form" novalidate>
-            <label class="field">
-              <span data-i18n="portal.wish.gameLabel">Game Title</span>
-              <input id="wishGame" class="input" type="text" required data-i18n-placeholder="portal.wish.gamePlaceholder" placeholder="e.g., Example Indie RPG" />
-            </label>
-            <div class="form-row">
-              <label class="field">
-                <span data-i18n="portal.wish.engineLabel">Game Engine (optional)</span>
-                <select id="wishEngine" class="select">
-                  <option value="unknown" data-i18n="portal.wish.engineUnknown">Unknown / Not Sure</option>
-                  <option value="unity-mono-bepinex5">Unity Mono (BepInEx 5)</option>
-                  <option value="unity-il2cpp-bepinex6">Unity IL2CPP (BepInEx 6)</option>
-                  <option value="unreal-ue4ss">Unreal Engine</option>
-                  <option value="godot">Godot</option>
-                </select>
-              </label>
-              <label class="field">
-                <span data-i18n="portal.wish.categoryLabel">Abstract Category</span>
-                <select id="wishCategory" class="select"></select>
-              </label>
-            </div>
-            <label class="field">
-              <span data-i18n="portal.wish.notesLabel">Optional Notes (no trigger details needed)</span>
-              <textarea id="wishNotes" class="input textarea" rows="2" data-i18n-placeholder="portal.wish.notesPlaceholder" placeholder="e.g., Single-player mode, latest Steam build"></textarea>
-            </label>
-            <p id="wishError" class="form-error" hidden></p>
-            <button type="submit" class="btn btn-primary" data-i18n="portal.wish.submit">Open Pre-Filled Wish on GitHub</button>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" aria-labelledby="volunteerHeading">
-      <div class="container">
-        <h2 id="volunteerHeading" class="section-title" data-i18n="portal.volunteer.title">Volunteer &amp; AI Agent Loop</h2>
-        <div class="grid-3">
-          <article class="card step-card">
-            <h3 data-i18n="portal.volunteer.s1.title">1. Claim a Wish</h3>
-            <p data-i18n="portal.volunteer.s1.desc">Non-phobic volunteers pick a neutral game wish issue from the queue.</p>
-          </article>
-          <article class="card step-card">
-            <h3 data-i18n="portal.volunteer.s2.title">2. Run Silent Scanner</h3>
-            <p data-i18n="portal.volunteer.s2.desc">Use tools/silent-unity-scanner.ps1 with a local gitignored keyword list. Only numeric counts are printed.</p>
-          </article>
-          <article class="card step-card">
-            <h3 data-i18n="portal.volunteer.s3.title">3. Submit Rule Pack v2 PR</h3>
-            <p data-i18n="portal.volunteer.s3.desc">CI validates bilingual parity, schema compliance, and zero public keyword leaks automatically.</p>
-          </article>
-        </div>
+    <section aria-label="Games">
+      <div id="gamesGrid" class="games-grid"></div>
+      <div id="gamesEmpty" class="empty-state" hidden>
+        <span data-i18n="portal.empty.text">No mods in this category yet.</span>
+        <button id="emptyWishBtn" class="btn btn-secondary btn-sm" type="button" data-i18n="portal.empty.cta">+ Request this category</button>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p data-i18n="portal.footer.text">Phobia-Safe Gaming Hub · Open-source under MIT License · Built on the Open Mod Collaboration Standard.</p>
+      <span data-i18n="portal.footer.badge">MIT · Zero-Contact</span>
       <div class="footer-links">
-        <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.linkTemplate">Open Mod Template</a>
-        <a href="https://github.com/down1982/FTK-TargetEntityFilter" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.linkFtk">Game #0: For The King</a>
+        <a href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.volunteer">Volunteer Guide</a>
+        <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.template">Mod Template</a>
       </div>
     </div>
   </footer>
+
+  <dialog id="wishDialog" class="wish-dialog" aria-labelledby="wishDialogTitle">
+    <form id="wishForm" class="wish-form" novalidate>
+      <div class="dialog-head">
+        <h2 id="wishDialogTitle" data-i18n="portal.wish.title">Request a Game</h2>
+        <button id="closeWishBtn" class="icon-close" type="button" aria-label="Close">×</button>
+      </div>
+      <label class="field">
+        <span data-i18n="portal.wish.gameLabel">Game Title</span>
+        <input id="wishGame" class="input" type="text" required data-i18n-placeholder="portal.wish.gamePlaceholder" placeholder="e.g., Example Game" />
+      </label>
+      <label class="field">
+        <span data-i18n="portal.wish.categoryLabel">Category</span>
+        <select id="wishCategory" class="select"></select>
+      </label>
+      <label class="field">
+        <span data-i18n="portal.wish.notesLabel">Notes (optional, no trigger details)</span>
+        <textarea id="wishNotes" class="input textarea" rows="2" data-i18n-placeholder="portal.wish.notesPlaceholder" placeholder="e.g., Single-player, latest Steam build"></textarea>
+      </label>
+      <p id="wishError" class="form-error" hidden></p>
+      <div class="dialog-actions">
+        <button id="cancelWishBtn" class="btn btn-ghost btn-sm" type="button" data-i18n="portal.wish.cancel">Cancel</button>
+        <button type="submit" class="btn btn-primary btn-sm" data-i18n="portal.wish.submit">Submit on GitHub</button>
+      </div>
+    </form>
+  </dialog>
 
   <script type="module" src="./app.js"></script>
 </body>
