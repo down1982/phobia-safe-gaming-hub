@@ -10,10 +10,10 @@
       "categories": ["Category-LR01"],
       "modes": ["singleplayer-spawn-replace", "coop-visual-only"],
       "repoUrl": "https://github.com/down1982/FTK-TargetEntityFilter",
-      "fomodUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.0.0/FTKTargetEntityFilter-v1.0.0-FOMOD.zip",
-      "standaloneUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.0.0/FTKTargetEntityFilter-v1.0.0-Standalone.zip",
+      "fomodUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.1.0/FTKTargetEntityFilter-v1.1.0-FOMOD.zip",
+      "standaloneUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.1.0/FTKTargetEntityFilter-v1.1.0-Standalone.zip",
       "rulePackPath": "rule-packs/for-the-king-1/category-lr01.rules.json",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
