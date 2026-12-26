@@ -25,13 +25,16 @@ jobs:
         shell: pwsh
         run: ./tools/validate-platform.ps1
 
+      - name: Check locale selection and translation references
+        run: node tools/test-languages.mjs
+
       - name: Assemble zero-contact static site (_site)
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path _site/catalog, _site/locales | Out-Null
           Copy-Item portal/* _site/ -Recurse -Force
           Copy-Item catalog/*.json _site/catalog/ -Force
-          Copy-Item locales/*.json _site/locales/ -Force
+          Copy-Item locales/* _site/locales/ -Recurse -Force
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

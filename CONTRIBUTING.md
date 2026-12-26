@@ -33,3 +33,10 @@ Use the **Wish Wall** on the [web portal](https://down1982.github.io/phobia-safe
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/validate-platform.ps1
 ```
+
+## Translating the portal
+
+1. Translate every `portal.*` key from `locales/en-US.json` into `locales/portal/<tag>.json`. English and Simplified Chinese use the root dictionaries. Preserve product names, shortcuts and placeholders.
+2. Register the language tag, native name and English name in `catalog/languages.json`. Add `"dir": "rtl"` for right-to-left scripts.
+3. Serve the repository locally and open `/portal/?lang=<tag>`. Check narrow screens, instructions, filters and the request form. Do not upload gameplay images or sensitive descriptions.
+4. Run `pwsh -File tools/validate-platform.ps1` and `node tools/test-languages.mjs`.

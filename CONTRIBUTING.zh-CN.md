@@ -33,3 +33,10 @@
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/validate-platform.ps1
 ```
+
+## 翻译门户
+
+1. 在 `locales/portal/<语言标签>.json` 中翻译 `locales/en-US.json` 的全部 `portal.*` 键。英语和简中仍使用根目录的两份词典。请保留技术名词、快捷键及占位符。
+2. 将语言代码、本地名称和英文名加入 `catalog/languages.json`。从右向左书写的语言增加 `"dir": "rtl"`。
+3. 在本地静态服务器访问 `/portal/?lang=语言标签`，检查窄屏、安装说明、分类和申请表单。请勿上传实际游戏画面或敏感描述。
+4. 运行 `pwsh -File tools/validate-platform.ps1` 和 `node tools/test-languages.mjs`。

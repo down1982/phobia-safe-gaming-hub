@@ -141,6 +141,55 @@ if (Test-Path $rulePacksDir) {
     }
 }
 
+Write-Host "=== Portal locales and download links ==="
+$manifestFile = Join-Path $RepoRoot "catalog/languages.json"
+$portalDir = Join-Path $RepoRoot "locales/portal"
+$languages = @(Get-Content $manifestFile -Raw -Encoding UTF8 | ConvertFrom-Json)
+$seen = @{}
+$keys = @($enProps.Keys | Where-Object { $_ -like 'portal.*' })
+foreach ($language in $languages) {
+    $tag = [string]$language.tag
+    if ($tag -cnotmatch '^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$' -or $seen.ContainsKey($tag)) {
+        Fail "Invalid or duplicate language tag: $tag"
+        continue
+    }
+    $seen[$tag] = $true
+    if (-not $language.name -or -not $language.english -or ($language.dir -and $language.dir -notin 'ltr','rtl')) {
+        Fail "Invalid language metadata: $tag"
+    }
+    $baseLocale = $tag -in 'en-US','zh-CN'
+    $localePath = if ($baseLocale) { Join-Path $RepoRoot "locales/$tag.json" } else { Join-Path $portalDir "$tag.json" }
+    $data = Get-Content $localePath -Raw -Encoding UTF8 | ConvertFrom-Json
+    $entries = @($data.PSObject.Properties | Where-Object { -not $baseLocale -or $_.Name -like 'portal.*' })
+    if ($entries.Count -ne $keys.Count) { Fail "Unexpected number of website keys in $tag" }
+    foreach ($entry in $entries) {
+        $key = $entry.Name
+        if ($key -cnotin $keys -or $entry.Value -isnot [string] -or [string]::IsNullOrWhiteSpace($entry.Value)) {
+            Fail "Unknown or empty translation: $tag/$key"
+            continue
+        }
+        $pattern = '\{\d+\}|BepInEx 5|Windows x64|FTK\.exe|Vortex|Mod Organizer 2|GitHub|FOMOD|ZIP|F8|F9'
+        $expected = ([regex]::Matches($enProps[$key], $pattern) | ForEach-Object { $_.Value } | Sort-Object) -join ','
+        $found = ([regex]::Matches($entry.Value, $pattern) | ForEach-Object { $_.Value } | Sort-Object) -join ','
+        if ($expected -cne $found) { Fail "Technical name or placeholder mismatch: $tag/$key" }
+    }
+}
+foreach ($file in Get-ChildItem -LiteralPath $portalDir -File -Filter '*.json') {
+    if (-not $seen.ContainsKey($file.BaseName)) { Fail "Unlisted translation file: $($file.Name)" }
+}
+if (-not $seen['en-US'] -or -not $seen['zh-CN']) { Fail 'Missing base language in manifest' }
+$games = (Get-Content $gamesPath -Raw -Encoding UTF8 | ConvertFrom-Json).games
+foreach ($game in $games) {
+    foreach ($prop in 'standaloneUrl','fomodUrl') {
+        $href = $game.$prop
+        if ($href -and (-not $href.StartsWith("https://github.com/") -or -not $href.Contains("/releases/download/v$($game.version)/"))) {
+            Fail "Release version or host mismatch: $($game.id)/$prop"
+        }
+    }
+}
+if (-not $failed) { Pass "Checked $($languages.Count) portal locales, $($keys.Count) messages each, and release links." }
+
+
 Write-Host "=== 4. Zero-Leak Sanitization Guardrail ==="
 if ($guardedTokens.Count -gt 0) {
     $scanExts = @(".cs", ".md", ".json", ".html", ".css", ".js", ".yml", ".yaml", ".ps1")
@@ -175,7 +224,7 @@ if ($guardedTokens.Count -gt 0) {
 }
 
 Write-Host "=== 5. Portal Integrity Check ==="
-foreach ($pfRel in @("portal\index.html", "portal\styles.css", "portal\app.js")) {
+foreach ($pfRel in @("portal\index.html", "portal\styles.css", "portal\app.js", "portal\i18n.js")) {
     $fp = Join-Path $RepoRoot $pfRel
     if ((Test-Path $fp) -and ((Get-Item $fp).Length -gt 0)) {
         Pass "Portal file ready: $($pfRel -replace '\\', '/')"

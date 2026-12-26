@@ -16,3 +16,6 @@ jobs:
       - name: Run bilingual, schema, portal & sanitization checks
         shell: pwsh
         run: ./tools/validate-platform.ps1
+
+      - name: Check locale selection and translation references
+        run: node tools/test-languages.mjs

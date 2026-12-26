@@ -1,0 +1,528 @@
+[
+  {
+    "tag": "en-US",
+    "name": "English",
+    "english": "American English"
+  },
+  {
+    "tag": "zh-CN",
+    "name": "简体中文",
+    "english": "Chinese (China)"
+  },
+  {
+    "tag": "af",
+    "name": "Afrikaans",
+    "english": "Afrikaans"
+  },
+  {
+    "tag": "am",
+    "name": "አማርኛ",
+    "english": "Amharic"
+  },
+  {
+    "tag": "ar",
+    "name": "العربية",
+    "english": "Arabic",
+    "dir": "rtl"
+  },
+  {
+    "tag": "as",
+    "name": "অসমীয়া",
+    "english": "Assamese"
+  },
+  {
+    "tag": "az",
+    "name": "Azərbaycanca",
+    "english": "Azerbaijani"
+  },
+  {
+    "tag": "be",
+    "name": "Беларуская",
+    "english": "Belarusian"
+  },
+  {
+    "tag": "bg",
+    "name": "Български",
+    "english": "Bulgarian"
+  },
+  {
+    "tag": "bn",
+    "name": "বাংলা",
+    "english": "Bangla"
+  },
+  {
+    "tag": "br",
+    "name": "Brezhoneg",
+    "english": "Breton"
+  },
+  {
+    "tag": "bs",
+    "name": "Bosanski",
+    "english": "Bosnian"
+  },
+  {
+    "tag": "ca",
+    "name": "Català",
+    "english": "Catalan"
+  },
+  {
+    "tag": "co",
+    "name": "Corsu",
+    "english": "Corsican"
+  },
+  {
+    "tag": "cs",
+    "name": "Čeština",
+    "english": "Czech"
+  },
+  {
+    "tag": "cy",
+    "name": "Cymraeg",
+    "english": "Welsh"
+  },
+  {
+    "tag": "da",
+    "name": "Dansk",
+    "english": "Danish"
+  },
+  {
+    "tag": "de",
+    "name": "Deutsch",
+    "english": "German"
+  },
+  {
+    "tag": "el",
+    "name": "Ελληνικά",
+    "english": "Greek"
+  },
+  {
+    "tag": "eo",
+    "name": "Esperanto",
+    "english": "Esperanto"
+  },
+  {
+    "tag": "es-419",
+    "name": "Español (Latinoamérica)",
+    "english": "Latin American Spanish"
+  },
+  {
+    "tag": "es",
+    "name": "Español (España)",
+    "english": "Spanish"
+  },
+  {
+    "tag": "et",
+    "name": "Eesti",
+    "english": "Estonian"
+  },
+  {
+    "tag": "eu",
+    "name": "Euskara",
+    "english": "Basque"
+  },
+  {
+    "tag": "fa",
+    "name": "فارسی",
+    "english": "Persian",
+    "dir": "rtl"
+  },
+  {
+    "tag": "fi",
+    "name": "Suomi",
+    "english": "Finnish"
+  },
+  {
+    "tag": "fil",
+    "name": "Filipino",
+    "english": "Filipino"
+  },
+  {
+    "tag": "fo",
+    "name": "Føroyskt",
+    "english": "Faroese"
+  },
+  {
+    "tag": "fr",
+    "name": "Français",
+    "english": "French"
+  },
+  {
+    "tag": "fy",
+    "name": "Frysk",
+    "english": "Western Frisian"
+  },
+  {
+    "tag": "ga",
+    "name": "Gaeilge",
+    "english": "Irish"
+  },
+  {
+    "tag": "gd",
+    "name": "Gàidhlig",
+    "english": "Scottish Gaelic"
+  },
+  {
+    "tag": "gl",
+    "name": "Galego",
+    "english": "Galician"
+  },
+  {
+    "tag": "gu",
+    "name": "ગુજરાતી",
+    "english": "Gujarati"
+  },
+  {
+    "tag": "ha",
+    "name": "Hausa",
+    "english": "Hausa"
+  },
+  {
+    "tag": "haw",
+    "name": "ʻŌlelo Hawaiʻi",
+    "english": "Hawaiian"
+  },
+  {
+    "tag": "he",
+    "name": "עברית",
+    "english": "Hebrew",
+    "dir": "rtl"
+  },
+  {
+    "tag": "hi",
+    "name": "हिन्दी",
+    "english": "Hindi"
+  },
+  {
+    "tag": "hr",
+    "name": "Hrvatski",
+    "english": "Croatian"
+  },
+  {
+    "tag": "ht",
+    "name": "Kreyòl ayisyen",
+    "english": "Haitian Creole"
+  },
+  {
+    "tag": "hu",
+    "name": "Magyar",
+    "english": "Hungarian"
+  },
+  {
+    "tag": "hy",
+    "name": "Հայերեն",
+    "english": "Armenian"
+  },
+  {
+    "tag": "id",
+    "name": "Bahasa Indonesia",
+    "english": "Indonesian"
+  },
+  {
+    "tag": "ig",
+    "name": "Igbo",
+    "english": "Igbo"
+  },
+  {
+    "tag": "is",
+    "name": "Íslenska",
+    "english": "Icelandic"
+  },
+  {
+    "tag": "it",
+    "name": "Italiano",
+    "english": "Italian"
+  },
+  {
+    "tag": "ja",
+    "name": "日本語",
+    "english": "Japanese"
+  },
+  {
+    "tag": "jv",
+    "name": "Basa Jawa",
+    "english": "Javanese"
+  },
+  {
+    "tag": "ka",
+    "name": "ქართული",
+    "english": "Georgian"
+  },
+  {
+    "tag": "kk",
+    "name": "Қазақ тілі",
+    "english": "Kazakh"
+  },
+  {
+    "tag": "km",
+    "name": "ខ្មែរ",
+    "english": "Khmer"
+  },
+  {
+    "tag": "kn",
+    "name": "ಕನ್ನಡ",
+    "english": "Kannada"
+  },
+  {
+    "tag": "ko",
+    "name": "한국어",
+    "english": "Korean"
+  },
+  {
+    "tag": "la",
+    "name": "Latina",
+    "english": "Latin"
+  },
+  {
+    "tag": "lb",
+    "name": "Lëtzebuergesch",
+    "english": "Luxembourgish"
+  },
+  {
+    "tag": "lo",
+    "name": "ລາວ",
+    "english": "Lao"
+  },
+  {
+    "tag": "lt",
+    "name": "Lietuvių",
+    "english": "Lithuanian"
+  },
+  {
+    "tag": "lv",
+    "name": "Latviešu",
+    "english": "Latvian"
+  },
+  {
+    "tag": "mg",
+    "name": "Malagasy",
+    "english": "Malagasy"
+  },
+  {
+    "tag": "mi",
+    "name": "Te reo Māori",
+    "english": "Māori"
+  },
+  {
+    "tag": "mk",
+    "name": "Македонски",
+    "english": "Macedonian"
+  },
+  {
+    "tag": "ml",
+    "name": "മലയാളം",
+    "english": "Malayalam"
+  },
+  {
+    "tag": "mn",
+    "name": "Монгол",
+    "english": "Mongolian"
+  },
+  {
+    "tag": "mr",
+    "name": "मराठी",
+    "english": "Marathi"
+  },
+  {
+    "tag": "ms",
+    "name": "Bahasa Melayu",
+    "english": "Malay"
+  },
+  {
+    "tag": "mt",
+    "name": "Malti",
+    "english": "Maltese"
+  },
+  {
+    "tag": "my",
+    "name": "မြန်မာ",
+    "english": "Burmese"
+  },
+  {
+    "tag": "nb",
+    "name": "Norsk bokmål",
+    "english": "Norwegian Bokmål"
+  },
+  {
+    "tag": "ne",
+    "name": "नेपाली",
+    "english": "Nepali"
+  },
+  {
+    "tag": "nl",
+    "name": "Nederlands",
+    "english": "Dutch"
+  },
+  {
+    "tag": "nn",
+    "name": "Norsk nynorsk",
+    "english": "Norwegian Nynorsk"
+  },
+  {
+    "tag": "oc",
+    "name": "Occitan",
+    "english": "Occitan"
+  },
+  {
+    "tag": "or",
+    "name": "ଓଡ଼ିଆ",
+    "english": "Odia"
+  },
+  {
+    "tag": "pa",
+    "name": "ਪੰਜਾਬੀ",
+    "english": "Punjabi"
+  },
+  {
+    "tag": "pl",
+    "name": "Polski",
+    "english": "Polish"
+  },
+  {
+    "tag": "ps",
+    "name": "پښتو",
+    "english": "Pashto",
+    "dir": "rtl"
+  },
+  {
+    "tag": "pt-BR",
+    "name": "Português (Brasil)",
+    "english": "Brazilian Portuguese"
+  },
+  {
+    "tag": "pt-PT",
+    "name": "Português (Portugal)",
+    "english": "European Portuguese"
+  },
+  {
+    "tag": "ro",
+    "name": "Română",
+    "english": "Romanian"
+  },
+  {
+    "tag": "ru",
+    "name": "Русский",
+    "english": "Russian"
+  },
+  {
+    "tag": "rw",
+    "name": "Ikinyarwanda",
+    "english": "Kinyarwanda"
+  },
+  {
+    "tag": "sd",
+    "name": "سنڌي",
+    "english": "Sindhi",
+    "dir": "rtl"
+  },
+  {
+    "tag": "si",
+    "name": "සිංහල",
+    "english": "Sinhala"
+  },
+  {
+    "tag": "sk",
+    "name": "Slovenčina",
+    "english": "Slovak"
+  },
+  {
+    "tag": "sl",
+    "name": "Slovenščina",
+    "english": "Slovenian"
+  },
+  {
+    "tag": "sm",
+    "name": "Gagana Sāmoa",
+    "english": "Samoan"
+  },
+  {
+    "tag": "sn",
+    "name": "ChiShona",
+    "english": "Shona"
+  },
+  {
+    "tag": "so",
+    "name": "Soomaali",
+    "english": "Somali"
+  },
+  {
+    "tag": "sq",
+    "name": "Shqip",
+    "english": "Albanian"
+  },
+  {
+    "tag": "sr",
+    "name": "Српски",
+    "english": "Serbian"
+  },
+  {
+    "tag": "sv",
+    "name": "Svenska",
+    "english": "Swedish"
+  },
+  {
+    "tag": "sw",
+    "name": "Kiswahili",
+    "english": "Swahili"
+  },
+  {
+    "tag": "ta",
+    "name": "தமிழ்",
+    "english": "Tamil"
+  },
+  {
+    "tag": "te",
+    "name": "తెలుగు",
+    "english": "Telugu"
+  },
+  {
+    "tag": "th",
+    "name": "ไทย",
+    "english": "Thai"
+  },
+  {
+    "tag": "tr",
+    "name": "Türkçe",
+    "english": "Turkish"
+  },
+  {
+    "tag": "uk",
+    "name": "Українська",
+    "english": "Ukrainian"
+  },
+  {
+    "tag": "ur",
+    "name": "اردو",
+    "english": "Urdu",
+    "dir": "rtl"
+  },
+  {
+    "tag": "uz",
+    "name": "O‘zbek",
+    "english": "Uzbek"
+  },
+  {
+    "tag": "vi",
+    "name": "Tiếng Việt",
+    "english": "Vietnamese"
+  },
+  {
+    "tag": "xh",
+    "name": "isiXhosa",
+    "english": "Xhosa"
+  },
+  {
+    "tag": "yo",
+    "name": "Yorùbá",
+    "english": "Yoruba"
+  },
+  {
+    "tag": "zh-TW",
+    "name": "繁體中文",
+    "english": "Chinese (Taiwan)"
+  },
+  {
+    "tag": "zu",
+    "name": "isiZulu",
+    "english": "Zulu"
+  }
+]

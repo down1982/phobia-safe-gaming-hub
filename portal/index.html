@@ -1,83 +1,288 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Phobia-Safe Hub</title>
-  <meta name="description" content="Zero-contact visual filter mods — install safely without seeing triggers." />
-  <link rel="stylesheet" href="./styles.css" />
+  <meta name="description" content="">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%234758b7' d='M16 1 30 6v9q-1 11-14 16Q3 26 2 15V6Z'/%3E%3Cpath fill='white' d='m16 6 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z'/%3E%3C/svg%3E">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Phobia-Safe Hub">
-        <svg viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
-          <path d="M14 2.5L4 6.5V13.8C4 19.6 8.3 24.4 14 26C19.7 24.4 24 19.6 24 13.8V6.5L14 2.5Z" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.12"/>
-          <circle cx="14" cy="13.8" r="3.6" stroke="currentColor" stroke-width="2"/>
-        </svg>
-        <strong data-i18n="portal.brand">Phobia-Safe Hub</strong>
-      </a>
-      <div class="header-actions">
-        <button id="openWishBtn" class="btn btn-primary btn-sm" type="button" data-i18n="portal.nav.wish">+ Request</button>
-        <button id="langToggle" class="btn btn-ghost btn-sm" type="button" data-i18n="portal.nav.langToggle">中文</button>
-        <a class="btn btn-outline btn-sm" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer" data-i18n="portal.nav.github">GitHub</a>
-      </div>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 36 38">
+      <path d="M18 1 34 7v9c0 10-8 17-16 21C9 33 2 26 2 16V7Z" fill="#5264c3"/>
+      <path d="M18 1v36C9 33 2 26 2 16V7Z" fill="#33469c"/>
+      <path d="m18 7 2.7 8.1L29 18l-8.3 2.7L18 29l-2.7-8.3L7 18l8.3-2.9Z" fill="#fff"/>
+      <path d="m18 13 1.3 3.7L23 18l-3.7 1.3L18 23l-1.3-3.7L13 18l3.7-1.3Z" fill="#86e3cf"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M4 7h4m4 0h8M4 17h8m4 0h4"/>
+      <circle cx="10" cy="7" r="2.3"/>
+      <circle cx="14" cy="17" r="2.3"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+    <symbol id="checked" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm-9 5 9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m2 4 9-1.2V11H2zm11-1.5L22 1v10h-9zM2 13h9v8.2L2 20zm11 0h9v10l-9-1.5z"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="scene" viewBox="0 0 520 340">
+    <defs>
+      <radialGradient id="aura"><stop stop-color="#80dbcd" stop-opacity=".66"/><stop offset=".46" stop-color="#589cb4" stop-opacity=".38"/><stop offset="1" stop-color="#527cb8" stop-opacity="0"/></radialGradient>
+      <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#56899a"/><stop offset="1" stop-color="#15274e"/></linearGradient>
+      <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#ffeca3"/><stop offset="1" stop-color="#e39947"/></linearGradient>
+      <linearGradient id="rim" x2="1" y2=".3"><stop stop-color="#67d0c8"/><stop offset=".45" stop-color="#bcf8d8"/><stop offset="1" stop-color="#499ba4"/></linearGradient>
+      <linearGradient id="peaks" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#386182"/><stop offset="1" stop-color="#1b3156"/></linearGradient>
+      <path id="spark" d="m0-9 1.9 7.1L8 0 1.9 1.9 0 9l-1.9-7.1L-8 0l6.1-1.9Z"/>
+    </defs>
+    <ellipse cx="273" cy="167" rx="246" ry="190" fill="url(#aura)"/>
+    <g fill="#b8dbeb">
+      <circle cx="188" cy="65" r="1.3" opacity="0.52"/>
+      <circle cx="504" cy="255" r="0.9" opacity="0.52"/>
+      <circle cx="305" cy="237" r="1" opacity="0.36"/>
+      <circle cx="262" cy="63" r="1" opacity="0.8"/>
+      <circle cx="181" cy="123" r="0.9" opacity="0.36"/>
+      <circle cx="209" cy="255" r="0.9" opacity="0.8"/>
+      <circle cx="9" cy="178" r="1.3" opacity="0.36"/>
+      <circle cx="418" cy="278" r="1" opacity="0.8"/>
+      <circle cx="313" cy="285" r="0.6" opacity="0.52"/>
+      <circle cx="491" cy="293" r="0.9" opacity="0.52"/>
+      <circle cx="167" cy="100" r="0.9" opacity="0.8"/>
+      <circle cx="450" cy="70" r="1.3" opacity="0.8"/>
+      <circle cx="494" cy="296" r="0.6" opacity="0.8"/>
+      <circle cx="209" cy="304" r="1" opacity="0.8"/>
+      <circle cx="350" cy="281" r="1.3" opacity="0.36"/>
+      <circle cx="506" cy="78" r="1.3" opacity="0.36"/>
+      <circle cx="504" cy="43" r="0.9" opacity="0.8"/>
+      <circle cx="97" cy="281" r="1" opacity="0.36"/>
+      <circle cx="405" cy="299" r="0.6" opacity="0.36"/>
+      <circle cx="92" cy="247" r="1.3" opacity="0.52"/>
+      <circle cx="188" cy="200" r="1.3" opacity="0.36"/>
+      <circle cx="372" cy="76" r="1" opacity="0.52"/>
+      <circle cx="311" cy="67" r="1.3" opacity="0.8"/>
+      <circle cx="21" cy="295" r="1.3" opacity="0.36"/>
+      <circle cx="169" cy="221" r="0.6" opacity="0.8"/>
+      <circle cx="472" cy="283" r="0.6" opacity="0.36"/>
+      <circle cx="416" cy="248" r="1.3" opacity="0.52"/>
+      <circle cx="157" cy="118" r="0.9" opacity="0.36"/>
+      <circle cx="380" cy="155" r="1.3" opacity="0.36"/>
+      <circle cx="98" cy="183" r="0.9" opacity="0.8"/>
+      <circle cx="157" cy="111" r="1" opacity="0.36"/>
+      <circle cx="170" cy="296" r="0.9" opacity="0.36"/>
+      <circle cx="310" cy="57" r="1" opacity="0.36"/>
+      <circle cx="369" cy="171" r="0.6" opacity="0.8"/>
+      <circle cx="177" cy="206" r="1.3" opacity="0.8"/>
+      <circle cx="422" cy="270" r="0.6" opacity="0.52"/>
+      <circle cx="447" cy="26" r="1" opacity="0.52"/>
+      <circle cx="283" cy="48" r="0.9" opacity="0.52"/>
+      <circle cx="169" cy="194" r="0.9" opacity="0.8"/>
+      <circle cx="451" cy="48" r="0.6" opacity="0.52"/>
+      <circle cx="269" cy="288" r="1.3" opacity="0.8"/>
+      <circle cx="93" cy="115" r="0.6" opacity="0.52"/>
+      <circle cx="325" cy="86" r="0.6" opacity="0.36"/>
+      <circle cx="375" cy="278" r="1.3" opacity="0.8"/>
+      <circle cx="392" cy="209" r="1" opacity="0.52"/>
+      <circle cx="24" cy="263" r="0.9" opacity="0.8"/>
+      <circle cx="211" cy="11" r="0.6" opacity="0.52"/>
+      <circle cx="376" cy="36" r="0.6" opacity="0.52"/>
+      <circle cx="146" cy="163" r="0.6" opacity="0.36"/>
+      <circle cx="285" cy="11" r="1.3" opacity="0.8"/>
+      <circle cx="173" cy="140" r="1.3" opacity="0.36"/>
+      <circle cx="514" cy="127" r="1" opacity="0.52"/>
+      <circle cx="65" cy="272" r="1" opacity="0.8"/>
+      <circle cx="60" cy="235" r="1" opacity="0.8"/>
+      <circle cx="296" cy="10" r="0.9" opacity="0.8"/>
+      <circle cx="224" cy="14" r="0.9" opacity="0.52"/>
+      <circle cx="424" cy="37" r="0.9" opacity="0.36"/>
+      <circle cx="467" cy="282" r="0.9" opacity="0.52"/>
+      <circle cx="88" cy="252" r="1.3" opacity="0.36"/>
+      <circle cx="196" cy="230" r="1" opacity="0.8"/>
+      <circle cx="308" cy="71" r="0.9" opacity="0.52"/>
+      <circle cx="340" cy="286" r="1" opacity="0.52"/>
+      <circle cx="222" cy="21" r="0.6" opacity="0.8"/>
+      <circle cx="151" cy="203" r="0.6" opacity="0.36"/>
+      <circle cx="507" cy="135" r="1" opacity="0.36"/>
+      <circle cx="491" cy="38" r="0.6" opacity="0.52"/>
+      <circle cx="158" cy="177" r="1" opacity="0.36"/>
+      <circle cx="444" cy="182" r="0.9" opacity="0.36"/>
+      <circle cx="157" cy="179" r="0.9" opacity="0.36"/>
+      <circle cx="39" cy="67" r="1" opacity="0.36"/>
+      <circle cx="59" cy="126" r="0.9" opacity="0.52"/>
+      <circle cx="314" cy="286" r="1" opacity="0.8"/>
+      <circle cx="332" cy="268" r="1" opacity="0.52"/>
+      <circle cx="242" cy="244" r="1" opacity="0.52"/>
+      <circle cx="430" cy="189" r="0.6" opacity="0.52"/>
+      <circle cx="479" cy="81" r="0.9" opacity="0.52"/>
+      <circle cx="372" cy="121" r="1.3" opacity="0.52"/>
+      <circle cx="198" cy="247" r="0.9" opacity="0.52"/>
+      <circle cx="355" cy="135" r="1.3" opacity="0.52"/>
+      <circle cx="25" cy="202" r="0.9" opacity="0.8"/>
+      <circle cx="405" cy="26" r="0.6" opacity="0.8"/>
+      <circle cx="368" cy="31" r="1.3" opacity="0.52"/>
+      <circle cx="73" cy="216" r="1" opacity="0.52"/>
+      <circle cx="356" cy="287" r="0.9" opacity="0.8"/>
+      <circle cx="440" cy="157" r="1.3" opacity="0.8"/>
+      <circle cx="251" cy="271" r="0.6" opacity="0.36"/>
+      <circle cx="74" cy="300" r="1.3" opacity="0.52"/>
+      <circle cx="368" cy="163" r="1" opacity="0.8"/>
+      <circle cx="365" cy="304" r="0.9" opacity="0.52"/>
+      <circle cx="179" cy="21" r="1" opacity="0.36"/>
+      <circle cx="195" cy="199" r="0.9" opacity="0.52"/>
+      <circle cx="499" cy="58" r="1.3" opacity="0.52"/>
+      <circle cx="333" cy="76" r="0.6" opacity="0.52"/>
+      <circle cx="419" cy="108" r="0.6" opacity="0.36"/>
+      <circle cx="427" cy="163" r="1" opacity="0.52"/>
+      <circle cx="214" cy="18" r="0.6" opacity="0.8"/>
+      <circle cx="169" cy="87" r="0.6" opacity="0.36"/></g>
+    <g fill="none" stroke="#a3d8e0" stroke-width=".8" transform="translate(274 160)">
+      <circle r="138" opacity=".22"/><circle r="126" opacity=".48" stroke-dasharray="1 5"/>
+      <circle r="112" opacity=".47"/><circle r="108" opacity=".16"/>
+      <path d="M-156 0H156M0-160V24M-97-97 97 97M-97 97 97-97" opacity=".15"/>
+      <path d="m0-149 6 11-6 11-6-11ZM-138-5l5 5-5 5-5-5Zm276 0 5 5-5 5-5-5Z" fill="#9cdecb" stroke="none"/>
+    </g>
+    <g fill="#ffdd88">
+      <use href="#spark" transform="translate(104 103) scale(.75)"/><use href="#spark" transform="translate(388 72) scale(1.1)"/>
+      <use href="#spark" transform="translate(189 70) scale(.55)"/><use href="#spark" transform="translate(456 143) scale(.55)"/>
+      <use href="#spark" transform="translate(150 189) scale(.6)"/><use href="#spark" transform="translate(65 170) scale(.45)"/>
+    </g>
+    <g stroke="#9bc7d5" opacity=".4" fill="none">
+      <path d="m27 119 42-22 35 6 22-31m286 32 26-36 25 9 28-38"/>
+      <circle cx="69" cy="97" r="2.5"/>
+      <circle cx="438" cy="68" r="2"/>
+      <circle cx="463" cy="77" r="2"/>
+    </g>
+    <path d="m5 280 81-60 30 9 52-57 66 60 58-39 49 35 76-61 20 22 30-37 68 57v146H0Z" fill="url(#peaks)"/>
+    <path d="m51 248 35-28-7 18 34-8 55-58-19 49 19-10 15 28-41 38Zm289-20 77-61-21 45-28 19 17 11-52 30Zm97-39 30-37-6 29 13 5-35 35-22-3Z" fill="#507a91" opacity=".8"/>
+    <path d="m144 198 24-26 21 19-16-7-6 7-5-4Zm250-13 23-18 18 21-19-12-4 6-4-3Zm51-6 22-27 19 17-18-7-5 8-3-4Z" fill="#a0c7ce"/>
+    <path d="m0 287 70-34 25 12 57-29 44 18 127-10 74 7 58-36 64 22 18-12v130H0Z" fill="#203b5e"/>
+    <path d="m0 312 133-36 56 22 69-18 68 10 69-25 45 2 84-27v114H0Z" fill="#172c4b"/>
+    <g fill="#142844"><path transform="translate(116 282) scale(0.85)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(131 277) scale(1.05)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(149 284) scale(0.56)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(398 274) scale(1.27)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(418 281) scale(0.76)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(462 263) scale(1.03)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(481 271) scale(0.64)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/><path transform="translate(82 286) scale(0.63)" d="M-2 1v-10h-12l8-14h-5l8-12h-5l8-19 8 19H3l8 12H6l8 14H2V1Z"/></g>
+    <g transform="translate(274 215)">
+      <ellipse rx="130" ry="34" cy="60" fill="#101e3a" opacity=".42"/>
+      <path d="m-100 0 46-24H54L100 0v18L55 47H-55l-45-29Z" fill="#253d5b"/>
+      <path d="m-100 15 45 23L0 44l55-6 45-23-17 31-26 6-15 16L0 84l-45-16-18-16-22-5Z" fill="url(#rock)"/>
+      <path d="m-100 15 45 23 10 30-26-23-13 2Z" fill="#3b6379"/>
+      <path d="m-55 38 55 6-22 13-23 11Z" fill="#35506a"/>
+      <path d="m0 44 55-6-13 30-42 16Z" fill="#203854"/>
+      <path d="m55 38 45-23-17 31-26 6-15 16Z" fill="#152d4b"/>
+      <path d="M-100 0-54-27H54L100 0 54 29H-54Z" fill="url(#rim)"/>
+      <path d="M-100 0-54 29H54L100 0v9L54 38H-54l-46-29Z" fill="#367982"/>
+      <path d="M-100 0-54 29v9l-46-29Z" fill="#72b8af"/><path d="M100 0 54 29v9l46-29Z" fill="#235d73"/>
+      <path d="m-92 0 41-23H51L92 0 51 24H-51Z" fill="#35667c"/>
+      <path d="m-80 0 35-19H45L80 0 45 20H-45Z" fill="none" stroke="#71b6b4"/>
+      <ellipse rx="61" ry="13" fill="#172f54" opacity=".65"/>
+      <ellipse rx="48" ry="9" fill="none" stroke="#98e5c9"/>
+      <path d="M-48 31H48m-74 4h52" stroke="#91c9b9" stroke-width="1.5" opacity=".65"/>
+    </g>
+    <g transform="translate(274 125)">
+      <path d="m-76-24 42 19 34-49 34 49 42-19-15 79L0 68l-61-13Z" fill="#b97638"/>
+      <path d="m-80-31 37 28 13-35 30 49 30-49L43-3l37-28-19 70L0 52l-61-13Z" fill="#cf813a"/>
+      <path d="m-80-31 40 29 40-58L40-2l40-29-19 63L0 44l-61-12Z" fill="url(#shine)"/>
+      <path d="m-80-31 19 63 24-5Z" fill="#ffdd76"/><path d="m80-31-19 63-24-5Z" fill="#ce7d38"/>
+      <path d="m-40-2 40-58v104Z" fill="#ffe290"/><path d="m0-60 40 58L0 44Z" fill="#f6b14d"/>
+      <path d="M-80-31-40-2 0-60 40-2 80-31" stroke="#fff2b5" fill="none" stroke-width="3"/>
+      <path d="M-61 32 0 44l61-12v6L0 51l-61-13Z" fill="#fff0ad"/>
+      <path d="M-60 40 0 53l60-13-2 12L0 65l-58-13Z" fill="#ffcd67"/>
+      <path d="M0 53 60 40l-2 12L0 65Z" fill="#e69338"/>
+      <path d="M-59 53 0 65l59-12v4L0 70l-59-13Z" fill="#fff0ad"/>
+      <path d="m0-25 17 24L0 26-17-1Z" fill="#9b5728" stroke="#fff3bf" stroke-width="2"/>
+      <path d="m0-20 13 19H-13Z" fill="#b2ffea"/><path d="M0 20 13-1H-13Z" fill="#31b6ae"/><path d="M0-20V20L13-1Z" fill="#137b8c"/>
+      <g fill="#fff2ad"><path d="m0-80 8 11-8 11-8-11ZM-81-45l6 8-6 8-6-8Zm162 0 6 8-6 8-6-8Z"/></g>
+      <g fill="#417c87"><path d="m-45 2 7 10-4 8-7-10Zm90 0-7 10 4 8 7-10Z"/></g>
+    </g>
+    <g fill="#abede1"><use href="#spark" transform="translate(161 122)"/><use href="#spark" transform="translate(368 170) scale(.65)"/><use href="#spark" transform="translate(231 270) scale(.38)"/><use href="#spark" transform="translate(347 249) scale(.7)"/></g>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg><span data-t="brand">Phobia-Safe Hub</span></a>
+      <nav hidden>
+        <button id="langButton" aria-haspopup="dialog" data-label="language"><svg><use href="#globe"/></svg><bdi id="langName"></bdi><svg class="small"><use href="#down"/></svg></button>
+        <button class="request outline" aria-haspopup="dialog"><svg><use href="#plus"/></svg><span data-t="request"></span></button>
+      </nav>
     </div>
   </header>
-
-  <main id="top" class="container main-shell">
-    <p class="tagline" data-i18n="portal.tagline">Zero-contact visual filter mods — install safely without seeing triggers.</p>
-
-    <div class="toolbar">
-      <input id="searchInput" class="input search-input" type="search" data-i18n-placeholder="portal.searchPlaceholder" placeholder="Search games..." />
-      <div id="categoryBar" class="category-bar" role="group" aria-label="Categories"></div>
-    </div>
-
-    <section aria-label="Games">
-      <div id="gamesGrid" class="games-grid"></div>
-      <div id="gamesEmpty" class="empty-state" hidden>
-        <span data-i18n="portal.empty.text">No mods in this category yet.</span>
-        <button id="emptyWishBtn" class="btn btn-secondary btn-sm" type="button" data-i18n="portal.empty.cta">+ Request this category</button>
+  <main class="wrap" id="top">
+    <section id="loading" aria-busy="true"><span class="loader"></span></section>
+    <div id="fault" class="empty" hidden><p role="alert" data-t="error">Could not load the catalog.</p><button class="outline" id="retry" data-t="retry">Retry</button></div>
+    <div id="content" hidden>
+      <div class="intro">
+        <div><h1 data-t="title"></h1><p data-t="tagline"></p></div>
+        <div class="tools">
+          <label class="control search"><svg><use href="#search"/></svg><input id="query" type="search" data-placeholder="search" data-label="search" autocomplete="off" dir="auto"></label>
+          <label class="control categories"><svg><use href="#filter"/></svg><select id="categories" data-label="category"></select><svg class="small"><use href="#down"/></svg></label>
+        </div>
       </div>
-    </section>
+      <p id="notice" role="status" hidden data-t="fallback"></p>
+      <section id="results" aria-live="polite"></section>
+      <div class="empty" id="empty" hidden>
+        <svg><use href="#search"/></svg><h2 data-t="empty"></h2>
+        <div class="actions"><button class="outline" id="clear" data-t="clear"></button><button class="primary request" data-t="request" aria-haspopup="dialog"></button></div>
+      </div>
+    </div>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span data-i18n="portal.footer.badge">MIT · Zero-Contact</span>
-      <div class="footer-links">
-        <a href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.volunteer">Volunteer Guide</a>
-        <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer" data-i18n="portal.footer.template">Mod Template</a>
+  <template id="game">
+    <article>
+      <div class="hero">
+        <svg class="scene" viewBox="0 0 520 340" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#scene"/></svg>
+        <div class="copy">
+          <div class="meta"><span class="verified"><svg><use href="#checked"/></svg><span data-t="verified"></span></span><span class="version"><bdi></bdi></span></div>
+          <h2><bdi></bdi></h2>
+          <p class="summary"></p>
+          <div class="actions">
+            <a class="download zip"><svg><use href="#download"/></svg><span data-t="zip"></span></a>
+            <a class="download fomod"><svg><use href="#box"/></svg><span data-t="fomod"></span></a>
+          </div>
+        </div>
       </div>
-    </div>
+      <div class="info">
+        <div class="spec"><span><svg><use href="#windows"/></svg><bdi class="platform"></bdi></span><bdi class="loader-name"></bdi><bdi class="code"></bdi></div>
+        <div class="links">
+          <a class="release" target="_blank" rel="noopener noreferrer"><span data-t="release"></span><svg><use href="#external"/></svg></a>
+          <button class="guide" aria-expanded="false"><svg><use href="#book"/></svg><span data-t="install"></span><svg class="small"><use href="#down"/></svg></button>
+        </div>
+      </div>
+      <section class="instructions" hidden>
+        <p data-t="requirement"></p>
+        <div class="methods">
+          <div><h3 data-t="manual"></h3><p data-t="zipHelp"></p></div>
+          <div><h3 data-t="manager"></h3><p data-t="fomodHelp"></p></div>
+        </div>
+        <p data-t="check"></p><p data-t="modLanguage"></p>
+        <a class="source" target="_blank" rel="noopener noreferrer"><svg><use href="#code"/></svg><span data-t="source"></span><svg><use href="#external"/></svg></a>
+      </section>
+    </article>
+  </template>
+  <footer class="wrap">
+    <a href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer"><svg><use href="#code"/></svg><span data-t="github"></span></a>
+    <a id="contribute" target="_blank" rel="noopener noreferrer" data-t="volunteer"></a>
+    <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer" data-t="template"></a>
+    <a class="license" href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>
   </footer>
-
-  <dialog id="wishDialog" class="wish-dialog" aria-labelledby="wishDialogTitle">
-    <form id="wishForm" class="wish-form" novalidate>
-      <div class="dialog-head">
-        <h2 id="wishDialogTitle" data-i18n="portal.wish.title">Request a Game</h2>
-        <button id="closeWishBtn" class="icon-close" type="button" aria-label="Close">×</button>
-      </div>
-      <label class="field">
-        <span data-i18n="portal.wish.gameLabel">Game Title</span>
-        <input id="wishGame" class="input" type="text" required data-i18n-placeholder="portal.wish.gamePlaceholder" placeholder="e.g., Example Game" />
-      </label>
-      <label class="field">
-        <span data-i18n="portal.wish.categoryLabel">Category</span>
-        <select id="wishCategory" class="select"></select>
-      </label>
-      <label class="field">
-        <span data-i18n="portal.wish.notesLabel">Notes (optional, no trigger details)</span>
-        <textarea id="wishNotes" class="input textarea" rows="2" data-i18n-placeholder="portal.wish.notesPlaceholder" placeholder="e.g., Single-player, latest Steam build"></textarea>
-      </label>
-      <p id="wishError" class="form-error" hidden></p>
-      <div class="dialog-actions">
-        <button id="cancelWishBtn" class="btn btn-ghost btn-sm" type="button" data-i18n="portal.wish.cancel">Cancel</button>
-        <button type="submit" class="btn btn-primary btn-sm" data-i18n="portal.wish.submit">Submit on GitHub</button>
-      </div>
+  <dialog id="languages" aria-labelledby="languageTitle">
+    <div class="dialog-head"><h2 id="languageTitle" data-t="language"></h2><button class="close" data-label="close">×</button></div>
+    <label class="control"><svg><use href="#search"/></svg><input id="find" type="search" autocomplete="off" data-placeholder="findLanguage" data-label="findLanguage" dir="auto"></label>
+    <button id="auto"><svg><use href="#globe"/></svg><span data-t="auto"></span></button>
+    <div id="choices"></div><p id="none" hidden data-t="noLanguage" role="status"></p>
+  </dialog>
+  <dialog id="wish" aria-labelledby="wishTitle">
+    <div class="dialog-head"><h2 id="wishTitle" data-t="request"></h2><button class="close" data-label="close">×</button></div>
+    <p class="help" data-t="hint"></p>
+    <form id="wishForm" novalidate>
+      <label><span data-t="name"></span><input id="wishGame" maxlength="100" required dir="auto" aria-describedby="validation"></label>
+      <p id="validation" role="alert" hidden data-t="validation"></p>
+      <label><span data-t="category"></span><select id="wishCategory" required></select></label>
+      <label><span data-t="notes"></span><textarea id="wishNotes" rows="2" maxlength="400" dir="auto"></textarea></label>
+      <small data-t="privacy"></small>
+      <div class="actions"><button type="button" class="close" data-t="cancel"></button><button class="primary" type="submit"><span data-t="submit"></span><svg><use href="#external"/></svg></button></div>
     </form>
   </dialog>
-
   <script type="module" src="./app.js"></script>
 </body>
 </html>

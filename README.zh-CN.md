@@ -8,10 +8,18 @@
 - **0 号样板**：[《为了吾王（初代）》— FTK-TargetEntityFilter](https://github.com/down1982/FTK-TargetEntityFilter)
 - **协作模板**：[open-mod-template](https://github.com/down1982/open-mod-template)
 
+## 网站语言和下载
+
+[中文入口](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN) · [English](https://down1982.github.io/phobia-safe-gaming-hub/?lang=en-US)
+
+门户提供 104 个语言及地区选项。点击地球图标，可按本地名称、英文名或语言代码搜索。使用 `?lang=ja` 等链接只影响本次访问，手动选择会保存在浏览器中。「跟随浏览器」会清除偏好。缺少译文时使用英语。部分译文由 AI 辅助生成，欢迎母语者校对。
+
+《为了吾王》初代 v1.2.0 提供 ZIP 手动安装和 FOMOD 管理器安装。游戏内 Mod 目前支持简体中文和英语。安装说明可在页面内展开。分类只显示中性编号。
+
 ## 目录结构
 | 路径 | 用途 |
 | :--- | :--- |
-| `portal/` | 单屏双语静态补丁库页面（GitHub Pages） |
+| `portal/` | 单屏多语言静态模组库（GitHub Pages） |
 | `catalog/` | 脱敏抽象类别与游戏目录 JSON |
 | `adapters/` | 游戏无关的 Unity BepInEx 5 通用内核（`PhobiaSafe.Unity.Core`）与扩展路线图 |
 | `spec/` 与 `rule-packs/` | 规则包 v2 Schema 与物理隔离的内部 ID 规则包 |

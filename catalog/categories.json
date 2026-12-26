@@ -2,43 +2,23 @@
   "categories": [
     {
       "code": "Category-LR01",
-      "shortCode": "LR01",
-      "labelEn": "Limbless Crawling",
-      "labelZh": "无足爬行",
-      "icon": "wave",
-      "accent": "#5B8FB9"
+      "shortCode": "LR01"
     },
     {
       "code": "Category-AR01",
-      "shortCode": "AR01",
-      "labelEn": "Multi-Legged Web",
-      "labelZh": "多足织网",
-      "icon": "hex",
-      "accent": "#7C83BC"
+      "shortCode": "AR01"
     },
     {
       "code": "Category-IN01",
-      "shortCode": "IN01",
-      "labelEn": "Winged Swarm",
-      "labelZh": "翅类群集",
-      "icon": "diamond",
-      "accent": "#6FA88E"
+      "shortCode": "IN01"
     },
     {
       "code": "Category-AQ01",
-      "shortCode": "AQ01",
-      "labelEn": "Deep-Water Tentacles",
-      "labelZh": "深水触须",
-      "icon": "ring",
-      "accent": "#4F8A8B"
+      "shortCode": "AQ01"
     },
     {
       "code": "Category-CL01",
-      "shortCode": "CL01",
-      "labelEn": "Clustered Pores",
-      "labelZh": "密集孔洞",
-      "icon": "grid",
-      "accent": "#A084CA"
+      "shortCode": "CL01"
     }
   ]
 }

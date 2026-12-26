@@ -7,13 +7,30 @@
       "status": "verified",
       "engine": "unity-mono-bepinex5",
       "engineShort": "Unity",
-      "categories": ["Category-LR01"],
-      "modes": ["singleplayer-spawn-replace", "coop-visual-only"],
+      "categories": [
+        "Category-LR01"
+      ],
+      "modes": [
+        "singleplayer-spawn-replace",
+        "coop-visual-only"
+      ],
       "repoUrl": "https://github.com/down1982/FTK-TargetEntityFilter",
-      "fomodUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.1.0/FTKTargetEntityFilter-v1.1.0-FOMOD.zip",
-      "standaloneUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.1.0/FTKTargetEntityFilter-v1.1.0-Standalone.zip",
+      "fomodUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.2.0/FTKTargetEntityFilter-v1.2.0-FOMOD.zip",
+      "standaloneUrl": "https://github.com/down1982/FTK-TargetEntityFilter/releases/download/v1.2.0/FTKTargetEntityFilter-v1.2.0-Standalone.zip",
       "rulePackPath": "rule-packs/for-the-king-1/category-lr01.rules.json",
-      "version": "1.1.0"
+      "version": "1.2.0",
+      "titleKey": "portal.game",
+      "summaryKey": "portal.summary",
+      "platform": "Windows x64",
+      "loader": "BepInEx 5",
+      "aliases": [
+        "FTK",
+        "For The King 1",
+        "为了吾王",
+        "為了吾王",
+        "フォー・ザ・キング",
+        "포더킹"
+      ]
     }
   ]
 }
