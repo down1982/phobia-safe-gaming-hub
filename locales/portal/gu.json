@@ -48,5 +48,12 @@
   "portal.library": "મોડ લાઇબ્રેરી",
   "portal.roadmap": "ગેમ એન્જિન રોડમેપ",
   "portal.available": "ઉપલબ્ધ",
-  "portal.planned": "આયોજિત"
+  "portal.planned": "આયોજિત",
+  "portal.menu": "મેનુ",
+  "portal.engineIntro": "એન્જિન સપોર્ટ હોવા છતાં દરેક ગેમ માટે અલગ મોડ જરૂરી છે. ઉપલબ્ધ ગેમ્સ માટે મોડ લાઇબ્રેરી જુઓ.",
+  "portal.nextGame": "આગળ કઈ ગેમને સપોર્ટ કરવી જોઈએ?",
+  "portal.theme": "થીમ",
+  "portal.system": "સિસ્ટમ થીમ વાપરો",
+  "portal.light": "હળવી",
+  "portal.dark": "ઘેરી"
 }

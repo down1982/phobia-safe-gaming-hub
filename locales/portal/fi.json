@@ -48,5 +48,12 @@
   "portal.library": "Modikirjasto",
   "portal.roadmap": "Pelimoottorien tiekartta",
   "portal.available": "Saatavilla",
-  "portal.planned": "Suunnitteilla"
+  "portal.planned": "Suunnitteilla",
+  "portal.menu": "Valikko",
+  "portal.engineIntro": "Vaikka pelimoottoria tuetaan, jokainen peli tarvitsee oman modinsa. Katso kirjastosta, mitä pelejä on saatavilla.",
+  "portal.nextGame": "Minkä pelin mukautamme seuraavaksi?",
+  "portal.theme": "Teema",
+  "portal.system": "Käytä järjestelmän teemaa",
+  "portal.light": "Vaalea",
+  "portal.dark": "Tumma"
 }

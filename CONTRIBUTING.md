@@ -4,8 +4,8 @@
 
 Thank you for helping make games safer and more accessible for everyone!
 
-## 1. For Players — Submit a Zero-Contact Wish
-Use the **Wish Wall** on the [web portal](https://down1982.github.io/phobia-safe-gaming-hub/) or open a [Game Wish Issue](https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=game_wish.yml). You only need to share the **game name**, **engine (if known)**, and an **abstract category code**—never describe trigger details.
+## 1. Request a game
+Select **Request a game** on the [website](https://down1982.github.io/phobia-safe-gaming-hub/?lang=en-US#request) or open a [game request](https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=game_wish.yml). Enter a game title and a category code. The engine and notes are optional. Leave out images and sensitive details. The website opens a draft on GitHub. If you submit it, your request and GitHub username will be public.
 
 ## 2. For Volunteers & AI Agents — Adapt a New Game (Rule Pack v2)
 1. Prepare a **local, gitignored** keyword file (e.g., `private-keywords.local.txt`). Never commit it.

@@ -48,5 +48,12 @@
   "portal.library": "मोड पुस्तकालय",
   "portal.roadmap": "गेम इन्जिन रोडम्याप",
   "portal.available": "उपलब्ध",
-  "portal.planned": "योजनाबद्ध"
+  "portal.planned": "योजनाबद्ध",
+  "portal.menu": "मेनु",
+  "portal.engineIntro": "इन्जिनको समर्थन भए पनि प्रत्येक खेलका लागि छुट्टै मोड चाहिन्छ। उपलब्ध खेल हेर्न मोड पुस्तकालय हेर्नुहोस्।",
+  "portal.nextGame": "अब कुन खेललाई समर्थन गरौँ?",
+  "portal.theme": "थिम",
+  "portal.system": "प्रणालीको थिम प्रयोग गर्नुहोस्",
+  "portal.light": "उज्यालो",
+  "portal.dark": "गाढा"
 }

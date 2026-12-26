@@ -48,5 +48,12 @@
   "portal.library": "Puna mod",
   "portal.roadmap": "Mahere mō ngā pūkaha kēmu",
   "portal.available": "E wātea ana",
-  "portal.planned": "Kua whakamaheretia"
+  "portal.planned": "Kua whakamaheretia",
+  "portal.menu": "Tahua",
+  "portal.engineIntro": "Ahakoa e tautokona ana te pūkaha kēmu, me whai mod motuhake ia kēmu. Tirohia te puna mod mō ngā kēmu e wātea ana.",
+  "portal.nextGame": "Ko tēhea kēmu hei whakarite mā tātou ā muri ake?",
+  "portal.theme": "Āhua",
+  "portal.system": "Whakamahia te āhua pūnaha",
+  "portal.light": "Mārama",
+  "portal.dark": "Pōuri"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Knjižnica modov",
   "portal.roadmap": "Načrt podpore za pogone",
   "portal.available": "Na voljo",
-  "portal.planned": "Načrtovano"
+  "portal.planned": "Načrtovano",
+  "portal.menu": "Meni",
+  "portal.engineIntro": "Tudi ob podpori pogona vsaka igra potrebuje svoj mod. Podprte igre poiščite v knjižnici modov.",
+  "portal.nextGame": "Katero igro naj prilagodimo naslednjo?",
+  "portal.theme": "Tema",
+  "portal.system": "Po sistemskih nastavitvah",
+  "portal.light": "Svetla",
+  "portal.dark": "Temna"
 }

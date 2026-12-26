@@ -62,12 +62,16 @@ async function switchLanguage(choice, remember = false) {
   document.documentElement.dir = current.dir || 'ltr';
   document.title = t('brand') + ' · ' + t('initiative');
   $('meta[name="description"]').content = t('mission');
+  $('meta[property="og:title"]').content = document.title;
+  $('meta[property="og:description"]').content = t('mission');
   $('#notice').hidden = actual === selected;
   $('#langName').textContent = current.name;
   $('#langButton').title = t('language') + ' · ' + current.name;
   $('#contribute').href = repo + '/blob/main/CONTRIBUTING' + (actual.startsWith('zh') ? '.zh-CN' : '') + '.md';
   $('#footerContribute').href = $('#contribute').href;
   translate(document);
+  $('#langButton').setAttribute('aria-label', $('#langButton').title);
+  for (const button of document.querySelectorAll('[data-mode]')) button.title = t(button.dataset.mode);
   renderEngines();
   updateCategories();
   renderGames();
@@ -88,7 +92,7 @@ function gameTitle(game) {
 }
 
 function renderEngines() {
-  const list = $('#engines');
+  const list = $('#engineList');
   list.replaceChildren();
   for (const engine of engines) {
     const row = $('#engine').content.firstElementChild.cloneNode(true);
@@ -102,45 +106,61 @@ function renderEngines() {
   }
 }
 
-function selectTab(panel, focus = false) {
-  const showEngines = panel === 'engines';
-  $('.tools').hidden = showEngines;
-  for (const tab of document.querySelectorAll('[role=tab]')) {
-    const id = tab.getAttribute('aria-controls');
-    const selected = id === panel;
-    tab.setAttribute('aria-selected', String(selected));
-    tab.tabIndex = selected ? 0 : -1;
-    document.getElementById(id).hidden = !selected;
-    if (focus && selected) tab.focus({ preventScroll:true });
+function wireNavigation() {
+  const button = $('#navButton');
+  const menu = $('#navigation');
+  function openMenu(show, focus = false) {
+    if (menu.classList.contains('open') === show) return;
+    menu.classList.toggle('open', show);
+    button.setAttribute('aria-expanded', String(show));
+    button.querySelector('use').setAttribute('href', show ? '#close' : '#menu');
+    if (focus) (show ? menu.querySelector('a') : button).focus({preventScroll:true});
+  }
+  button.onclick = () => openMenu(!menu.classList.contains('open'), true);
+  document.addEventListener('click', event => {
+    if (!button.contains(event.target)) openMenu(false);
+  });
+  document.addEventListener('focusin', event => {
+    if (!menu.contains(event.target) && !button.contains(event.target)) openMenu(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('open')) openMenu(false, true);
+  });
+  window.addEventListener('resize', () => {
+    if (!button.offsetWidth) openMenu(false);
+  });
+  $('#browse').onclick = event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== '#mods') history.pushState(null, '', '#mods');
+    $('#query').focus({preventScroll:true});
+    $('#mods').scrollIntoView({block:'start'});
+  };
+  // A deep link may have been followed before the localized content was visible.
+  if (['#mods', '#engines', '#request'].includes(location.hash)) {
+    $(location.hash).scrollIntoView({behavior:'instant'});
   }
 }
 
-function wireDirectory() {
-  const syncHash = () => selectTab(location.hash === '#engines' ? 'engines' : 'mods');
-  syncHash();
-  window.addEventListener('hashchange', syncHash);
-  for (const tab of document.querySelectorAll('[role=tab]')) {
-    tab.onclick = () => {
-      const id = tab.getAttribute('aria-controls');
-      selectTab(id, true);
-      history.replaceState(null, '', '#' + id);
-    };
-    tab.onkeydown = event => {
-      if (!['ArrowRight','ArrowLeft','Home','End'].includes(event.key)) return;
-      event.preventDefault();
-      const other = tab.id === 'tab-mods' ? 'engines' : 'mods';
-      const next = event.key === 'Home' ? 'mods' : event.key === 'End' ? 'engines' : other;
-      $('#tab-' + next).click();
+function wireThemes() {
+  const root = document.documentElement;
+  const buttons = document.querySelectorAll('[data-mode]');
+  const reflect = mode => {
+    for (const item of buttons) item.setAttribute('aria-pressed', String(item.dataset.mode === mode));
+  };
+  reflect(root.dataset.theme || 'system');
+  for (const item of buttons) {
+    item.onclick = () => {
+      const mode = item.dataset.mode;
+      if (mode === 'system') delete root.dataset.theme;
+      else root.dataset.theme = mode;
+      reflect(mode);
+      try {
+        if (mode === 'system') localStorage.removeItem('psgh-theme');
+        else localStorage.setItem('psgh-theme',mode);
+      } catch { /* Keep the selection in memory for the current page. */ }
     };
   }
-  $('#browse').onclick = event => {
-    event.preventDefault();
-    selectTab('mods');
-    history.replaceState(null, '', '#mods');
-    $('#query').focus({preventScroll:true});
-    $('#directory').scrollIntoView({block:'start'});
-  };
-  if (['#mods', '#engines'].includes(location.hash)) $('#directory').scrollIntoView({block:'start'});
 }
 
 function renderGames() {
@@ -157,7 +177,7 @@ function renderGames() {
     const card = $('#game').content.firstElementChild.cloneNode(true);
     translate(card);
     const el = key => card.querySelector(key);
-    el('h2 bdi').textContent = gameTitle(game);
+    el('h3 bdi').textContent = gameTitle(game);
     el('.version bdi').textContent = 'v' + game.version;
     el('.version').setAttribute('aria-label', t('release') + ' · v' + game.version);
     el('.verified').hidden = game.status !== 'verified';
@@ -292,7 +312,8 @@ function submit(event) {
 }
 
 function wire() {
-  wireDirectory();
+  wireNavigation();
+  wireThemes();
   $('#query').oninput = renderGames;
   $('#categories').onchange = renderGames;
   $('#clear').onclick = () => {
@@ -336,6 +357,8 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
+    import('./horizon.js').then(({drawHorizon}) => drawHorizon($('#horizon')))
+      .catch(() => { /* A CSS sunset stays in place if the illustration is unavailable. */ });
   } catch (error) {
     console.error(error);
     $('#fault').hidden = false;

@@ -48,5 +48,12 @@
   "portal.library": "ମୋଡ୍ ଲାଇବ୍ରେରୀ",
   "portal.roadmap": "ଗେମ୍ ଇଞ୍ଜିନ୍ ରୋଡମ୍ୟାପ୍",
   "portal.available": "ଉପଲବ୍ଧ",
-  "portal.planned": "ଯୋଜନାଭୁକ୍ତ"
+  "portal.planned": "ଯୋଜନାଭୁକ୍ତ",
+  "portal.menu": "ମେନୁ",
+  "portal.engineIntro": "ଇଞ୍ଜିନ୍ ସମର୍ଥନ ଥିଲେ ମଧ୍ୟ ପ୍ରତ୍ୟେକ ଗେମ୍ ପାଇଁ ଅଲଗା ମୋଡ୍ ଦରକାର। ଉପଲବ୍ଧ ଗେମ୍ ପାଇଁ ମୋଡ୍ ଲାଇବ୍ରେରୀ ଦେଖନ୍ତୁ।",
+  "portal.nextGame": "ପରବର୍ତ୍ତୀ କେଉଁ ଗେମ୍‌କୁ ସମର୍ଥନ କରିବା ଉଚିତ?",
+  "portal.theme": "ଥିମ୍",
+  "portal.system": "ସିଷ୍ଟମ୍ ଥିମ୍ ବ୍ୟବହାର କରନ୍ତୁ",
+  "portal.light": "ହାଲୁକା",
+  "portal.dark": "ଗାଢ଼"
 }

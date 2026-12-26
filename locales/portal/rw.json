@@ -48,5 +48,12 @@
   "portal.library": "Isomero rya mods",
   "portal.roadmap": "Gahunda za moteri z’imikino",
   "portal.available": "Birahari",
-  "portal.planned": "Byateganyijwe"
+  "portal.planned": "Byateganyijwe",
+  "portal.menu": "Menyu",
+  "portal.engineIntro": "Nubwo moteri y’umukino yaba ishyigikiwe, buri mukino ukenera mod yawo. Reba mu isomero rya mods imikino ihari.",
+  "portal.nextGame": "Ni uwuhe mukino twakosora ubutaha?",
+  "portal.theme": "Imiterere",
+  "portal.system": "Koresha imiterere ya sisitemu",
+  "portal.light": "Urumuri",
+  "portal.dark": "Umwijima"
 }

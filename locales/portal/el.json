@@ -48,5 +48,12 @@
   "portal.library": "Βιβλιοθήκη mod",
   "portal.roadmap": "Οδικός χάρτης μηχανών παιχνιδιών",
   "portal.available": "Διαθέσιμο",
-  "portal.planned": "Προγραμματισμένο"
+  "portal.planned": "Προγραμματισμένο",
+  "portal.menu": "Μενού",
+  "portal.engineIntro": "Ακόμη και με υποστήριξη μηχανής παιχνιδιού, κάθε παιχνίδι χρειάζεται το δικό του mod. Δείτε τα διαθέσιμα παιχνίδια στη βιβλιοθήκη mod.",
+  "portal.nextGame": "Ποιο παιχνίδι να προσαρμόσουμε μετά;",
+  "portal.theme": "Θέμα",
+  "portal.system": "Ρύθμιση συστήματος",
+  "portal.light": "Ανοιχτόχρωμο",
+  "portal.dark": "Σκούρο"
 }

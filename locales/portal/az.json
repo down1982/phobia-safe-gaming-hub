@@ -48,5 +48,12 @@
   "portal.library": "Mod kitabxanası",
   "portal.roadmap": "Oyun mühərrikləri yol xəritəsi",
   "portal.available": "Mövcuddur",
-  "portal.planned": "Planlaşdırılıb"
+  "portal.planned": "Planlaşdırılıb",
+  "portal.menu": "Menyu",
+  "portal.engineIntro": "Oyun mühərriki dəstəklənsə belə, hər oyun üçün ayrıca mod lazımdır. Dəstəklənən oyunlara mod kitabxanasında baxın.",
+  "portal.nextGame": "Növbəti hansı oyunu uyğunlaşdıraq?",
+  "portal.theme": "Mövzu",
+  "portal.system": "Sistem mövzusundan istifadə et",
+  "portal.light": "Açıq",
+  "portal.dark": "Tünd"
 }

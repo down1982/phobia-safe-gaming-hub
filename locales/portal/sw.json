@@ -48,5 +48,12 @@
   "portal.library": "Maktaba ya mod",
   "portal.roadmap": "Mpango wa injini za michezo",
   "portal.available": "Inapatikana",
-  "portal.planned": "Imepangwa"
+  "portal.planned": "Imepangwa",
+  "portal.menu": "Menyu",
+  "portal.engineIntro": "Hata injini ikiungwa mkono, kila mchezo unahitaji mod yake. Angalia maktaba ya mod ili kuona michezo inayopatikana.",
+  "portal.nextGame": "Ni mchezo gani tuunge mkono unaofuata?",
+  "portal.theme": "Mandhari",
+  "portal.system": "Tumia mandhari ya mfumo",
+  "portal.light": "Nuru",
+  "portal.dark": "Giza"
 }

@@ -48,5 +48,12 @@
   "portal.library": "모드 라이브러리",
   "portal.roadmap": "게임 엔진 로드맵",
   "portal.available": "사용 가능",
-  "portal.planned": "예정"
+  "portal.planned": "예정",
+  "portal.menu": "메뉴",
+  "portal.engineIntro": "엔진을 지원해도 게임마다 별도의 모드가 필요합니다. 지원 게임은 모드 라이브러리에서 확인하세요.",
+  "portal.nextGame": "다음으로 어떤 게임을 지원하면 좋을까요?",
+  "portal.theme": "테마",
+  "portal.system": "시스템 설정 사용",
+  "portal.light": "라이트",
+  "portal.dark": "다크"
 }

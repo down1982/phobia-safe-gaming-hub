@@ -48,5 +48,12 @@
   "portal.library": "Laburaren mods",
   "portal.roadmap": "Tsarin injinan wasanni",
   "portal.available": "Akwai",
-  "portal.planned": "An tsara"
+  "portal.planned": "An tsara",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Ko da injin wasa yana da tallafi, kowane wasa na buƙatar mod nasa. Duba kundin mods don ganin wasannin da ake da su.",
+  "portal.nextGame": "Wane wasa za mu daidaita na gaba?",
+  "portal.theme": "Jigo",
+  "portal.system": "Yi amfani da jigon tsarin",
+  "portal.light": "Haske",
+  "portal.dark": "Duhu"
 }

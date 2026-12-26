@@ -48,5 +48,12 @@
   "portal.library": "Libreria di mod",
   "portal.roadmap": "Roadmap dei motori",
   "portal.available": "Disponibile",
-  "portal.planned": "In programma"
+  "portal.planned": "In programma",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Anche con il supporto al motore, ogni gioco ha bisogno di una mod dedicata. Consulta la libreria per i giochi disponibili.",
+  "portal.nextGame": "Quale gioco dovremmo adattare come prossimo?",
+  "portal.theme": "Tema",
+  "portal.system": "Usa il tema del sistema",
+  "portal.light": "Chiaro",
+  "portal.dark": "Scuro"
 }

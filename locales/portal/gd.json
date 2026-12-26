@@ -48,5 +48,12 @@
   "portal.library": "Leabharlann nam modhan",
   "portal.roadmap": "Mapa-rathaid nan einnseanan geama",
   "portal.available": "Ri fhaighinn",
-  "portal.planned": "Air a phlanadh"
+  "portal.planned": "Air a phlanadh",
+  "portal.menu": "Clàr-taice",
+  "portal.engineIntro": "Fiù ’s le taic dhan einnsean, tha feum aig gach geama air a mhod fhèin. Thoir sùil san leabharlann airson nan geamannan a tha rim faighinn.",
+  "portal.nextGame": "Dè an geama a bu chòir dhuinn atharrachadh an ath thuras?",
+  "portal.theme": "Cuspair",
+  "portal.system": "Cleachd cuspair an t-siostaim",
+  "portal.light": "Soilleir",
+  "portal.dark": "Dorcha"
 }

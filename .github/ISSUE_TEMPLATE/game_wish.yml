@@ -1,11 +1,13 @@
-name: Game Wish / 匿名零接触许愿
+name: Request a game / 申请游戏适配
 description: Request protection for a game using abstract category codes only / 仅使用抽象类别编号提交游戏无障碍许愿
 labels: ["wish", "zero-contact"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Zero-Contact Notice / 零接触提示**: You do **not** need to name, link, or describe any triggering entity. Simply pick an abstract category code below.
+        This issue and your GitHub username will be public when you submit it. Choose a category code and leave out images, links and sensitive details.
+
+        提交后，申请内容和你的 GitHub 用户名将公开显示。请选择分类编号，请勿添加图片、链接或敏感描述。
   - type: input
     id: game
     attributes:

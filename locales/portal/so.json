@@ -48,5 +48,12 @@
   "portal.library": "Maktabadda mods-ka",
   "portal.roadmap": "Qorshaha matoorada ciyaaraha",
   "portal.available": "Waa la heli karaa",
-  "portal.planned": "La qorsheeyey"
+  "portal.planned": "La qorsheeyey",
+  "portal.menu": "Liiska",
+  "portal.engineIntro": "Xitaa marka mashiinka ciyaarta la taageero, ciyaar kastaa waxay u baahan tahay mod u gaar ah. Ka eeg maktabadda mods-ka ciyaaraha la heli karo.",
+  "portal.nextGame": "Ciyaartee ayaan xigta u habaynaynaa?",
+  "portal.theme": "Muuqaal",
+  "portal.system": "Adeegso muuqaalka nidaamka",
+  "portal.light": "Iftiin",
+  "portal.dark": "Mugdi"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Biblioteko de modifoj",
   "portal.roadmap": "Plano pri ludmotoroj",
   "portal.available": "Disponebla",
-  "portal.planned": "Planita"
+  "portal.planned": "Planita",
+  "portal.menu": "Menuo",
+  "portal.engineIntro": "Eĉ se la ludmotoro estas subtenata, ĉiu ludo bezonas propran modifon. Kontrolu la bibliotekon por vidi disponeblajn ludojn.",
+  "portal.nextGame": "Kiun ludon ni adaptu poste?",
+  "portal.theme": "Etoso",
+  "portal.system": "Uzi sisteman etoson",
+  "portal.light": "Hela",
+  "portal.dark": "Malhela"
 }

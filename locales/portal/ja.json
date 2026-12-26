@@ -48,5 +48,12 @@
   "portal.library": "MODライブラリ",
   "portal.roadmap": "ゲームエンジン対応ロードマップ",
   "portal.available": "利用可能",
-  "portal.planned": "予定"
+  "portal.planned": "予定",
+  "portal.menu": "メニュー",
+  "portal.engineIntro": "エンジンに対応していても、ゲームごとにMODが必要です。対応ゲームはMODライブラリをご確認ください。",
+  "portal.nextGame": "次はどのゲームに対応してほしいですか？",
+  "portal.theme": "テーマ",
+  "portal.system": "システム設定に従う",
+  "portal.light": "ライト",
+  "portal.dark": "ダーク"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Faletusi o mods",
   "portal.roadmap": "Fuafuaga o afi taaloga",
   "portal.available": "Ua avanoa",
-  "portal.planned": "Ua fuafuaina"
+  "portal.planned": "Ua fuafuaina",
+  "portal.menu": "Lisi",
+  "portal.engineIntro": "E tusa lava pe lagolagoina le afi o le taaloga, e manaʻomia e taaloga taʻitasi lana lava mod. Vaai i le faletusi o mods mo taaloga o loo avanoa.",
+  "portal.nextGame": "O le ā le taaloga e tatau ona tatou fetuunaʻi i le isi?",
+  "portal.theme": "Autū",
+  "portal.system": "Faaaogā le autū o le faiga",
+  "portal.light": "Malamalama",
+  "portal.dark": "Pogisa"
 }

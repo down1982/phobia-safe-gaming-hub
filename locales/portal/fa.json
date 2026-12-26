@@ -48,5 +48,12 @@
   "portal.library": "کتابخانه مودها",
   "portal.roadmap": "نقشه راه موتورهای بازی",
   "portal.available": "در دسترس",
-  "portal.planned": "برنامه‌ریزی‌شده"
+  "portal.planned": "برنامه‌ریزی‌شده",
+  "portal.menu": "منو",
+  "portal.engineIntro": "با وجود پشتیبانی از موتور، هر بازی به مود جداگانه نیاز دارد. بازی‌های موجود را در کتابخانه مود ببینید.",
+  "portal.nextGame": "بازی بعدی که پشتیبانی کنیم کدام باشد؟",
+  "portal.theme": "پوسته",
+  "portal.system": "استفاده از پوسته سیستم",
+  "portal.light": "روشن",
+  "portal.dark": "تیره"
 }

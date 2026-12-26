@@ -48,5 +48,12 @@
   "portal.library": "បណ្ណាល័យម៉ូដ",
   "portal.roadmap": "ផែនការរួមបញ្ចូលម៉ាស៊ីនហ្គេម",
   "portal.available": "មានប្រើ",
-  "portal.planned": "គ្រោងទុក"
+  "portal.planned": "គ្រោងទុក",
+  "portal.menu": "ម៉ឺនុយ",
+  "portal.engineIntro": "ទោះបីគាំទ្រម៉ាស៊ីនហ្គេមក៏ដោយ ហ្គេមនីមួយៗត្រូវការម៉ូដផ្ទាល់ខ្លួន។ សូមមើលហ្គេមដែលមានក្នុងបណ្ណាល័យម៉ូដ។",
+  "portal.nextGame": "តើគួរគាំទ្រហ្គេមណាបន្ទាប់?",
+  "portal.theme": "រូបរាង",
+  "portal.system": "ប្រើរូបរាងប្រព័ន្ធ",
+  "portal.light": "ភ្លឺ",
+  "portal.dark": "ងងឹត"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Mod-Bibliothek",
   "portal.roadmap": "Roadmap für Spiel-Engines",
   "portal.available": "Verfügbar",
-  "portal.planned": "Geplant"
+  "portal.planned": "Geplant",
+  "portal.menu": "Menü",
+  "portal.engineIntro": "Auch bei unterstützter Engine braucht jedes Spiel einen eigenen Mod. Verfügbare Spiele findest du in der Mod-Bibliothek.",
+  "portal.nextGame": "Welches Spiel sollen wir als Nächstes anpassen?",
+  "portal.theme": "Darstellung",
+  "portal.system": "Systemdarstellung verwenden",
+  "portal.light": "Hell",
+  "portal.dark": "Dunkel"
 }

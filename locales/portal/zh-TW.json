@@ -48,5 +48,12 @@
   "portal.library": "模組庫",
   "portal.roadmap": "引擎規劃",
   "portal.available": "已推出",
-  "portal.planned": "規劃中"
+  "portal.planned": "規劃中",
+  "portal.menu": "選單",
+  "portal.engineIntro": "即使支援遊戲引擎，每款遊戲仍需個別製作模組。請至模組庫查看目前支援的遊戲。",
+  "portal.nextGame": "接下來你希望我們支援哪款遊戲？",
+  "portal.theme": "外觀",
+  "portal.system": "跟隨系統",
+  "portal.light": "淺色",
+  "portal.dark": "深色"
 }

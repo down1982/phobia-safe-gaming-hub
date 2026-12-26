@@ -48,5 +48,12 @@
   "portal.library": "Librerija tal-mods",
   "portal.roadmap": "Pjan direzzjonali tal-magni tal-logħob",
   "portal.available": "Disponibbli",
-  "portal.planned": "Ippjanat"
+  "portal.planned": "Ippjanat",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Anki jekk il-magna tkun appoġġata, kull logħba teħtieġ il-mod tagħha. Iċċekkja l-librerija għal-logħob disponibbli.",
+  "portal.nextGame": "Liema logħba għandna nadattaw wara?",
+  "portal.theme": "Tema",
+  "portal.system": "Uża t-tema tas-sistema",
+  "portal.light": "Ċar",
+  "portal.dark": "Skur"
 }

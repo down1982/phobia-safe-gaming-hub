@@ -48,5 +48,12 @@
   "portal.library": "Ọba akwụkwọ mods",
   "portal.roadmap": "Atụmatụ injin egwuregwu",
   "portal.available": "Dị",
-  "portal.planned": "E mere atụmatụ"
+  "portal.planned": "E mere atụmatụ",
+  "portal.menu": "Nchịkọta nhọrọ",
+  "portal.engineIntro": "Ọ bụrụgodị na injin egwuregwu nwere nkwado, egwuregwu ọ bụla chọrọ mod nke ya. Lelee ọba akwụkwọ mods maka egwuregwu dị.",
+  "portal.nextGame": "Egwuregwu nke ọzọ anyị ga-emegharị bụ nke aṅaa?",
+  "portal.theme": "Isiokwu",
+  "portal.system": "Jiri isiokwu sistemụ",
+  "portal.light": "Ìhè",
+  "portal.dark": "Ọchịchịrị"
 }

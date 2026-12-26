@@ -48,5 +48,12 @@
   "portal.library": "คลังม็อด",
   "portal.roadmap": "แผนงานการรองรับเอนจินเกม",
   "portal.available": "พร้อมใช้งาน",
-  "portal.planned": "วางแผนไว้"
+  "portal.planned": "วางแผนไว้",
+  "portal.menu": "เมนู",
+  "portal.engineIntro": "แม้จะรองรับเอนจินแล้ว แต่แต่ละเกมก็ยังต้องมีม็อดของตัวเอง ดูเกมที่รองรับได้ในคลังม็อด",
+  "portal.nextGame": "เกมใดที่อยากให้เรารองรับเป็นเกมถัดไป",
+  "portal.theme": "ธีม",
+  "portal.system": "ตามระบบ",
+  "portal.light": "สว่าง",
+  "portal.dark": "มืด"
 }

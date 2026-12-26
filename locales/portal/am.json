@@ -48,5 +48,12 @@
   "portal.library": "የሞድ ቤተ-መጻሕፍት",
   "portal.roadmap": "የጨዋታ ሞተር ዕቅድ",
   "portal.available": "ይገኛል",
-  "portal.planned": "የታቀደ"
+  "portal.planned": "የታቀደ",
+  "portal.menu": "ምናሌ",
+  "portal.engineIntro": "የጨዋታ ሞተሩ ቢደገፍም ለእያንዳንዱ ጨዋታ የራሱ ሞድ ያስፈልጋል። የሚደገፉ ጨዋታዎችን በሞድ ቤተ-መጻሕፍት ይመልከቱ።",
+  "portal.nextGame": "ቀጥሎ የትኛውን ጨዋታ እናስተካክል?",
+  "portal.theme": "ገጽታ",
+  "portal.system": "የስርዓቱን ገጽታ ተጠቀም",
+  "portal.light": "ብሩህ",
+  "portal.dark": "ጨለማ"
 }

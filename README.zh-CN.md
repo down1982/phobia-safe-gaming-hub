@@ -14,12 +14,14 @@ Unity Mono 已有通用适配器。Unreal Engine 和 Godot 处于规划阶段。
 
 门户提供 104 个语言及地区选项。点击地球图标，可按本地名称、英文名或语言代码搜索。使用 `?lang=ja` 等链接只影响本次访问，手动选择会保存在浏览器中。「跟随浏览器」会清除偏好。缺少译文时使用英语。部分译文由 AI 辅助生成，欢迎母语者校对。
 
+[模组目录](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#mods)和[引擎计划](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#engines)分区展示。页脚可选择浅色、深色或跟随系统，浏览器会在本地保存偏好。网站自行托管[标题字体](portal/fonts/)，并遵循系统的减少动态效果设置。
+
 首个项目[《为了吾王》初代](https://github.com/down1982/FTK-TargetEntityFilter) v1.2.0 提供 ZIP 手动安装和 FOMOD 管理器安装。游戏内 Mod 目前支持简体中文和英语。安装说明可在页面内展开。分类只显示中性编号。
 
 ## 目录结构
 | 路径 | 用途 |
 | :--- | :--- |
-| `portal/` | 单屏多语言静态模组库（GitHub Pages） |
+| `portal/` | 多语言静态网站、模组目录与引擎计划（GitHub Pages） |
 | `catalog/` | 脱敏抽象类别与游戏目录 JSON |
 | `adapters/` | 游戏无关的 Unity BepInEx 5 通用内核（`PhobiaSafe.Unity.Core`）与扩展路线图 |
 | `spec/` 与 `rule-packs/` | 规则包 v2 Schema 与物理隔离的内部 ID 规则包 |

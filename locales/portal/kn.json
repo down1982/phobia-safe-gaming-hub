@@ -48,5 +48,12 @@
   "portal.library": "ಮೋಡ್ ಸಂಗ್ರಹ",
   "portal.roadmap": "ಗೇಮ್ ಎಂಜಿನ್ ಮಾರ್ಗಸೂಚಿ",
   "portal.available": "ಲಭ್ಯವಿದೆ",
-  "portal.planned": "ಯೋಜಿತ"
+  "portal.planned": "ಯೋಜಿತ",
+  "portal.menu": "ಮೆನು",
+  "portal.engineIntro": "ಎಂಜಿನ್ ಬೆಂಬಲ ಇದ್ದರೂ ಪ್ರತಿಯೊಂದು ಆಟಕ್ಕೂ ಪ್ರತ್ಯೇಕ ಮೋಡ್ ಬೇಕು. ಲಭ್ಯವಿರುವ ಆಟಗಳಿಗಾಗಿ ಮೋಡ್ ಸಂಗ್ರಹ ನೋಡಿ.",
+  "portal.nextGame": "ಮುಂದೆ ಯಾವ ಆಟಕ್ಕೆ ಬೆಂಬಲ ನೀಡಬೇಕು?",
+  "portal.theme": "ಥೀಮ್",
+  "portal.system": "ಸಿಸ್ಟಮ್ ಥೀಮ್ ಬಳಸಿ",
+  "portal.light": "ತಿಳಿ",
+  "portal.dark": "ಗಾಢ"
 }

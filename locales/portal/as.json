@@ -48,5 +48,12 @@
   "portal.library": "মড লাইব্ৰেৰী",
   "portal.roadmap": "গেম ইঞ্জিন ৰোডমেপ",
   "portal.available": "উপলব্ধ",
-  "portal.planned": "পৰিকল্পিত"
+  "portal.planned": "পৰিকল্পিত",
+  "portal.menu": "মেনু",
+  "portal.engineIntro": "ইঞ্জিন সমৰ্থন থাকিলেও প্ৰতিটো গেমৰ বাবে নিজা মড লাগে। উপলব্ধ গেমৰ বাবে মড লাইব্ৰেৰী চাওক।",
+  "portal.nextGame": "পৰৱৰ্তী কোনটো গেম সমৰ্থন কৰা উচিত?",
+  "portal.theme": "থীম",
+  "portal.system": "চিষ্টেম থীম ব্যৱহাৰ কৰক",
+  "portal.light": "পাতল",
+  "portal.dark": "গাঢ়"
 }

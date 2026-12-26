@@ -48,5 +48,12 @@
   "portal.library": "Modbibliotek",
   "portal.roadmap": "Køreplan for spilmotorer",
   "portal.available": "Tilgængelig",
-  "portal.planned": "Planlagt"
+  "portal.planned": "Planlagt",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Selv med understøttelse af spilmotoren kræver hvert spil sin egen mod. Se biblioteket for tilgængelige spil.",
+  "portal.nextGame": "Hvilket spil skal vi tilpasse som det næste?",
+  "portal.theme": "Tema",
+  "portal.system": "Brug systemtema",
+  "portal.light": "Lyst",
+  "portal.dark": "Mørkt"
 }

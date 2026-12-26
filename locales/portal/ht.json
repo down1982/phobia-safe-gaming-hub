@@ -48,5 +48,12 @@
   "portal.library": "Bibliyotèk mod yo",
   "portal.roadmap": "Plan motè jwèt yo",
   "portal.available": "Disponib",
-  "portal.planned": "Planifye"
+  "portal.planned": "Planifye",
+  "portal.menu": "Meni",
+  "portal.engineIntro": "Menm lè motè jwèt la sipòte, chak jwèt bezwen pwòp mod pa li. Gade nan bibliyotèk mod yo pou wè jwèt ki disponib.",
+  "portal.nextGame": "Ki jwèt nou ta dwe adapte apre sa?",
+  "portal.theme": "Tèm",
+  "portal.system": "Sèvi ak tèm sistèm nan",
+  "portal.light": "Klè",
+  "portal.dark": "Fè nwa"
 }

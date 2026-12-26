@@ -48,5 +48,12 @@
   "portal.library": "Biblioteca de mods",
   "portal.roadmap": "Full de ruta dels motors",
   "portal.available": "Disponible",
-  "portal.planned": "Previst"
+  "portal.planned": "Previst",
+  "portal.menu": "Menú",
+  "portal.engineIntro": "Tot i que el motor sigui compatible, cada joc necessita el seu propi mod. Consulta la biblioteca per veure els jocs disponibles.",
+  "portal.nextGame": "Quin joc hauríem d’adaptar a continuació?",
+  "portal.theme": "Tema",
+  "portal.system": "Utilitza el tema del sistema",
+  "portal.light": "Clar",
+  "portal.dark": "Fosc"
 }

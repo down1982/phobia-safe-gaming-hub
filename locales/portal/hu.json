@@ -48,5 +48,12 @@
   "portal.library": "Modkönyvtár",
   "portal.roadmap": "Játékmotor-terv",
   "portal.available": "Elérhető",
-  "portal.planned": "Tervezett"
+  "portal.planned": "Tervezett",
+  "portal.menu": "Menü",
+  "portal.engineIntro": "A játékmotor támogatása mellett is minden játékhoz külön mod szükséges. Az elérhető játékokat a modkönyvtárban találod.",
+  "portal.nextGame": "Melyik játékot alakítsuk át legközelebb?",
+  "portal.theme": "Téma",
+  "portal.system": "Rendszerbeállítás követése",
+  "portal.light": "Világos",
+  "portal.dark": "Sötét"
 }

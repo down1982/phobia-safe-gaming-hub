@@ -48,5 +48,12 @@
   "portal.library": "మోడ్ లైబ్రరీ",
   "portal.roadmap": "గేమ్ ఇంజిన్ రోడ్‌మ్యాప్",
   "portal.available": "అందుబాటులో ఉంది",
-  "portal.planned": "ప్రణాళికలో ఉంది"
+  "portal.planned": "ప్రణాళికలో ఉంది",
+  "portal.menu": "మెను",
+  "portal.engineIntro": "ఇంజిన్‌కు మద్దతు ఉన్నా ప్రతి గేమ్‌కు ప్రత్యేక మోడ్ అవసరం. అందుబాటులో ఉన్న గేమ్‌ల కోసం మోడ్ లైబ్రరీ చూడండి.",
+  "portal.nextGame": "తర్వాత ఏ గేమ్‌కు మద్దతు ఇవ్వాలి?",
+  "portal.theme": "థీమ్",
+  "portal.system": "సిస్టమ్ థీమ్ వాడండి",
+  "portal.light": "లైట్",
+  "portal.dark": "డార్క్"
 }

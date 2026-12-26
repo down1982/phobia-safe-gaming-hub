@@ -48,5 +48,12 @@
   "portal.library": "Bibliotheca modorum",
   "portal.roadmap": "Via progressionis machinarum ludicrarum",
   "portal.available": "Praesto",
-  "portal.planned": "In proposito"
+  "portal.planned": "In proposito",
+  "portal.menu": "Tabula",
+  "portal.engineIntro": "Etiam machina ludicra sustentata, quisque ludus proprio modo eget. Bibliothecam inspice ut ludos praesto videas.",
+  "portal.nextGame": "Quem ludum deinde accommodare debemus?",
+  "portal.theme": "Thema",
+  "portal.system": "Thema systematis uti",
+  "portal.light": "Clarum",
+  "portal.dark": "Obscurum"
 }

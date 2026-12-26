@@ -48,5 +48,12 @@
   "portal.library": "موڈ لائبریری",
   "portal.roadmap": "گیم انجن روڈمیپ",
   "portal.available": "دستیاب",
-  "portal.planned": "منصوبہ بند"
+  "portal.planned": "منصوبہ بند",
+  "portal.menu": "مینو",
+  "portal.engineIntro": "انجن کی معاونت کے باوجود ہر گیم کے لیے الگ موڈ درکار ہے۔ دستیاب گیمز کے لیے موڈ لائبریری دیکھیں۔",
+  "portal.nextGame": "اگلی بار کس گیم کی معاونت کریں؟",
+  "portal.theme": "تھیم",
+  "portal.system": "سسٹم تھیم استعمال کریں",
+  "portal.light": "ہلکا",
+  "portal.dark": "گہرا"
 }

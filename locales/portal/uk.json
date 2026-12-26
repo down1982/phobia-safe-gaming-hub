@@ -48,5 +48,12 @@
   "portal.library": "Бібліотека модів",
   "portal.roadmap": "План підтримки рушіїв",
   "portal.available": "Доступно",
-  "portal.planned": "Заплановано"
+  "portal.planned": "Заплановано",
+  "portal.menu": "Меню",
+  "portal.engineIntro": "Навіть за підтримки рушія для кожної гри потрібен окремий мод. Перелік підтримуваних ігор дивіться в каталозі модів.",
+  "portal.nextGame": "Яку гру адаптувати наступною?",
+  "portal.theme": "Тема оформлення",
+  "portal.system": "Як у системі",
+  "portal.light": "Світла",
+  "portal.dark": "Темна"
 }

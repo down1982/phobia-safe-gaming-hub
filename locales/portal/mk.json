@@ -48,5 +48,12 @@
   "portal.library": "Библиотека со модови",
   "portal.roadmap": "План за развој на енджини",
   "portal.available": "Достапно",
-  "portal.planned": "Планирано"
+  "portal.planned": "Планирано",
+  "portal.menu": "Мени",
+  "portal.engineIntro": "И со поддршка за енджинот, секоја игра има потреба од сопствен мод. Проверете ја библиотеката за достапните игри.",
+  "portal.nextGame": "Која игра да ја приспособиме следна?",
+  "portal.theme": "Тема",
+  "portal.system": "Користи системска тема",
+  "portal.light": "Светла",
+  "portal.dark": "Темна"
 }

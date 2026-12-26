@@ -48,5 +48,12 @@
   "portal.library": "ספריית מודים",
   "portal.roadmap": "מפת דרכים למנועי משחק",
   "portal.available": "זמין",
-  "portal.planned": "בתכנון"
+  "portal.planned": "בתכנון",
+  "portal.menu": "תפריט",
+  "portal.engineIntro": "גם עם תמיכה במנוע, כל משחק זקוק למוד משלו. אפשר לראות אילו משחקים זמינים בספריית המודים.",
+  "portal.nextGame": "באיזה משחק כדאי לתמוך בהמשך?",
+  "portal.theme": "ערכת נושא",
+  "portal.system": "שימוש בערכת המערכת",
+  "portal.light": "בהיר",
+  "portal.dark": "כהה"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Modsavn",
   "portal.roadmap": "Vegleiðing fyri spælmotorar",
   "portal.available": "Tøkt",
-  "portal.planned": "Ætlað"
+  "portal.planned": "Ætlað",
+  "portal.menu": "Valmynd",
+  "portal.engineIntro": "Hóast spælmotorið verður stuðlað, hevur hvørt spæl tørv á sínum egna modi. Kanna savnið fyri at síggja tøku spølini.",
+  "portal.nextGame": "Hvørjum spæli skulu vit laga næst?",
+  "portal.theme": "Tema",
+  "portal.system": "Nýt systemtema",
+  "portal.light": "Ljóst",
+  "portal.dark": "Myrkt"
 }

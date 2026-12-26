@@ -48,5 +48,12 @@
   "portal.library": "مكتبة التعديلات",
   "portal.roadmap": "خارطة طريق محركات الألعاب",
   "portal.available": "متاح",
-  "portal.planned": "مخطط له"
+  "portal.planned": "مخطط له",
+  "portal.menu": "القائمة",
+  "portal.engineIntro": "حتى مع دعم المحرك، تحتاج كل لعبة إلى تعديل خاص بها. راجع مكتبة التعديلات لمعرفة الألعاب المتاحة.",
+  "portal.nextGame": "ما اللعبة التالية التي تريدون دعمها؟",
+  "portal.theme": "المظهر",
+  "portal.system": "استخدام مظهر النظام",
+  "portal.light": "فاتح",
+  "portal.dark": "داكن"
 }

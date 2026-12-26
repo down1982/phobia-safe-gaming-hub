@@ -48,5 +48,12 @@
   "portal.library": "মড লাইব্রেরি",
   "portal.roadmap": "গেম ইঞ্জিন রোডম্যাপ",
   "portal.available": "উপলভ্য",
-  "portal.planned": "পরিকল্পিত"
+  "portal.planned": "পরিকল্পিত",
+  "portal.menu": "মেনু",
+  "portal.engineIntro": "ইঞ্জিন সমর্থিত হলেও প্রতিটি গেমের জন্য আলাদা মড দরকার। উপলভ্য গেম দেখতে মড লাইব্রেরি দেখুন।",
+  "portal.nextGame": "এরপর কোন গেমটি সমর্থন করা উচিত?",
+  "portal.theme": "থিম",
+  "portal.system": "সিস্টেম থিম ব্যবহার করুন",
+  "portal.light": "হালকা",
+  "portal.dark": "গাঢ়"
 }

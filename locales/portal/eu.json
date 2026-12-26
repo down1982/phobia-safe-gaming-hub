@@ -48,5 +48,12 @@
   "portal.library": "Moden liburutegia",
   "portal.roadmap": "Joko-motorren ibilbide-orria",
   "portal.available": "Eskuragarri",
-  "portal.planned": "Planifikatuta"
+  "portal.planned": "Planifikatuta",
+  "portal.menu": "Menua",
+  "portal.engineIntro": "Joko-motorra onartuta egon arren, joko bakoitzak bere mod propioa behar du. Begiratu liburutegian zein joko dauden.",
+  "portal.nextGame": "Zein joko egokitu beharko genuke hurrena?",
+  "portal.theme": "Gaia",
+  "portal.system": "Erabili sistemaren gaia",
+  "portal.light": "Argia",
+  "portal.dark": "Iluna"
 }

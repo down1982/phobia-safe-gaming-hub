@@ -48,5 +48,12 @@
   "portal.library": "Mod kitaplığı",
   "portal.roadmap": "Oyun motoru yol haritası",
   "portal.available": "Kullanılabilir",
-  "portal.planned": "Planlandı"
+  "portal.planned": "Planlandı",
+  "portal.menu": "Menü",
+  "portal.engineIntro": "Oyun motoru desteği olsa bile her oyun için ayrı bir mod gerekir. Desteklenen oyunları mod kitaplığında görebilirsiniz.",
+  "portal.nextGame": "Sırada hangi oyunu uyarlayalım?",
+  "portal.theme": "Tema",
+  "portal.system": "Sistem temasını kullan",
+  "portal.light": "Açık",
+  "portal.dark": "Koyu"
 }

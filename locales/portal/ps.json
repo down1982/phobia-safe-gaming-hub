@@ -48,5 +48,12 @@
   "portal.library": "د موډونو کتابتون",
   "portal.roadmap": "د لوبې انجنونو نقشه",
   "portal.available": "شتون لري",
-  "portal.planned": "پلان شوی"
+  "portal.planned": "پلان شوی",
+  "portal.menu": "غورنۍ",
+  "portal.engineIntro": "د انجن له ملاتړ سره سره هره لوبه خپل موډ ته اړتیا لري. شته لوبې د موډونو په کتابتون کې وګورئ.",
+  "portal.nextGame": "بل کومه لوبه باید ملاتړ کړو؟",
+  "portal.theme": "بڼه",
+  "portal.system": "د سیسټم بڼه وکاروئ",
+  "portal.light": "روښانه",
+  "portal.dark": "تیاره"
 }

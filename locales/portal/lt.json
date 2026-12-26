@@ -48,5 +48,12 @@
   "portal.library": "Modifikacijų biblioteka",
   "portal.roadmap": "Žaidimų variklių planas",
   "portal.available": "Prieinama",
-  "portal.planned": "Suplanuota"
+  "portal.planned": "Suplanuota",
+  "portal.menu": "Meniu",
+  "portal.engineIntro": "Net ir palaikant žaidimų variklį, kiekvienam žaidimui reikia atskiros modifikacijos. Palaikomus žaidimus rasite modifikacijų bibliotekoje.",
+  "portal.nextGame": "Kurį žaidimą pritaikyti toliau?",
+  "portal.theme": "Tema",
+  "portal.system": "Pagal sistemos temą",
+  "portal.light": "Šviesi",
+  "portal.dark": "Tamsi"
 }

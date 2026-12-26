@@ -48,5 +48,12 @@
   "portal.library": "Modlar kutubxonasi",
   "portal.roadmap": "O‘yin dvigatellari rejasi",
   "portal.available": "Mavjud",
-  "portal.planned": "Rejalashtirilgan"
+  "portal.planned": "Rejalashtirilgan",
+  "portal.menu": "Menyu",
+  "portal.engineIntro": "O‘yin dvigateli qo‘llab-quvvatlansa ham, har bir o‘yin uchun alohida mod kerak. Qo‘llab-quvvatlanadigan o‘yinlarni modlar kutubxonasidan ko‘ring.",
+  "portal.nextGame": "Keyin qaysi o‘yinni moslashtiraylik?",
+  "portal.theme": "Mavzu",
+  "portal.system": "Tizim mavzusidan foydalanish",
+  "portal.light": "Yorug‘",
+  "portal.dark": "Qorong‘i"
 }

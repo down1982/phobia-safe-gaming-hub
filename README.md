@@ -14,12 +14,14 @@ A Unity Mono adapter is available. Unreal Engine and Godot support is planned. E
 
 The portal offers 104 language and regional options. Use the globe to search by native name, English name or language tag. A link such as `?lang=ja` overrides the current visit. Manual selection is saved locally. Choose “Use browser language” to reset. English is the fallback. AI-assisted translations are open to native-speaker review.
 
+The [mod library](https://down1982.github.io/phobia-safe-gaming-hub/#mods) and [engine roadmap](https://down1982.github.io/phobia-safe-gaming-hub/#engines) have separate sections. Use the footer to choose a light or dark theme or follow your system. The browser saves this choice locally. The portal serves its own [display fonts](portal/fonts/) and respects reduced motion.
+
 Our first project, [For The King](https://github.com/down1982/FTK-TargetEntityFilter) v1.2.0, offers a manual ZIP and a FOMOD installer. The in-game mod supports English and Simplified Chinese. Expand the installation guide in each directory entry. Categories use neutral codes only.
 
 ## Structure
 | Path | Purpose |
 | :--- | :--- |
-| `portal/` | Multilingual, single-screen static catalog (GitHub Pages) |
+| `portal/` | Multilingual static site, mod library and engine roadmap (GitHub Pages) |
 | `catalog/` | Sanitized category & game directory JSON |
 | `adapters/` | Game-agnostic Unity BepInEx 5 core (`PhobiaSafe.Unity.Core`) + engine roadmaps |
 | `spec/` & `rule-packs/` | Rule Pack v2 schema & isolated internal ID packs |

@@ -48,5 +48,12 @@
   "portal.library": "Pustaka mod",
   "portal.roadmap": "Peta dalan engine game",
   "portal.available": "Kasedhiya",
-  "portal.planned": "Direncanakake"
+  "portal.planned": "Direncanakake",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Sanajan engine didhukung, saben game tetep mbutuhake mod dhewe. Delengen pustaka mod kanggo game sing wis kasedhiya.",
+  "portal.nextGame": "Game endi sing kudu didhukung sabanjure?",
+  "portal.theme": "Tema",
+  "portal.system": "Gunakake tema sistem",
+  "portal.light": "Cerah",
+  "portal.dark": "Peteng"
 }

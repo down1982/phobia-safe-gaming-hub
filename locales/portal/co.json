@@ -48,5 +48,12 @@
   "portal.library": "Biblioteca di mods",
   "portal.roadmap": "Strada di sviluppu di i mutori di ghjocu",
   "portal.available": "Disponibile",
-  "portal.planned": "Previstu"
+  "portal.planned": "Previstu",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Ancu cù u mutore sustenutu, ogni ghjocu hà bisognu di u so propiu mod. Cunsultate a biblioteca per i ghjochi dispunibili.",
+  "portal.nextGame": "Quale ghjocu duvemu adattà dopu?",
+  "portal.theme": "Tema",
+  "portal.system": "Aduprà u tema di u sistema",
+  "portal.light": "Chjaru",
+  "portal.dark": "Scuru"
 }

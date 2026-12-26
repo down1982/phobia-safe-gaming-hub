@@ -48,5 +48,12 @@
   "portal.library": "Tranombokin’ny mods",
   "portal.roadmap": "Drafitry ny motera lalao",
   "portal.available": "Azo ampiasaina",
-  "portal.planned": "Kasaina"
+  "portal.planned": "Kasaina",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Na dia tohanana aza ny motera lalao, mila mod manokana ny lalao tsirairay. Jereo ao amin’ny tranombokin’ny mods ireo lalao misy.",
+  "portal.nextGame": "Lalao inona no amboarina manaraka?",
+  "portal.theme": "Endrika",
+  "portal.system": "Araho ny endriky ny rafitra",
+  "portal.light": "Mazava",
+  "portal.dark": "Maizina"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Mod library",
   "portal.roadmap": "Roadmap ng mga game engine",
   "portal.available": "Available",
-  "portal.planned": "Nakaplano"
+  "portal.planned": "Nakaplano",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Kahit may suporta sa engine, kailangan pa rin ng sariling mod ang bawat laro. Tingnan sa mod library kung aling mga laro ang available.",
+  "portal.nextGame": "Aling laro ang dapat naming suportahan sa susunod?",
+  "portal.theme": "Tema",
+  "portal.system": "Gamitin ang tema ng system",
+  "portal.light": "Maliwanag",
+  "portal.dark": "Madilim"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Llyfrgell modiau",
   "portal.roadmap": "Map ffordd peiriannau gemau",
   "portal.available": "Ar gael",
-  "portal.planned": "Wedi’i gynllunio"
+  "portal.planned": "Wedi’i gynllunio",
+  "portal.menu": "Dewislen",
+  "portal.engineIntro": "Hyd yn oed os yw’r peiriant yn cael ei gefnogi, mae angen mod ei hun ar bob gêm. Gweler y llyfrgell am y gemau sydd ar gael.",
+  "portal.nextGame": "Pa gêm ddylen ni ei haddasu nesaf?",
+  "portal.theme": "Thema",
+  "portal.system": "Defnyddio thema’r system",
+  "portal.light": "Golau",
+  "portal.dark": "Tywyll"
 }

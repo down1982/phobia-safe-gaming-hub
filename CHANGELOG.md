@@ -5,7 +5,8 @@
 All notable changes to Phobia-Safe Gaming Hub will be documented in this file.
 
 ## 2026-12-26
-- Put the cross-game project first. Added library and engine roadmap tabs, per-game guides, keyboard navigation and automatic dark and light themes.
+- Redesigned the homepage around the cross-game project, with a pixel landscape, locally served display fonts and a choice of system, light and dark themes.
+- Gave the library and engine roadmap separate sections, keyboard navigation and direct links. Clarified that a game request is public once submitted on GitHub.
 - Added a picker for 104 locales, browser negotiation, language links, right-to-left layouts and automated translation checks.
 - Updated For The King to v1.2.0 with inline installation instructions, code-only filters and a GitHub request draft.
 

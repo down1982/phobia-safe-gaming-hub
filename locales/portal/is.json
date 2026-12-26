@@ -48,5 +48,12 @@
   "portal.library": "Viðbótasafn",
   "portal.roadmap": "Vegvísir leikjavéla",
   "portal.available": "Tiltækt",
-  "portal.planned": "Áætlað"
+  "portal.planned": "Áætlað",
+  "portal.menu": "Valmynd",
+  "portal.engineIntro": "Þótt leikjavélin sé studd þarf hver leikur sína eigin viðbót. Skoðaðu safnið til að sjá hvaða leikir eru í boði.",
+  "portal.nextGame": "Hvaða leik ættum við að aðlaga næst?",
+  "portal.theme": "Þema",
+  "portal.system": "Nota kerfisþema",
+  "portal.light": "Ljóst",
+  "portal.dark": "Dökkt"
 }

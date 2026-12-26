@@ -48,5 +48,12 @@
   "portal.library": "Библиотека модов",
   "portal.roadmap": "Планы поддержки движков",
   "portal.available": "Доступно",
-  "portal.planned": "Запланировано"
+  "portal.planned": "Запланировано",
+  "portal.menu": "Меню",
+  "portal.engineIntro": "Даже при поддержке движка для каждой игры нужен отдельный мод. Список поддерживаемых игр смотрите в каталоге модов.",
+  "portal.nextGame": "Какую игру адаптировать следующей?",
+  "portal.theme": "Тема оформления",
+  "portal.system": "Как в системе",
+  "portal.light": "Светлая",
+  "portal.dark": "Тёмная"
 }

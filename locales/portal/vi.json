@@ -48,5 +48,12 @@
   "portal.library": "Thư viện mod",
   "portal.roadmap": "Lộ trình tích hợp engine",
   "portal.available": "Đã có",
-  "portal.planned": "Dự kiến"
+  "portal.planned": "Dự kiến",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Dù đã hỗ trợ engine, mỗi trò chơi vẫn cần mod riêng. Xem thư viện mod để biết các trò chơi hiện được hỗ trợ.",
+  "portal.nextGame": "Bạn muốn chúng tôi hỗ trợ trò chơi nào tiếp theo?",
+  "portal.theme": "Giao diện",
+  "portal.system": "Theo hệ thống",
+  "portal.light": "Sáng",
+  "portal.dark": "Tối"
 }

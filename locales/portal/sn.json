@@ -48,5 +48,12 @@
   "portal.library": "Raibhurari yemamodhi",
   "portal.roadmap": "Hurongwa hweinjini dzemitambo",
   "portal.available": "Inowanikwa",
-  "portal.planned": "Yakarongwa"
+  "portal.planned": "Yakarongwa",
+  "portal.menu": "Menyu",
+  "portal.engineIntro": "Kunyange injini yemutambo ichitsigirwa, mutambo mumwe nomumwe unoda modi yawo. Tarisa raibhurari yemamodhi kuti uone mitambo iripo.",
+  "portal.nextGame": "Ndeupi mutambo watinofanira kugadzirisa unotevera?",
+  "portal.theme": "Dingindira",
+  "portal.system": "Shandisa dingindira resisitimu",
+  "portal.light": "Chiedza",
+  "portal.dark": "Rima"
 }

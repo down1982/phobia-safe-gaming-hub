@@ -48,5 +48,12 @@
   "portal.library": "මෝඩ් පුස්තකාලය",
   "portal.roadmap": "ක්‍රීඩා එන්ජින් මාර්ග සිතියම",
   "portal.available": "තිබේ",
-  "portal.planned": "සැලසුම් කර ඇත"
+  "portal.planned": "සැලසුම් කර ඇත",
+  "portal.menu": "මෙනුව",
+  "portal.engineIntro": "එන්ජිමට සහාය තිබුණත් සෑම ක්‍රීඩාවකටම වෙනම මෝඩ් එකක් අවශ්‍යයි. තිබෙන ක්‍රීඩා සඳහා මෝඩ් පුස්තකාලය බලන්න.",
+  "portal.nextGame": "ඊළඟට සහාය දිය යුත්තේ කුමන ක්‍රීඩාවටද?",
+  "portal.theme": "තේමාව",
+  "portal.system": "පද්ධති තේමාව භාවිත කරන්න",
+  "portal.light": "ආලෝකමත්",
+  "portal.dark": "අඳුරු"
 }

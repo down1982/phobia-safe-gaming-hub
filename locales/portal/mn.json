@@ -48,5 +48,12 @@
   "portal.library": "Модын сан",
   "portal.roadmap": "Тоглоомын хөдөлгүүрийн замын зураг",
   "portal.available": "Боломжтой",
-  "portal.planned": "Төлөвлөсөн"
+  "portal.planned": "Төлөвлөсөн",
+  "portal.menu": "Цэс",
+  "portal.engineIntro": "Хөдөлгүүр дэмждэг байсан ч тоглоом бүрт тусдаа мод хэрэгтэй. Боломжтой тоглоомуудыг модын сангаас харна уу.",
+  "portal.nextGame": "Дараагийн ээлжид аль тоглоомыг дэмжих вэ?",
+  "portal.theme": "Загвар",
+  "portal.system": "Системийн загвар ашиглах",
+  "portal.light": "Цайвар",
+  "portal.dark": "Бараан"
 }

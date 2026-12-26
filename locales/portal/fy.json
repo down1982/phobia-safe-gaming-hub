@@ -48,5 +48,12 @@
   "portal.library": "Modbibleteek",
   "portal.roadmap": "Roadmap foar spulmotoren",
   "portal.available": "Beskikber",
-  "portal.planned": "Plend"
+  "portal.planned": "Plend",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Ek mei stipe foar de spulmotor hat elk spul in eigen mod nedich. Besjoch de bibleteek foar beskikbere spultsjes.",
+  "portal.nextGame": "Hokker spul moatte wy hjirnei oanpasse?",
+  "portal.theme": "Tema",
+  "portal.system": "Brûk systeemtema",
+  "portal.light": "Ljocht",
+  "portal.dark": "Donker"
 }

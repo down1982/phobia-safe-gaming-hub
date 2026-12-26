@@ -48,5 +48,12 @@
   "portal.library": "Knihovna modů",
   "portal.roadmap": "Plán podpory enginů",
   "portal.available": "Dostupné",
-  "portal.planned": "Plánované"
+  "portal.planned": "Plánované",
+  "portal.menu": "Nabídka",
+  "portal.engineIntro": "I při podpoře enginu potřebuje každá hra vlastní mod. Podporované hry najdete v katalogu modů.",
+  "portal.nextGame": "Kterou hru máme upravit jako další?",
+  "portal.theme": "Motiv",
+  "portal.system": "Podle systému",
+  "portal.light": "Světlý",
+  "portal.dark": "Tmavý"
 }

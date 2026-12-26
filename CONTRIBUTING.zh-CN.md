@@ -4,8 +4,8 @@
 
 感谢你一同参与打造更安全、更包容的游戏无障碍公益生态！
 
-## 1. 玩家通道 — 匿名提交许愿
-前往[公益门户许愿墙](https://down1982.github.io/phobia-safe-gaming-hub/)或直接创建 [Game Wish Issue](https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=game_wish.yml)。只需填写**游戏名称**、**引擎（选填）**与**抽象类别编号**，无需描述任何具体细节。
+## 1. 申请游戏适配
+在[网站](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#request)点击**申请适配**，或直接打开 [GitHub 申请表单](https://github.com/down1982/phobia-safe-gaming-hub/issues/new?template=game_wish.yml)。填写游戏名称并选择分类编号即可，引擎和备注均为选填项。请勿上传图片或描述敏感内容。网站会在 GitHub 打开草稿，确认提交后，申请内容和 GitHub 用户名将公开显示。
 
 ## 2. 志愿者与 AI Agent — 适配新游戏（规则包 v2）
 1. 在本地准备一个**不会提交到 Git** 的关键词文件（例如 `private-keywords.local.txt`，已被 `.gitignore` 忽略）。

@@ -48,5 +48,12 @@
   "portal.library": "മോഡ് ലൈബ്രറി",
   "portal.roadmap": "ഗെയിം എഞ്ചിൻ റോഡ്‌മാപ്പ്",
   "portal.available": "ലഭ്യം",
-  "portal.planned": "ആസൂത്രണം ചെയ്തത്"
+  "portal.planned": "ആസൂത്രണം ചെയ്തത്",
+  "portal.menu": "മെനു",
+  "portal.engineIntro": "എഞ്ചിൻ പിന്തുണയുണ്ടെങ്കിലും ഓരോ ഗെയിമിനും പ്രത്യേക മോഡ് വേണം. ലഭ്യമായ ഗെയിമുകൾ മോഡ് ലൈബ്രറിയിൽ നോക്കൂ.",
+  "portal.nextGame": "അടുത്തതായി ഏത് ഗെയിമിനാണ് പിന്തുണ നൽകേണ്ടത്?",
+  "portal.theme": "തീം",
+  "portal.system": "സിസ്റ്റം തീം ഉപയോഗിക്കുക",
+  "portal.light": "ലൈറ്റ്",
+  "portal.dark": "ഡാർക്ക്"
 }

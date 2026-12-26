@@ -48,5 +48,12 @@
   "portal.library": "Modikogu",
   "portal.roadmap": "Mängumootorite tegevuskava",
   "portal.available": "Saadaval",
-  "portal.planned": "Planeeritud"
+  "portal.planned": "Planeeritud",
+  "portal.menu": "Menüü",
+  "portal.engineIntro": "Ka mängumootori toe korral vajab iga mäng oma modi. Toetatud mängud leiad modikogust.",
+  "portal.nextGame": "Millist mängu järgmisena kohandada?",
+  "portal.theme": "Teema",
+  "portal.system": "Kasuta süsteemi teemat",
+  "portal.light": "Hele",
+  "portal.dark": "Tume"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Bibliotèca de mods",
   "portal.roadmap": "Fuelha de rota dels motors de jòc",
   "portal.available": "Disponible",
-  "portal.planned": "Previst"
+  "portal.planned": "Previst",
+  "portal.menu": "Menú",
+  "portal.engineIntro": "Quitament se lo motor es pres en carga, cada jòc a besonh de son pròpri mod. Consultatz la bibliotèca pels jòcs disponibles.",
+  "portal.nextGame": "Quin jòc devèm adaptar puèi?",
+  "portal.theme": "Tèma",
+  "portal.system": "Utilizar lo tèma del sistèma",
+  "portal.light": "Clar",
+  "portal.dark": "Escur"
 }

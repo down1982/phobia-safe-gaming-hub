@@ -48,5 +48,12 @@
   "portal.library": "Bibliotecă de moduri",
   "portal.roadmap": "Planul motoarelor de joc",
   "portal.available": "Disponibil",
-  "portal.planned": "Planificat"
+  "portal.planned": "Planificat",
+  "portal.menu": "Meniu",
+  "portal.engineIntro": "Chiar și cu suport pentru motorul de joc, fiecare joc are nevoie de propriul mod. Consultă catalogul de moduri pentru jocurile disponibile.",
+  "portal.nextGame": "Ce joc să adaptăm în continuare?",
+  "portal.theme": "Temă",
+  "portal.system": "Conform sistemului",
+  "portal.light": "Deschisă",
+  "portal.dark": "Închisă"
 }

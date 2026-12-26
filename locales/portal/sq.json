@@ -48,5 +48,12 @@
   "portal.library": "Biblioteka e mod-eve",
   "portal.roadmap": "Harta rrugore e motorëve të lojës",
   "portal.available": "Në dispozicion",
-  "portal.planned": "I planifikuar"
+  "portal.planned": "I planifikuar",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Edhe kur motori mbështetet, çdo lojë ka nevojë për mod-in e vet. Shiko bibliotekën për lojërat e disponueshme.",
+  "portal.nextGame": "Cilën lojë duhet të përshtatim më pas?",
+  "portal.theme": "Tema",
+  "portal.system": "Përdor temën e sistemit",
+  "portal.light": "E çelët",
+  "portal.dark": "E errët"
 }

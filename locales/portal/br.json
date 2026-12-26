@@ -48,5 +48,12 @@
   "portal.library": "Levraoueg ar modoù",
   "portal.roadmap": "Steuñv hent ar c’hefluskerioù c’hoari",
   "portal.available": "Hegerz",
-  "portal.planned": "Raktreset"
+  "portal.planned": "Raktreset",
+  "portal.menu": "Lañser",
+  "portal.engineIntro": "Ha pa vez skoret ar c’heflusker c’hoari, ez eus ezhomm eus ur mod disheñvel evit pep c’hoari. Sellit ouzh al levraoueg evit ar c’hoarioù hegerz.",
+  "portal.nextGame": "Peseurt c’hoari a zlefe bezañ azasaet ganeomp da-heul?",
+  "portal.theme": "Tem",
+  "portal.system": "Implijout tem ar reizhiad",
+  "portal.light": "Sklaer",
+  "portal.dark": "Teñval"
 }

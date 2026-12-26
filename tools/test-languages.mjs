@@ -22,6 +22,12 @@ assert.equal(normalize('français'),'francais');
 
 const strings = JSON.parse(read('locales/en-US.json'));
 const html = read('portal/index.html');
+const assets = [...html.matchAll(/(?:src|href)="\.\/(?:app\.js|styles\.css)\?v=([^"]+)"/g)];
+assert.equal(assets.length,2);
+assert.equal(assets[0][1],assets[1][1]);
+assert.ok(html.includes('<title>' + strings['portal.brand'] + ' · ' + strings['portal.initiative'] + '</title>'));
+assert.ok(html.includes('name="description" content="' + strings['portal.mission'] + '"'));
+assert.ok(html.includes('property="og:description" content="' + strings['portal.mission'] + '"'));
 for (const match of html.matchAll(/data-(?:t|label|placeholder)="([^"]+)"/g)) {
   assert.ok(strings['portal.' + match[1]], match[1]);
 }
@@ -31,9 +37,20 @@ for (const match of read('portal/app.js').matchAll(/\bt\('([^']+)'\)/g)) {
 const codes = new Set(JSON.parse(read('catalog/categories.json')).categories.map(c => c.code));
 const {games, engines} = JSON.parse(read('catalog/games.json'));
 const steps = new Set(Array.from(html.matchAll(/data-step="([^"]+)"/g), match => match[1]));
-const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('<div class="wrap workspace"'));
+const hero = html.match(/<section class="hero"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+assert.ok(hero, 'The homepage needs a project introduction');
 assert.ok(hero.includes('data-t="mission"') && hero.includes('data-t="browse"'));
 assert.doesNotMatch(hero, /data-t="game"|class="download|id="results"|<article/);
+for (const id of ['mods','engines']) {
+  assert.ok(html.includes('href="#' + id + '"'));
+  assert.match(html, new RegExp('<section [^>]*id="' + id + '"[^>]*aria-labelledby='));
+}
+for (const id of ['system','light','dark']) {
+  assert.ok(html.includes('data-mode="' + id + '" data-label="' + id + '"'));
+}
+for (const target of html.matchAll(/(?:href="#|aria-controls="|aria-labelledby=")([\w-]+)"/g)) {
+  assert.ok(html.includes('id="' + target[1] + '"'), target[1]);
+}
 assert.equal(new Set(games.map(game => game.id)).size, games.length);
 for (const game of games) {
   assert.ok(!hero.includes(game.titleEn), 'Keep individual titles in the directory');

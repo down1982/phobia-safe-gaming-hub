@@ -48,5 +48,12 @@
   "portal.library": "موڊ لائبريري",
   "portal.roadmap": "گيم انجڻ روڊميپ",
   "portal.available": "موجود",
-  "portal.planned": "رٿيل"
+  "portal.planned": "رٿيل",
+  "portal.menu": "مينيو",
+  "portal.engineIntro": "انجن جي مدد هوندي به هر راند لاءِ الڳ موڊ گهرجي. موجود راندين لاءِ موڊ لائبريري ڏسو.",
+  "portal.nextGame": "اڳتي ڪهڙي راند کي مدد ڏجي؟",
+  "portal.theme": "ٿيم",
+  "portal.system": "سسٽم ٿيم استعمال ڪريو",
+  "portal.light": "هلڪو",
+  "portal.dark": "اونداهو"
 }

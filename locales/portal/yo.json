@@ -48,5 +48,12 @@
   "portal.library": "Ilé-ìkàwé móòdù",
   "portal.roadmap": "Ètò àwọn ẹ̀rọ eré",
   "portal.available": "Wà nílẹ̀",
-  "portal.planned": "A ti ṣètò"
+  "portal.planned": "A ti ṣètò",
+  "portal.menu": "Àkójọ aṣàyàn",
+  "portal.engineIntro": "Bí ẹ̀rọ eré tilẹ̀ ní àtìlẹ́yìn, eré kọ̀ọ̀kan nílò móòdù tirẹ̀. Wo àwọn eré tó wà nínú ilé-ìkàwé móòdù.",
+  "portal.nextGame": "Eré wo la ó ṣe àtúnṣe fún lẹ́yìn èyí?",
+  "portal.theme": "Àkòrí ìrísí",
+  "portal.system": "Lo àkòrí ètò",
+  "portal.light": "Fẹ́ẹ́rẹ́",
+  "portal.dark": "Dúdú"
 }

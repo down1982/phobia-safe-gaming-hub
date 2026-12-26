@@ -48,5 +48,12 @@
   "portal.library": "ຄັງມອດ",
   "portal.roadmap": "ແຜນງານຮອງຮັບເອັນຈິນເກມ",
   "portal.available": "ມີໃຫ້ໃຊ້",
-  "portal.planned": "ວາງແຜນໄວ້"
+  "portal.planned": "ວາງແຜນໄວ້",
+  "portal.menu": "ເມນູ",
+  "portal.engineIntro": "ເຖິງຈະຮອງຮັບເອັນຈິນແລ້ວ ແຕ່ແຕ່ລະເກມກໍຍັງຕ້ອງມີມອດສະເພາະ. ເບິ່ງເກມທີ່ຮອງຮັບໃນຄັງມອດ.",
+  "portal.nextGame": "ຄວນຮອງຮັບເກມໃດເປັນອັນຕໍ່ໄປ?",
+  "portal.theme": "ຮູບແບບ",
+  "portal.system": "ໃຊ້ຮູບແບບລະບົບ",
+  "portal.light": "ສະຫວ່າງ",
+  "portal.dark": "ມືດ"
 }

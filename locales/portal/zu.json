@@ -48,5 +48,12 @@
   "portal.library": "Umtapo wama-mod",
   "portal.roadmap": "Uhlelo lwezinjini zemidlalo",
   "portal.available": "Kuyatholakala",
-  "portal.planned": "Kuhleliwe"
+  "portal.planned": "Kuhleliwe",
+  "portal.menu": "Imenyu",
+  "portal.engineIntro": "Noma injini yomdlalo isekelwa, umdlalo ngamunye udinga i-mod yawo. Bheka umtapo wama-mod ukuze ubone imidlalo ekhona.",
+  "portal.nextGame": "Imuphi umdlalo okufanele siwulungise ngokulandelayo?",
+  "portal.theme": "Itimu",
+  "portal.system": "Sebenzisa itimu yesistimu",
+  "portal.light": "Okukhanyayo",
+  "portal.dark": "Okumnyama"
 }

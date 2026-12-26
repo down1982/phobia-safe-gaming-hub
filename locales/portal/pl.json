@@ -48,5 +48,12 @@
   "portal.library": "Biblioteka modów",
   "portal.roadmap": "Plan obsługi silników",
   "portal.available": "Dostępne",
-  "portal.planned": "Planowane"
+  "portal.planned": "Planowane",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Nawet przy obsłudze silnika każda gra wymaga osobnego moda. Listę obsługiwanych gier znajdziesz w katalogu modów.",
+  "portal.nextGame": "Którą grę dostosować jako następną?",
+  "portal.theme": "Motyw",
+  "portal.system": "Zgodnie z systemem",
+  "portal.light": "Jasny",
+  "portal.dark": "Ciemny"
 }

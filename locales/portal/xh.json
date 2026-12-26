@@ -48,5 +48,12 @@
   "portal.library": "Ithala leencwadi leemods",
   "portal.roadmap": "Isicwangciso see-injini zemidlalo",
   "portal.available": "Iyafumaneka",
-  "portal.planned": "Icwangcisiwe"
+  "portal.planned": "Icwangcisiwe",
+  "portal.menu": "Imenyu",
+  "portal.engineIntro": "Nokuba injini yomdlalo iyaxhaswa, umdlalo ngamnye ufuna imod yawo. Jonga ithala leemods ukuze ubone imidlalo ekhoyo.",
+  "portal.nextGame": "Ngowuphi umdlalo esifanele siwulungelelanise ngokulandelayo?",
+  "portal.theme": "Umxholo",
+  "portal.system": "Sebenzisa umxholo wenkqubo",
+  "portal.light": "Okukhanyayo",
+  "portal.dark": "Okumnyama"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Modbibliotheek",
   "portal.roadmap": "Roadmap voor game-engines",
   "portal.available": "Beschikbaar",
-  "portal.planned": "Gepland"
+  "portal.planned": "Gepland",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Ook met ondersteuning voor de engine heeft elke game een eigen mod nodig. Bekijk de bibliotheek voor beschikbare games.",
+  "portal.nextGame": "Welke game moeten we hierna aanpassen?",
+  "portal.theme": "Thema",
+  "portal.system": "Systeemthema gebruiken",
+  "portal.light": "Licht",
+  "portal.dark": "Donker"
 }

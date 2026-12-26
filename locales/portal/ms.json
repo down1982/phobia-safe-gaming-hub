@@ -48,5 +48,12 @@
   "portal.library": "Pustaka mod",
   "portal.roadmap": "Pelan hala tuju integrasi enjin",
   "portal.available": "Tersedia",
-  "portal.planned": "Dirancang"
+  "portal.planned": "Dirancang",
+  "portal.menu": "Menu",
+  "portal.engineIntro": "Walaupun enjin disokong, setiap permainan tetap memerlukan mod tersendiri. Semak pustaka mod untuk permainan yang tersedia.",
+  "portal.nextGame": "Permainan manakah patut kami sokong seterusnya?",
+  "portal.theme": "Tema",
+  "portal.system": "Ikut tetapan sistem",
+  "portal.light": "Cerah",
+  "portal.dark": "Gelap"
 }

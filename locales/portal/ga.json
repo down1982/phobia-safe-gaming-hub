@@ -48,5 +48,12 @@
   "portal.library": "Leabharlann modhnuithe",
   "portal.roadmap": "Treochlár na n-inneall cluiche",
   "portal.available": "Ar fáil",
-  "portal.planned": "Beartaithe"
+  "portal.planned": "Beartaithe",
+  "portal.menu": "Roghchlár",
+  "portal.engineIntro": "Fiú má thacaítear leis an inneall, teastaíonn mod dá cuid féin ó gach cluiche. Féach sa leabharlann le haghaidh na gcluichí atá ar fáil.",
+  "portal.nextGame": "Cén cluiche ba cheart dúinn a chur in oiriúint ina dhiaidh seo?",
+  "portal.theme": "Téama",
+  "portal.system": "Úsáid téama an chórais",
+  "portal.light": "Geal",
+  "portal.dark": "Dorcha"
 }

@@ -48,5 +48,12 @@
   "portal.library": "Waihona mods",
   "portal.roadmap": "Papa hana no nā ʻenekini pāʻani",
   "portal.available": "Loaʻa",
-  "portal.planned": "Hoʻolālā ʻia"
+  "portal.planned": "Hoʻolālā ʻia",
+  "portal.menu": "Papa kuhikuhi",
+  "portal.engineIntro": "ʻOiai ke kākoʻo ʻia ka ʻenekini pāʻani, pono i kēlā me kēia pāʻani kona mod ponoʻī. E nānā i ka waihona mods no nā pāʻani i loaʻa.",
+  "portal.nextGame": "ʻO ka pāʻani hea kā kākou e hoʻoponopono aʻe ai?",
+  "portal.theme": "Kaila",
+  "portal.system": "E hoʻohana i ke kaila ʻōnaehana",
+  "portal.light": "Mālamalama",
+  "portal.dark": "Pouli"
 }

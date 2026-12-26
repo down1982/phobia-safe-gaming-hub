@@ -48,5 +48,12 @@
   "portal.library": "ਮੋਡ ਲਾਇਬ੍ਰੇਰੀ",
   "portal.roadmap": "ਗੇਮ ਇੰਜਣ ਰੋਡਮੈਪ",
   "portal.available": "ਉਪਲਬਧ",
-  "portal.planned": "ਯੋਜਨਾਬੱਧ"
+  "portal.planned": "ਯੋਜਨਾਬੱਧ",
+  "portal.menu": "ਮੀਨੂ",
+  "portal.engineIntro": "ਇੰਜਣ ਦਾ ਸਮਰਥਨ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਹਰ ਗੇਮ ਲਈ ਵੱਖਰਾ ਮੋਡ ਚਾਹੀਦਾ ਹੈ। ਉਪਲਬਧ ਗੇਮਾਂ ਲਈ ਮੋਡ ਲਾਇਬ੍ਰੇਰੀ ਵੇਖੋ।",
+  "portal.nextGame": "ਅਗਲੀ ਕਿਹੜੀ ਗੇਮ ਨੂੰ ਸਮਰਥਨ ਦੇਣਾ ਚਾਹੀਦਾ ਹੈ?",
+  "portal.theme": "ਥੀਮ",
+  "portal.system": "ਸਿਸਟਮ ਥੀਮ ਵਰਤੋ",
+  "portal.light": "ਹਲਕਾ",
+  "portal.dark": "ਗੂੜ੍ਹਾ"
 }

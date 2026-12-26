@@ -48,5 +48,12 @@
   "portal.library": "Mod-Bibliothéik",
   "portal.roadmap": "Roadmap fir Spill-Enginen",
   "portal.available": "Verfügbar",
-  "portal.planned": "Geplangt"
+  "portal.planned": "Geplangt",
+  "portal.menu": "Menü",
+  "portal.engineIntro": "Och wann d’Spill-Engine ënnerstëtzt gëtt, brauch all Spill säin eegene Mod. An der Bibliothéik gesäis du déi disponibel Spiller.",
+  "portal.nextGame": "Wéi ee Spill solle mir als Nächst upassen?",
+  "portal.theme": "Thema",
+  "portal.system": "Systemthema benotzen",
+  "portal.light": "Hell",
+  "portal.dark": "Däischter"
 }

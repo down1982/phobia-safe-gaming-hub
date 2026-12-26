@@ -48,5 +48,12 @@
   "portal.library": "Modifikāciju bibliotēka",
   "portal.roadmap": "Spēļu dzinēju ceļvedis",
   "portal.available": "Pieejams",
-  "portal.planned": "Plānots"
+  "portal.planned": "Plānots",
+  "portal.menu": "Izvēlne",
+  "portal.engineIntro": "Pat ja spēļu dzinis tiek atbalstīts, katrai spēlei vajadzīga atsevišķa modifikācija. Atbalstītās spēles skatiet modifikāciju bibliotēkā.",
+  "portal.nextGame": "Kuru spēli pielāgot nākamo?",
+  "portal.theme": "Motīvs",
+  "portal.system": "Kā sistēmā",
+  "portal.light": "Gaišs",
+  "portal.dark": "Tumšs"
 }

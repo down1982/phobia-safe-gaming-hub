@@ -48,5 +48,12 @@
   "portal.library": "Modbiblioteek",
   "portal.roadmap": "Padkaart vir speletjienjins",
   "portal.available": "Beskikbaar",
-  "portal.planned": "Beplan"
+  "portal.planned": "Beplan",
+  "portal.menu": "Kieslys",
+  "portal.engineIntro": "Selfs met enjinondersteuning het elke speletjie sy eie mod nodig. Kyk in die modbiblioteek watter speletjies beskikbaar is.",
+  "portal.nextGame": "Watter speletjie moet ons volgende ondersteun?",
+  "portal.theme": "Tema",
+  "portal.system": "Gebruik stelseltema",
+  "portal.light": "Lig",
+  "portal.dark": "Donker"
 }

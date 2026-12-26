@@ -48,5 +48,12 @@
   "portal.library": "Biblioteka modova",
   "portal.roadmap": "Plan podrške za endžine",
   "portal.available": "Dostupno",
-  "portal.planned": "Planirano"
+  "portal.planned": "Planirano",
+  "portal.menu": "Meni",
+  "portal.engineIntro": "Čak i uz podršku za endžin, svaka igra zahteva poseban mod. Podržane igre potražite u katalogu modova.",
+  "portal.nextGame": "Koju igru sledeću da prilagodimo?",
+  "portal.theme": "Tema",
+  "portal.system": "Prema sistemu",
+  "portal.light": "Svetla",
+  "portal.dark": "Tamna"
 }
