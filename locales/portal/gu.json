@@ -57,5 +57,18 @@
   "portal.light": "હળવી",
   "portal.dark": "ઘેરી",
   "portal.pauseMotion": "પૃષ્ઠભૂમિ એનિમેશન થોભાવો",
-  "portal.playMotion": "પૃષ્ઠભૂમિ એનિમેશન ચલાવો"
+  "portal.playMotion": "પૃષ્ઠભૂમિ એનિમેશન ચલાવો",
+  "portal.overview": "ઝાંખી",
+  "portal.games": "સમર્થિત રમતો",
+  "portal.developers": "વિકાસકર્તાઓ",
+  "portal.docs": "દસ્તાવેજો",
+  "portal.projectDocs": "પ્રોજેક્ટ માર્ગદર્શિકા",
+  "portal.changelog": "ફેરફારની નોંધ",
+  "portal.compatibility": "સુસંગતતા",
+  "portal.version": "આવૃત્તિ",
+  "portal.updated": "અપડેટ કરેલ",
+  "portal.history": "આવૃત્તિનો ઇતિહાસ",
+  "portal.release120": "ભૂપ્રદેશ અને સ્તર મુજબ મૂળ વિકલ્પો",
+  "portal.release110": "રમતમાં સ્થિતિ અને પરીક્ષણ સાધનો",
+  "portal.release100": "પ્રથમ પ્રકાશન"
 }

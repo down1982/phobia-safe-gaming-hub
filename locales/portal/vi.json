@@ -57,5 +57,18 @@
   "portal.light": "Sáng",
   "portal.dark": "Tối",
   "portal.pauseMotion": "Tạm dừng hoạt ảnh nền",
-  "portal.playMotion": "Phát hoạt ảnh nền"
+  "portal.playMotion": "Phát hoạt ảnh nền",
+  "portal.overview": "Tổng quan",
+  "portal.games": "Trò chơi được hỗ trợ",
+  "portal.developers": "Nhà phát triển",
+  "portal.docs": "Tài liệu",
+  "portal.projectDocs": "Hướng dẫn dự án",
+  "portal.changelog": "Nhật ký thay đổi",
+  "portal.compatibility": "Tương thích",
+  "portal.version": "Phiên bản",
+  "portal.updated": "Ngày cập nhật",
+  "portal.history": "Lịch sử phiên bản",
+  "portal.release120": "Đơn vị thay thế có sẵn trong trò chơi theo địa hình và cấp độ",
+  "portal.release110": "Công cụ xem trạng thái và kiểm thử trong trò chơi",
+  "portal.release100": "Bản phát hành đầu tiên"
 }

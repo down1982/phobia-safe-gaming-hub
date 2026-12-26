@@ -57,5 +57,18 @@
   "portal.light": "Klè",
   "portal.dark": "Fè nwa",
   "portal.pauseMotion": "Mete animasyon fon an sou poz",
-  "portal.playMotion": "Lanse animasyon fon an"
+  "portal.playMotion": "Lanse animasyon fon an",
+  "portal.overview": "Apèsi",
+  "portal.games": "Jwèt ki sipòte",
+  "portal.developers": "Devlopè",
+  "portal.docs": "Dokimantasyon",
+  "portal.projectDocs": "Gid pwojè",
+  "portal.changelog": "Jounal chanjman",
+  "portal.compatibility": "Konpatibilite",
+  "portal.version": "Vèsyon",
+  "portal.updated": "Mizajou",
+  "portal.history": "Istwa vèsyon",
+  "portal.release120": "Ranplasman natif selon tèren ak nivo",
+  "portal.release110": "Zouti estati ak tès nan jwèt la",
+  "portal.release100": "Premye piblikasyon"
 }

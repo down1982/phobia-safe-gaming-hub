@@ -57,5 +57,18 @@
   "portal.light": "فاتح",
   "portal.dark": "داكن",
   "portal.pauseMotion": "إيقاف الحركة في الخلفية مؤقتًا",
-  "portal.playMotion": "تشغيل الحركة في الخلفية"
+  "portal.playMotion": "تشغيل الحركة في الخلفية",
+  "portal.overview": "نظرة عامة",
+  "portal.games": "الألعاب المدعومة",
+  "portal.developers": "المطورون",
+  "portal.docs": "الوثائق",
+  "portal.projectDocs": "دليل المشروع",
+  "portal.changelog": "سجل التغييرات",
+  "portal.compatibility": "التوافق",
+  "portal.version": "الإصدار",
+  "portal.updated": "آخر تحديث",
+  "portal.history": "سجل الإصدارات",
+  "portal.release120": "بدائل مدمجة حسب التضاريس والمستوى",
+  "portal.release110": "أدوات عرض الحالة والاختبار داخل اللعبة",
+  "portal.release100": "الإصدار الأول"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Світла",
   "portal.dark": "Темна",
   "portal.pauseMotion": "Призупинити анімацію тла",
-  "portal.playMotion": "Відтворити анімацію тла"
+  "portal.playMotion": "Відтворити анімацію тла",
+  "portal.overview": "Огляд",
+  "portal.games": "Підтримувані ігри",
+  "portal.developers": "Розробники",
+  "portal.docs": "Документація",
+  "portal.projectDocs": "Посібник проєкту",
+  "portal.changelog": "Журнал змін",
+  "portal.compatibility": "Сумісність",
+  "portal.version": "Версія",
+  "portal.updated": "Дата оновлення",
+  "portal.history": "Історія версій",
+  "portal.release120": "Штатні одиниці для заміни за місцевістю та рівнем",
+  "portal.release110": "Засоби перегляду стану й тестування у грі",
+  "portal.release100": "Перший випуск"
 }

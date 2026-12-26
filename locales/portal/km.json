@@ -57,5 +57,18 @@
   "portal.light": "ភ្លឺ",
   "portal.dark": "ងងឹត",
   "portal.pauseMotion": "ផ្អាកចលនាផ្ទៃខាងក្រោយ",
-  "portal.playMotion": "ចាក់ចលនាផ្ទៃខាងក្រោយ"
+  "portal.playMotion": "ចាក់ចលនាផ្ទៃខាងក្រោយ",
+  "portal.overview": "ទិដ្ឋភាពទូទៅ",
+  "portal.games": "ហ្គេមដែលគាំទ្រ",
+  "portal.developers": "អ្នកអភិវឌ្ឍន៍",
+  "portal.docs": "ឯកសារ",
+  "portal.projectDocs": "មគ្គុទ្ទេសក៍គម្រោង",
+  "portal.changelog": "កំណត់ហេតុការផ្លាស់ប្តូរ",
+  "portal.compatibility": "ភាពឆបគ្នា",
+  "portal.version": "កំណែ",
+  "portal.updated": "បានធ្វើបច្ចុប្បន្នភាព",
+  "portal.history": "ប្រវត្តិកំណែ",
+  "portal.release120": "ការជំនួសដើមតាមភូមិសាស្ត្រ និងកម្រិត",
+  "portal.release110": "ឧបករណ៍ស្ថានភាព និងសាកល្បងក្នុងហ្គេម",
+  "portal.release100": "ការចេញផ្សាយដំបូង"
 }

@@ -57,5 +57,18 @@
   "portal.light": "ತಿಳಿ",
   "portal.dark": "ಗಾಢ",
   "portal.pauseMotion": "ಹಿನ್ನೆಲೆ ಅನಿಮೇಶನ್ ವಿರಾಮಗೊಳಿಸಿ",
-  "portal.playMotion": "ಹಿನ್ನೆಲೆ ಅನಿಮೇಶನ್ ಪ್ಲೇ ಮಾಡಿ"
+  "portal.playMotion": "ಹಿನ್ನೆಲೆ ಅನಿಮೇಶನ್ ಪ್ಲೇ ಮಾಡಿ",
+  "portal.overview": "ಅವಲೋಕನ",
+  "portal.games": "ಬೆಂಬಲಿತ ಆಟಗಳು",
+  "portal.developers": "ಅಭಿವೃದ್ಧಿಪಡಿಸುವವರು",
+  "portal.docs": "ದಾಖಲೆಗಳು",
+  "portal.projectDocs": "ಯೋಜನೆ ಮಾರ್ಗದರ್ಶಿ",
+  "portal.changelog": "ಬದಲಾವಣೆಗಳ ದಾಖಲೆ",
+  "portal.compatibility": "ಹೊಂದಾಣಿಕೆ",
+  "portal.version": "ಆವೃತ್ತಿ",
+  "portal.updated": "ನವೀಕರಿಸಲಾಗಿದೆ",
+  "portal.history": "ಆವೃತ್ತಿ ಇತಿಹಾಸ",
+  "portal.release120": "ಭೂಪ್ರದೇಶ ಮತ್ತು ಮಟ್ಟ ಆಧರಿಸಿದ ಮೂಲ ಬದಲಿಗಳು",
+  "portal.release110": "ಆಟದೊಳಗಿನ ಸ್ಥಿತಿ ಮತ್ತು ಪರೀಕ್ಷಾ ಸಾಧನಗಳು",
+  "portal.release100": "ಮೊದಲ ಬಿಡುಗಡೆ"
 }

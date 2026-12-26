@@ -57,5 +57,18 @@
   "portal.light": "روښانه",
   "portal.dark": "تیاره",
   "portal.pauseMotion": "د شالید خوځښت تم کړئ",
-  "portal.playMotion": "د شالید خوځښت وچلوئ"
+  "portal.playMotion": "د شالید خوځښت وچلوئ",
+  "portal.overview": "لنډه کتنه",
+  "portal.games": "ملاتړ شوې لوبې",
+  "portal.developers": "پراختیاکوونکي",
+  "portal.docs": "اسناد",
+  "portal.projectDocs": "د پروژې لارښود",
+  "portal.changelog": "د بدلونونو لړلیک",
+  "portal.compatibility": "سازګاري",
+  "portal.version": "نسخه",
+  "portal.updated": "د تازه کولو نېټه",
+  "portal.history": "د نسخو تاریخ",
+  "portal.release120": "د سیمې او کچې له مخې د لوبې اصلي بدیلونه",
+  "portal.release110": "په لوبه کې د حالت او ازموینې وسایل",
+  "portal.release100": "لومړۍ خپرونه"
 }

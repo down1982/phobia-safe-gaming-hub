@@ -57,5 +57,18 @@
   "portal.light": "Cerah",
   "portal.dark": "Peteng",
   "portal.pauseMotion": "Ngasoake animasi latar",
-  "portal.playMotion": "Puter animasi latar"
+  "portal.playMotion": "Puter animasi latar",
+  "portal.overview": "Ringkesan",
+  "portal.games": "Game sing didhukung",
+  "portal.developers": "Pangembang",
+  "portal.docs": "Dokumentasi",
+  "portal.projectDocs": "Pandhuan proyek",
+  "portal.changelog": "Cathetan owah-owahan",
+  "portal.compatibility": "Kompatibilitas",
+  "portal.version": "Versi",
+  "portal.updated": "Dianyari",
+  "portal.history": "Riwayat versi",
+  "portal.release120": "Panggantos bawaan adhedhasar medan lan level",
+  "portal.release110": "Piranti status lan tes ing game",
+  "portal.release100": "Rilis pisanan"
 }

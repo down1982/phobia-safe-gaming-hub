@@ -57,5 +57,18 @@
   "portal.light": "ສະຫວ່າງ",
   "portal.dark": "ມືດ",
   "portal.pauseMotion": "ຢຸດພາບເຄື່ອນໄຫວພື້ນຫຼັງຊົ່ວຄາວ",
-  "portal.playMotion": "ຫຼິ້ນພາບເຄື່ອນໄຫວພື້ນຫຼັງ"
+  "portal.playMotion": "ຫຼິ້ນພາບເຄື່ອນໄຫວພື້ນຫຼັງ",
+  "portal.overview": "ພາບລວມ",
+  "portal.games": "ເກມທີ່ຮອງຮັບ",
+  "portal.developers": "ຜູ້ພັດທະນາ",
+  "portal.docs": "ເອກະສານ",
+  "portal.projectDocs": "ຄູ່ມືໂຄງການ",
+  "portal.changelog": "ບັນທຶກການປ່ຽນແປງ",
+  "portal.compatibility": "ຄວາມເຂົ້າກັນໄດ້",
+  "portal.version": "ລຸ້ນ",
+  "portal.updated": "ອັບເດດແລ້ວ",
+  "portal.history": "ປະຫວັດລຸ້ນ",
+  "portal.release120": "ການແທນທີ່ເດີມຕາມພູມສັນຖານແລະລະດັບ",
+  "portal.release110": "ເຄື່ອງມືສະຖານະແລະທົດສອບໃນເກມ",
+  "portal.release100": "ການເຜີຍແຜ່ຄັ້ງທຳອິດ"
 }

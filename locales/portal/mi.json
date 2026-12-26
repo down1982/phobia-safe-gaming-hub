@@ -57,5 +57,18 @@
   "portal.light": "Mārama",
   "portal.dark": "Pōuri",
   "portal.pauseMotion": "Tatarihia te nekehanga papamuri",
-  "portal.playMotion": "Whakatangihia te nekehanga papamuri"
+  "portal.playMotion": "Whakatangihia te nekehanga papamuri",
+  "portal.overview": "Tirohanga whānui",
+  "portal.games": "Ngā kēmu e tautokona ana",
+  "portal.developers": "Ngā kaiwhakawhanake",
+  "portal.docs": "Tuhinga",
+  "portal.projectDocs": "Aratohu kaupapa",
+  "portal.changelog": "Rārangi huringa",
+  "portal.compatibility": "Hototahi",
+  "portal.version": "Putanga",
+  "portal.updated": "I whakahoutia",
+  "portal.history": "Hītori putanga",
+  "portal.release120": "Ngā whakakapinga taketake e hāngai ana ki te whenua me te taumata",
+  "portal.release110": "Ngā taputapu tūnga me te whakamātau i roto i te kēmu",
+  "portal.release100": "Te tukunga tuatahi"
 }

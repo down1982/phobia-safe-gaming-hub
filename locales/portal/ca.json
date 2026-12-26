@@ -57,5 +57,18 @@
   "portal.light": "Clar",
   "portal.dark": "Fosc",
   "portal.pauseMotion": "Posa l’animació de fons",
-  "portal.playMotion": "Reprodueix l’animació de fons"
+  "portal.playMotion": "Reprodueix l’animació de fons",
+  "portal.overview": "Visió general",
+  "portal.games": "Jocs compatibles",
+  "portal.developers": "Desenvolupadors",
+  "portal.docs": "Documentació",
+  "portal.projectDocs": "Guia del projecte",
+  "portal.changelog": "Registre de canvis",
+  "portal.compatibility": "Compatibilitat",
+  "portal.version": "Versió",
+  "portal.updated": "Actualitzat",
+  "portal.history": "Historial de versions",
+  "portal.release120": "Substitucions natives segons el terreny i el nivell",
+  "portal.release110": "Estat i eines de prova dins del joc",
+  "portal.release100": "Publicació inicial"
 }

@@ -57,5 +57,18 @@
   "portal.light": "হালকা",
   "portal.dark": "গাঢ়",
   "portal.pauseMotion": "পটভূমির অ্যানিমেশন থামান",
-  "portal.playMotion": "পটভূমির অ্যানিমেশন চালান"
+  "portal.playMotion": "পটভূমির অ্যানিমেশন চালান",
+  "portal.overview": "সংক্ষিপ্ত বিবরণ",
+  "portal.games": "সমর্থিত গেম",
+  "portal.developers": "ডেভেলপার",
+  "portal.docs": "ডকুমেন্টেশন",
+  "portal.projectDocs": "প্রকল্প নির্দেশিকা",
+  "portal.changelog": "পরিবর্তনের তালিকা",
+  "portal.compatibility": "সামঞ্জস্য",
+  "portal.version": "সংস্করণ",
+  "portal.updated": "হালনাগাদ",
+  "portal.history": "সংস্করণের ইতিহাস",
+  "portal.release120": "ভূপ্রকৃতি ও স্তর অনুযায়ী গেমের নিজস্ব বিকল্প",
+  "portal.release110": "গেমের ভেতরে অবস্থা ও পরীক্ষার সরঞ্জাম",
+  "portal.release100": "প্রথম প্রকাশ"
 }

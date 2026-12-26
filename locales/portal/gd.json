@@ -57,5 +57,18 @@
   "portal.light": "Soilleir",
   "portal.dark": "Dorcha",
   "portal.pauseMotion": "Cuir beòthachadh a’ chùlaibh na stad",
-  "portal.playMotion": "Cluich beòthachadh a’ chùlaibh"
+  "portal.playMotion": "Cluich beòthachadh a’ chùlaibh",
+  "portal.overview": "Sealladh farsaing",
+  "portal.games": "Geamannan le taic",
+  "portal.developers": "Luchd-leasachaidh",
+  "portal.docs": "Sgrìobhainnean",
+  "portal.projectDocs": "Stiùireadh a’ phròiseict",
+  "portal.changelog": "Clàr atharrachaidhean",
+  "portal.compatibility": "Co-fhreagarrachd",
+  "portal.version": "Tionndadh",
+  "portal.updated": "Air ùrachadh",
+  "portal.history": "Eachdraidh nan tionndaidhean",
+  "portal.release120": "Ionadan dùthchasach a rèir an fhearainn agus na h-ìre",
+  "portal.release110": "Inbhe agus innealan deuchainn sa gheama",
+  "portal.release100": "A’ chiad fhoillseachadh"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Clair",
   "portal.dark": "Sombre",
   "portal.pauseMotion": "Mettre l’animation d’arrière-plan en pause",
-  "portal.playMotion": "Lire l’animation d’arrière-plan"
+  "portal.playMotion": "Lire l’animation d’arrière-plan",
+  "portal.overview": "Vue d’ensemble",
+  "portal.games": "Jeux pris en charge",
+  "portal.developers": "Développeurs",
+  "portal.docs": "Documentation",
+  "portal.projectDocs": "Guide du projet",
+  "portal.changelog": "Journal des modifications",
+  "portal.compatibility": "Compatibilité",
+  "portal.version": "Version",
+  "portal.updated": "Mis à jour",
+  "portal.history": "Historique des versions",
+  "portal.release120": "Remplacements natifs selon le terrain et le niveau",
+  "portal.release110": "État et outils de test en jeu",
+  "portal.release100": "Première version"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Maliwanag",
   "portal.dark": "Madilim",
   "portal.pauseMotion": "I-pause ang animation sa background",
-  "portal.playMotion": "I-play ang animation sa background"
+  "portal.playMotion": "I-play ang animation sa background",
+  "portal.overview": "Pangkalahatang-ideya",
+  "portal.games": "Mga suportadong laro",
+  "portal.developers": "Mga developer",
+  "portal.docs": "Dokumentasyon",
+  "portal.projectDocs": "Gabay sa proyekto",
+  "portal.changelog": "Talaan ng pagbabago",
+  "portal.compatibility": "Pagkakatugma",
+  "portal.version": "Bersyon",
+  "portal.updated": "Na-update",
+  "portal.history": "Kasaysayan ng bersyon",
+  "portal.release120": "Mga katutubong pamalit batay sa lupain at antas",
+  "portal.release110": "Katayuan at mga tool sa pagsubok sa laro",
+  "portal.release100": "Unang paglabas"
 }

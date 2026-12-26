@@ -57,5 +57,18 @@
   "portal.light": "Ìhè",
   "portal.dark": "Ọchịchịrị",
   "portal.pauseMotion": "Kwụsị mmegharị ndabere nwa oge",
-  "portal.playMotion": "Kpọọ mmegharị ndabere"
+  "portal.playMotion": "Kpọọ mmegharị ndabere",
+  "portal.overview": "Nchịkọta",
+  "portal.games": "Egwuregwu akwadoro",
+  "portal.developers": "Ndị mmepe",
+  "portal.docs": "Ndị ntuziaka",
+  "portal.projectDocs": "Ntuziaka ọrụ",
+  "portal.changelog": "Ndekọ mgbanwe",
+  "portal.compatibility": "Ndakọrịta",
+  "portal.version": "Ụdị",
+  "portal.updated": "Emelitere",
+  "portal.history": "Akụkọ ụdị",
+  "portal.release120": "Nnọchi ndị dị n’egwuregwu dịka ala na ọkwa si dị",
+  "portal.release110": "Ngwa ọnọdụ na nnwale n’ime egwuregwu",
+  "portal.release100": "Mwepụta mbụ"
 }

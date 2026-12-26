@@ -57,5 +57,18 @@
   "portal.light": "Açıq",
   "portal.dark": "Tünd",
   "portal.pauseMotion": "Fon animasiyasını dayandır",
-  "portal.playMotion": "Fon animasiyasını oynat"
+  "portal.playMotion": "Fon animasiyasını oynat",
+  "portal.overview": "Ümumi baxış",
+  "portal.games": "Dəstəklənən oyunlar",
+  "portal.developers": "Tərtibatçılar",
+  "portal.docs": "Sənədlər",
+  "portal.projectDocs": "Layihə bələdçisi",
+  "portal.changelog": "Dəyişiklik jurnalı",
+  "portal.compatibility": "Uyğunluq",
+  "portal.version": "Versiya",
+  "portal.updated": "Yenilənib",
+  "portal.history": "Versiya tarixçəsi",
+  "portal.release120": "Ərazi və səviyyəyə əsaslanan daxili əvəzləmələr",
+  "portal.release110": "Oyundaxili status və sınaq alətləri",
+  "portal.release100": "İlk buraxılış"
 }

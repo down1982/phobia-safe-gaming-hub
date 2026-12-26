@@ -57,5 +57,18 @@
   "portal.light": "Lyst",
   "portal.dark": "Mørkt",
   "portal.pauseMotion": "Set bakgrunnsanimasjonen på pause",
-  "portal.playMotion": "Spel av bakgrunnsanimasjonen"
+  "portal.playMotion": "Spel av bakgrunnsanimasjonen",
+  "portal.overview": "Oversyn",
+  "portal.games": "Støtta spel",
+  "portal.developers": "Utviklarar",
+  "portal.docs": "Dokumentasjon",
+  "portal.projectDocs": "Prosjektrettleiing",
+  "portal.changelog": "Endringslogg",
+  "portal.compatibility": "Kompatibilitet",
+  "portal.version": "Versjon",
+  "portal.updated": "Oppdatert",
+  "portal.history": "Versjonshistorikk",
+  "portal.release120": "Innebygde erstatningseiningar etter terreng og nivå",
+  "portal.release110": "Verktøy for status og testing i spelet",
+  "portal.release100": "Første utgjeving"
 }

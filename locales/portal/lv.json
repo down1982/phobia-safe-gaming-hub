@@ -57,5 +57,18 @@
   "portal.light": "Gaišs",
   "portal.dark": "Tumšs",
   "portal.pauseMotion": "Pauzēt fona animāciju",
-  "portal.playMotion": "Atskaņot fona animāciju"
+  "portal.playMotion": "Atskaņot fona animāciju",
+  "portal.overview": "Pārskats",
+  "portal.games": "Atbalstītās spēles",
+  "portal.developers": "Izstrādātāji",
+  "portal.docs": "Dokumentācija",
+  "portal.projectDocs": "Projekta ceļvedis",
+  "portal.changelog": "Izmaiņu žurnāls",
+  "portal.compatibility": "Saderība",
+  "portal.version": "Versija",
+  "portal.updated": "Atjaunināts",
+  "portal.history": "Versiju vēsture",
+  "portal.release120": "Iebūvētie aizstājēji pēc apvidus un līmeņa",
+  "portal.release110": "Statusa un testēšanas rīki spēlē",
+  "portal.release100": "Pirmais laidiens"
 }

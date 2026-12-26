@@ -57,5 +57,18 @@
   "portal.light": "Светлая",
   "portal.dark": "Цёмная",
   "portal.pauseMotion": "Прыпыніць анімацыю фону",
-  "portal.playMotion": "Прайграць анімацыю фону"
+  "portal.playMotion": "Прайграць анімацыю фону",
+  "portal.overview": "Агляд",
+  "portal.games": "Падтрыманыя гульні",
+  "portal.developers": "Распрацоўшчыкі",
+  "portal.docs": "Дакументацыя",
+  "portal.projectDocs": "Кіраўніцтва праекта",
+  "portal.changelog": "Журнал змен",
+  "portal.compatibility": "Сумяшчальнасць",
+  "portal.version": "Версія",
+  "portal.updated": "Абноўлена",
+  "portal.history": "Гісторыя версій",
+  "portal.release120": "Убудаваныя замены паводле мясцовасці і ўзроўню",
+  "portal.release110": "Статус у гульні і інструменты праверкі",
+  "portal.release100": "Першы выпуск"
 }

@@ -57,5 +57,18 @@
   "portal.light": "उज्यालो",
   "portal.dark": "गाढा",
   "portal.pauseMotion": "पृष्ठभूमिको एनिमेसन रोक्नुहोस्",
-  "portal.playMotion": "पृष्ठभूमिको एनिमेसन चलाउनुहोस्"
+  "portal.playMotion": "पृष्ठभूमिको एनिमेसन चलाउनुहोस्",
+  "portal.overview": "अवलोकन",
+  "portal.games": "समर्थित खेलहरू",
+  "portal.developers": "विकासकर्ताहरू",
+  "portal.docs": "कागजात",
+  "portal.projectDocs": "परियोजना निर्देशिका",
+  "portal.changelog": "परिवर्तन अभिलेख",
+  "portal.compatibility": "अनुकूलता",
+  "portal.version": "संस्करण",
+  "portal.updated": "अद्यावधिक",
+  "portal.history": "संस्करण इतिहास",
+  "portal.release120": "भूभाग र स्तरअनुसार खेलकै प्रतिस्थापन",
+  "portal.release110": "खेलभित्रका स्थिति र परीक्षण उपकरण",
+  "portal.release100": "पहिलो प्रकाशन"
 }

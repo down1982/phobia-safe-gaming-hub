@@ -57,5 +57,18 @@
   "portal.light": "Malamalama",
   "portal.dark": "Pogisa",
   "portal.pauseMotion": "Taofi mo sina taimi le ata gaoioi i tua",
-  "portal.playMotion": "Ta le ata gaoioi i tua"
+  "portal.playMotion": "Ta le ata gaoioi i tua",
+  "portal.overview": "Aotelega",
+  "portal.games": "Taaloga e lagolagoina",
+  "portal.developers": "Tagata atiaʻe",
+  "portal.docs": "Faamaumauga",
+  "portal.projectDocs": "Taiala o le galuega",
+  "portal.changelog": "Faamaumauga o suiga",
+  "portal.compatibility": "Fegalegaleaiga",
+  "portal.version": "Lomiga",
+  "portal.updated": "Faafouina",
+  "portal.history": "Talaaga o lomiga",
+  "portal.release120": "Mea sui masani e tusa ma le laufanua ma le tulaga",
+  "portal.release110": "Meafaigaluega mo le tulaga ma suʻega i le taaloga",
+  "portal.release100": "Uluaʻi lomiga"
 }

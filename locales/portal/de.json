@@ -57,5 +57,18 @@
   "portal.light": "Hell",
   "portal.dark": "Dunkel",
   "portal.pauseMotion": "Hintergrundanimation pausieren",
-  "portal.playMotion": "Hintergrundanimation abspielen"
+  "portal.playMotion": "Hintergrundanimation abspielen",
+  "portal.overview": "Übersicht",
+  "portal.games": "Unterstützte Spiele",
+  "portal.developers": "Entwickler",
+  "portal.docs": "Dokumentation",
+  "portal.projectDocs": "Projektleitfaden",
+  "portal.changelog": "Änderungsprotokoll",
+  "portal.compatibility": "Kompatibilität",
+  "portal.version": "Version",
+  "portal.updated": "Aktualisiert",
+  "portal.history": "Versionsverlauf",
+  "portal.release120": "Native Ersetzungen nach Gelände und Level",
+  "portal.release110": "Status- und Testwerkzeuge im Spiel",
+  "portal.release100": "Erstveröffentlichung"
 }

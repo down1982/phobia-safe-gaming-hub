@@ -57,5 +57,18 @@
   "portal.light": "ආලෝකමත්",
   "portal.dark": "අඳුරු",
   "portal.pauseMotion": "පසුබිම් සජීවිකරණය නවත්වන්න",
-  "portal.playMotion": "පසුබිම් සජීවිකරණය වාදනය කරන්න"
+  "portal.playMotion": "පසුබිම් සජීවිකරණය වාදනය කරන්න",
+  "portal.overview": "දළ විශ්ලේෂණය",
+  "portal.games": "සහාය දක්වන ක්‍රීඩා",
+  "portal.developers": "සංවර්ධකයන්",
+  "portal.docs": "ලේඛන",
+  "portal.projectDocs": "ව්‍යාපෘති මාර්ගෝපදේශය",
+  "portal.changelog": "වෙනස්කම් සටහන",
+  "portal.compatibility": "ගැළපීම",
+  "portal.version": "අනුවාදය",
+  "portal.updated": "යාවත්කාලීන කළ දිනය",
+  "portal.history": "අනුවාද ඉතිහාසය",
+  "portal.release120": "භූමි ප්‍රදේශය සහ මට්ටම අනුව ක්‍රීඩාවේම ආදේශක",
+  "portal.release110": "ක්‍රීඩාව තුළ තත්ත්ව හා පරීක්ෂණ මෙවලම්",
+  "portal.release100": "පළමු නිකුතුව"
 }

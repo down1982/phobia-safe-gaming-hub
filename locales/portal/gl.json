@@ -57,5 +57,18 @@
   "portal.light": "Claro",
   "portal.dark": "Escuro",
   "portal.pauseMotion": "Pausar a animación de fondo",
-  "portal.playMotion": "Reproducir a animación de fondo"
+  "portal.playMotion": "Reproducir a animación de fondo",
+  "portal.overview": "Visión xeral",
+  "portal.games": "Xogos compatibles",
+  "portal.developers": "Desenvolvedores",
+  "portal.docs": "Documentación",
+  "portal.projectDocs": "Guía do proxecto",
+  "portal.changelog": "Rexistro de cambios",
+  "portal.compatibility": "Compatibilidade",
+  "portal.version": "Versión",
+  "portal.updated": "Actualizado",
+  "portal.history": "Historial de versións",
+  "portal.release120": "Substitucións nativas segundo o terreo e o nivel",
+  "portal.release110": "Estado e ferramentas de proba no xogo",
+  "portal.release100": "Publicación inicial"
 }

@@ -57,5 +57,18 @@
   "portal.light": "లైట్",
   "portal.dark": "డార్క్",
   "portal.pauseMotion": "నేపథ్య యానిమేషన్‌ను పాజ్ చేయండి",
-  "portal.playMotion": "నేపథ్య యానిమేషన్‌ను ప్లే చేయండి"
+  "portal.playMotion": "నేపథ్య యానిమేషన్‌ను ప్లే చేయండి",
+  "portal.overview": "అవలోకనం",
+  "portal.games": "మద్దతు ఉన్న గేమ్‌లు",
+  "portal.developers": "డెవలపర్లు",
+  "portal.docs": "పత్రాలు",
+  "portal.projectDocs": "ప్రాజెక్ట్ గైడ్",
+  "portal.changelog": "మార్పుల చిట్టా",
+  "portal.compatibility": "అనుకూలత",
+  "portal.version": "వెర్షన్",
+  "portal.updated": "నవీకరించిన తేదీ",
+  "portal.history": "వెర్షన్ చరిత్ర",
+  "portal.release120": "భూభాగం, స్థాయి ఆధారంగా గేమ్‌లోని స్వంత ప్రత్యామ్నాయాలు",
+  "portal.release110": "గేమ్‌లో స్థితి మరియు పరీక్ష సాధనాలు",
+  "portal.release100": "మొదటి విడుదల"
 }

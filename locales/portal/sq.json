@@ -57,5 +57,18 @@
   "portal.light": "E çelët",
   "portal.dark": "E errët",
   "portal.pauseMotion": "Ndalo animacionin e sfondit",
-  "portal.playMotion": "Luaj animacionin e sfondit"
+  "portal.playMotion": "Luaj animacionin e sfondit",
+  "portal.overview": "Përmbledhje",
+  "portal.games": "Lojërat e mbështetura",
+  "portal.developers": "Zhvilluesit",
+  "portal.docs": "Dokumentacioni",
+  "portal.projectDocs": "Udhëzuesi i projektit",
+  "portal.changelog": "Regjistri i ndryshimeve",
+  "portal.compatibility": "Përputhshmëria",
+  "portal.version": "Versioni",
+  "portal.updated": "Përditësuar",
+  "portal.history": "Historiku i versioneve",
+  "portal.release120": "Zëvendësime vendase sipas terrenit dhe nivelit",
+  "portal.release110": "Mjete për gjendjen dhe testimin në lojë",
+  "portal.release100": "Publikimi i parë"
 }

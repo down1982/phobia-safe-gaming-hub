@@ -57,5 +57,18 @@
   "portal.light": "Ljóst",
   "portal.dark": "Myrkt",
   "portal.pauseMotion": "Steðga bakgrundsanimatión",
-  "portal.playMotion": "Spæla bakgrundsanimatión"
+  "portal.playMotion": "Spæla bakgrundsanimatión",
+  "portal.overview": "Yvirlit",
+  "portal.games": "Stuðlað spøl",
+  "portal.developers": "Menningarar",
+  "portal.docs": "Skjøl",
+  "portal.projectDocs": "Verkætlanarleiðbeining",
+  "portal.changelog": "Broytingarskrá",
+  "portal.compatibility": "Samsvar",
+  "portal.version": "Útgáva",
+  "portal.updated": "Dagført",
+  "portal.history": "Útgávusøga",
+  "portal.release120": "Innbygdar útskiftingar eftir lendinum og stigi",
+  "portal.release110": "Støða og royndaramboð í spælinum",
+  "portal.release100": "Fyrsta útgáva"
 }

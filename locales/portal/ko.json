@@ -57,5 +57,18 @@
   "portal.light": "라이트",
   "portal.dark": "다크",
   "portal.pauseMotion": "배경 애니메이션 일시정지",
-  "portal.playMotion": "배경 애니메이션 재생"
+  "portal.playMotion": "배경 애니메이션 재생",
+  "portal.overview": "개요",
+  "portal.games": "지원 게임",
+  "portal.developers": "개발자",
+  "portal.docs": "문서",
+  "portal.projectDocs": "프로젝트 가이드",
+  "portal.changelog": "변경 기록",
+  "portal.compatibility": "호환성",
+  "portal.version": "버전",
+  "portal.updated": "업데이트 날짜",
+  "portal.history": "버전 기록",
+  "portal.release120": "지형과 레벨에 따른 게임 내 기본 대체 요소",
+  "portal.release110": "게임 내 상태 및 테스트 도구",
+  "portal.release100": "첫 출시"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Clarum",
   "portal.dark": "Obscurum",
   "portal.pauseMotion": "Animationem fundi sistere",
-  "portal.playMotion": "Animationem fundi agere"
+  "portal.playMotion": "Animationem fundi agere",
+  "portal.overview": "Conspectus",
+  "portal.games": "Ludi sustentati",
+  "portal.developers": "Programmatum auctores",
+  "portal.docs": "Documenta",
+  "portal.projectDocs": "Dux propositi",
+  "portal.changelog": "Index mutationum",
+  "portal.compatibility": "Compatibilitas",
+  "portal.version": "Versio",
+  "portal.updated": "Renovatum",
+  "portal.history": "Historia versionum",
+  "portal.release120": "Substitutiones nativae pro loco et gradu",
+  "portal.release110": "Instrumenta status et probationis in ludo",
+  "portal.release100": "Editio prima"
 }

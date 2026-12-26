@@ -57,5 +57,18 @@
   "portal.light": "ღია",
   "portal.dark": "მუქი",
   "portal.pauseMotion": "ფონის ანიმაციის შეჩერება",
-  "portal.playMotion": "ფონის ანიმაციის გაშვება"
+  "portal.playMotion": "ფონის ანიმაციის გაშვება",
+  "portal.overview": "მიმოხილვა",
+  "portal.games": "მხარდაჭერილი თამაშები",
+  "portal.developers": "დეველოპერები",
+  "portal.docs": "დოკუმენტაცია",
+  "portal.projectDocs": "პროექტის გზამკვლევი",
+  "portal.changelog": "ცვლილებების ჟურნალი",
+  "portal.compatibility": "თავსებადობა",
+  "portal.version": "ვერსია",
+  "portal.updated": "განახლებულია",
+  "portal.history": "ვერსიების ისტორია",
+  "portal.release120": "ჩანაცვლება თამაშის ელემენტებით რელიეფისა და დონის მიხედვით",
+  "portal.release110": "სტატუსისა და ტესტირების ხელსაწყოები თამაშში",
+  "portal.release100": "პირველი გამოშვება"
 }

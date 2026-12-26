@@ -57,5 +57,18 @@
   "portal.light": "Ċar",
   "portal.dark": "Skur",
   "portal.pauseMotion": "Waqqaf l-animazzjoni fl-isfond",
-  "portal.playMotion": "Daqq l-animazzjoni fl-isfond"
+  "portal.playMotion": "Daqq l-animazzjoni fl-isfond",
+  "portal.overview": "Ħarsa ġenerali",
+  "portal.games": "Logħob appoġġat",
+  "portal.developers": "Żviluppaturi",
+  "portal.docs": "Dokumentazzjoni",
+  "portal.projectDocs": "Gwida tal-proġett",
+  "portal.changelog": "Reġistru tal-bidliet",
+  "portal.compatibility": "Kompatibbiltà",
+  "portal.version": "Verżjoni",
+  "portal.updated": "Aġġornat",
+  "portal.history": "Storja tal-verżjonijiet",
+  "portal.release120": "Sostituzzjonijiet indiġeni skont it-terren u l-livell",
+  "portal.release110": "Għodod għall-istatus u l-ittestjar fil-logħba",
+  "portal.release100": "L-ewwel rilaxx"
 }

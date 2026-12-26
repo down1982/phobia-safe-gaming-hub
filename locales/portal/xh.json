@@ -57,5 +57,18 @@
   "portal.light": "Okukhanyayo",
   "portal.dark": "Okumnyama",
   "portal.pauseMotion": "Nqumamisa oopopayi bangasemva",
-  "portal.playMotion": "Dlala oopopayi bangasemva"
+  "portal.playMotion": "Dlala oopopayi bangasemva",
+  "portal.overview": "Isishwankathelo",
+  "portal.games": "Imidlalo exhaswayo",
+  "portal.developers": "Abaphuhlisi",
+  "portal.docs": "Amaxwebhu",
+  "portal.projectDocs": "Isikhokelo seprojekthi",
+  "portal.changelog": "Ingxelo yotshintsho",
+  "portal.compatibility": "Ukuhambelana",
+  "portal.version": "Inguqulelo",
+  "portal.updated": "Ihlaziywe",
+  "portal.history": "Imbali yeenguqulelo",
+  "portal.release120": "Izinto ezitshintshayo zomdlalo ngokwendawo nenqanaba",
+  "portal.release110": "Izixhobo zobume novavanyo emdlalweni",
+  "portal.release100": "Ukukhutshwa kokuqala"
 }

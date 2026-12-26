@@ -57,5 +57,18 @@
   "portal.light": "Vaalea",
   "portal.dark": "Tumma",
   "portal.pauseMotion": "Keskeytä taustaanimaatio",
-  "portal.playMotion": "Toista taustaanimaatio"
+  "portal.playMotion": "Toista taustaanimaatio",
+  "portal.overview": "Yleiskatsaus",
+  "portal.games": "Tuetut pelit",
+  "portal.developers": "Kehittäjät",
+  "portal.docs": "Dokumentaatio",
+  "portal.projectDocs": "Projektin opas",
+  "portal.changelog": "Muutosloki",
+  "portal.compatibility": "Yhteensopivuus",
+  "portal.version": "Versio",
+  "portal.updated": "Päivitetty",
+  "portal.history": "Versiohistoria",
+  "portal.release120": "Pelin omat korvaukset maaston ja tason mukaan",
+  "portal.release110": "Pelin tilanäkymä ja testaustyökalut",
+  "portal.release100": "Ensijulkaisu"
 }

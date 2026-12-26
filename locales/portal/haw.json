@@ -57,5 +57,18 @@
   "portal.light": "Mālamalama",
   "portal.dark": "Pouli",
   "portal.pauseMotion": "Hoʻomaha i ka ʻoniʻoni o ke kua",
-  "portal.playMotion": "Pāʻani i ka ʻoniʻoni o ke kua"
+  "portal.playMotion": "Pāʻani i ka ʻoniʻoni o ke kua",
+  "portal.overview": "Hōʻuluʻulu manaʻo",
+  "portal.games": "Nā pāʻani i kākoʻo ʻia",
+  "portal.developers": "Nā mea hoʻomohala",
+  "portal.docs": "Nā palapala",
+  "portal.projectDocs": "Alakaʻi papahana",
+  "portal.changelog": "Moʻolelo hoʻololi",
+  "portal.compatibility": "Kūlike",
+  "portal.version": "Mana",
+  "portal.updated": "Hoʻohou ʻia",
+  "portal.history": "Moʻolelo mana",
+  "portal.release120": "Nā pani maoli e like me ka ʻāina a me ka pae",
+  "portal.release110": "Ke kūlana a me nā mea hoʻāʻo i loko o ka pāʻani",
+  "portal.release100": "Hoʻokuʻu mua"
 }

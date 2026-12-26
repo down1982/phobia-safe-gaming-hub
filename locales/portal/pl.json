@@ -57,5 +57,18 @@
   "portal.light": "Jasny",
   "portal.dark": "Ciemny",
   "portal.pauseMotion": "Wstrzymaj animację tła",
-  "portal.playMotion": "Odtwórz animację tła"
+  "portal.playMotion": "Odtwórz animację tła",
+  "portal.overview": "Przegląd",
+  "portal.games": "Obsługiwane gry",
+  "portal.developers": "Deweloperzy",
+  "portal.docs": "Dokumentacja",
+  "portal.projectDocs": "Przewodnik projektu",
+  "portal.changelog": "Historia zmian",
+  "portal.compatibility": "Zgodność",
+  "portal.version": "Wersja",
+  "portal.updated": "Data aktualizacji",
+  "portal.history": "Historia wersji",
+  "portal.release120": "Domyślne jednostki zastępcze według terenu i poziomu",
+  "portal.release110": "Narzędzia stanu i testowania w grze",
+  "portal.release100": "Pierwsze wydanie"
 }

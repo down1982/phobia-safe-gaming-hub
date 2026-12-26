@@ -57,5 +57,18 @@
   "portal.light": "Svetlý",
   "portal.dark": "Tmavý",
   "portal.pauseMotion": "Pozastaviť animáciu pozadia",
-  "portal.playMotion": "Prehrať animáciu pozadia"
+  "portal.playMotion": "Prehrať animáciu pozadia",
+  "portal.overview": "Prehľad",
+  "portal.games": "Podporované hry",
+  "portal.developers": "Vývojári",
+  "portal.docs": "Dokumentácia",
+  "portal.projectDocs": "Príručka projektu",
+  "portal.changelog": "Denník zmien",
+  "portal.compatibility": "Kompatibilita",
+  "portal.version": "Verzia",
+  "portal.updated": "Aktualizované",
+  "portal.history": "História verzií",
+  "portal.release120": "Pôvodné náhrady podľa terénu a úrovne",
+  "portal.release110": "Nástroje na stav a testovanie v hre",
+  "portal.release100": "Prvé vydanie"
 }

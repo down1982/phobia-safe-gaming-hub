@@ -57,5 +57,18 @@
   "portal.light": "Hele",
   "portal.dark": "Tume",
   "portal.pauseMotion": "Peata tausta animatsioon",
-  "portal.playMotion": "Esita tausta animatsioon"
+  "portal.playMotion": "Esita tausta animatsioon",
+  "portal.overview": "Ülevaade",
+  "portal.games": "Toetatud mängud",
+  "portal.developers": "Arendajad",
+  "portal.docs": "Dokumentatsioon",
+  "portal.projectDocs": "Projekti juhend",
+  "portal.changelog": "Muudatuste logi",
+  "portal.compatibility": "Ühilduvus",
+  "portal.version": "Versioon",
+  "portal.updated": "Uuendatud",
+  "portal.history": "Versioonide ajalugu",
+  "portal.release120": "Mängu enda asendused maastiku ja taseme järgi",
+  "portal.release110": "Mängusisene olek ja testimisvahendid",
+  "portal.release100": "Esimene väljalase"
 }

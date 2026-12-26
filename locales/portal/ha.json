@@ -57,5 +57,18 @@
   "portal.light": "Haske",
   "portal.dark": "Duhu",
   "portal.pauseMotion": "Dakatar da motsin bango",
-  "portal.playMotion": "Kunna motsin bango"
+  "portal.playMotion": "Kunna motsin bango",
+  "portal.overview": "Taƙaitaccen bayani",
+  "portal.games": "Wasannin da ake tallafawa",
+  "portal.developers": "Masu haɓakawa",
+  "portal.docs": "Takardu",
+  "portal.projectDocs": "Jagorar aikin",
+  "portal.changelog": "Rajistar canje-canje",
+  "portal.compatibility": "Dacewa",
+  "portal.version": "Siga",
+  "portal.updated": "An sabunta",
+  "portal.history": "Tarihin siga",
+  "portal.release120": "Madadin da ke cikin wasa bisa ƙasa da mataki",
+  "portal.release110": "Matsayi da kayan gwaji a cikin wasa",
+  "portal.release100": "Fitarwa ta farko"
 }

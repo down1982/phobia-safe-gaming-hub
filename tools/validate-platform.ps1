@@ -225,7 +225,7 @@ if ($guardedTokens.Count -gt 0) {
 
 Write-Host "=== 5. Portal Integrity Check ==="
 foreach ($pfRel in @(
-    "portal\index.html", "portal\styles.css", "portal\app.js", "portal\i18n.js", "portal\horizon.js",
+    "portal\index.html", "portal\styles.css", "portal\app.js", "portal\i18n.js", "portal\optics.js",
     "portal\fonts\reading.woff2", "portal\fonts\song.woff2", "portal\fonts\sans.woff2",
     "portal\fonts\reading-OFL.txt", "portal\fonts\song-OFL.txt", "portal\fonts\sans-OFL.txt", "portal\fonts\README.txt"
 )) {

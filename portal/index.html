@@ -21,15 +21,29 @@
     } catch { /* The default dark palette also works without storage. */ }
   </script>
   <link rel="modulepreload" href="./i18n.js">
-  <link rel="modulepreload" href="./horizon.js?v=20261226f">
-  <link rel="stylesheet" href="./styles.css?v=20261226f">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-5%20-2%2038%2038%22%3E%3Crect%20x%3D%22-5%22%20y%3D%22-2%22%20width%3D%2238%22%20height%3D%2238%22%20rx%3D%229%22%20fill%3D%22%23141a20%22/%3E%3Cpath%20d%3D%22M2%2013C9%201%2014%2025%2026%209M2%2020C9%208%2014%2032%2026%2016%22%20stroke%3D%22%23b7ead4%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22/%3E%3C/svg%3E">
+  <link rel="modulepreload" href="./optics.js?v=20261226g">
+  <link rel="stylesheet" href="./styles.css?v=20261226g">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-5%20-4%2045%2045%22%3E%3Crect%20x%3D%22-5%22%20y%3D%22-4%22%20width%3D%2245%22%20height%3D%2245%22%20rx%3D%2210%22%20fill%3D%22%231a1f24%22%2F%3E%3Cpath%20fill%3D%22%23b7ead4%22%20d%3D%22M2%209.2%2015.5%2016v19L2%2028.2ZM5.1%207.5%2010.4%204.8%2024%2011.6v19L18.6%2033.3V14.2ZM13.6%203.2%2018.9.5%2032.5%207.3v19L27.1%2029V9.9Z%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="logo" viewBox="0 0 28 32">
-      <path d="M2 13C9 1 14 25 26 9M2 20C9 8 14 32 26 16" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <symbol id="logo" viewBox="0 0 35 36">
+      <path fill="currentColor" stroke="none" d="M2 9.2 15.5 16v19L2 28.2ZM5.1 7.5 10.4 4.8 24 11.6v19L18.6 33.3V14.2ZM13.6 3.2 18.9.5 32.5 7.3v19L27.1 29V9.9Z"/>
     </symbol>
+    <symbol id="wordmark" viewBox="0 0 246 30">
+      <g fill="none" stroke="currentColor" stroke-width="3.15">
+        <path d="M2 26V4h8.2a6.3 6.3 0 0 1 0 12.6H2M21 26V3m0 14c0-9 12-10 12-1.5V26"/>
+        <ellipse cx="44.6" cy="17.7" rx="7.1" ry="7.2"/>
+        <path d="M56 3v23m0-8.3c0-9.7 14-9.7 14 0s-14 9.7-14 0ZM75 10v16"/>
+        <circle cx="75" cy="4.7" r="1.95" stroke="none" fill="currentColor"/>
+        <path d="M93.5 10v16m0-8.3c0-9.7-14-9.7-14 0s14 9.7 14 0ZM98.3 16h9"/>
+        <path d="M126.4 10c-.8-8.1-14.7-8.1-14.7-.5 0 6.9 15.1 3.2 15.1 10.1 0 7.7-15.1 7.5-15.8-.6M144.6 10v16m0-8.3c0-9.7-14-9.7-14 0s14 9.7 14 0ZM153 26V9q0-6.6 7.5-5.1M149 11h10.7M175.6 21.1c-2.8 6.7-13.8 4.7-13.8-3.5 0-9.4 14-9.9 14-.45h-14"/>
+        <path d="M189 3v23m16-23v23m-16-11.6h16m5.6-4.4v9.7c0 7.8 12.3 7 12.3-1.3m0-8.4v16m5.7-23v23m0-8.3c0-9.7 14-9.7 14 0s-14 9.7-14 0Z"/>
+      </g>
+    </symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7.3M3 5v6h6M12 7v5l3.3 2"/></symbol>
+    <symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 7.5v9m12-9c0 8-12 3-12 9"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
@@ -49,11 +63,23 @@
   </svg>
   <header>
     <div class="wrap head">
-      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg><span data-t="brand">Phobia-Safe Hub</span></a>
+      <a class="brand" href="#top" data-label="brand" aria-label="Phobia-Safe Hub">
+        <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
+        <svg class="wordmark" aria-hidden="true"><use href="#wordmark"/></svg>
+      </a>
       <nav hidden>
         <div id="navigation">
-          <a href="#mods" data-t="library"></a>
-          <a href="#engines" data-t="roadmap"></a>
+          <a class="section-link" href="#top" data-t="overview" aria-current="location"></a>
+          <a class="section-link" href="#mods" data-t="games"></a>
+          <a class="section-link" href="#engines" data-t="developers"></a>
+          <details id="docs">
+            <summary><span data-t="docs"></span><svg class="small"><use href="#down"/></svg></summary>
+            <div class="doc-links">
+              <a data-doc="README" target="_blank" rel="noopener noreferrer"><svg><use href="#book"/></svg><span data-t="projectDocs"></span><svg class="small"><use href="#external"/></svg></a>
+              <a data-doc="CONTRIBUTING" target="_blank" rel="noopener noreferrer"><svg><use href="#branch"/></svg><span data-t="volunteer"></span><svg class="small"><use href="#external"/></svg></a>
+              <a data-doc="CHANGELOG" target="_blank" rel="noopener noreferrer"><svg><use href="#clock"/></svg><span data-t="changelog"></span><svg class="small"><use href="#external"/></svg></a>
+            </div>
+          </details>
           <button id="navRequest" class="request" aria-haspopup="dialog" data-t="request"></button>
           <a class="mobile-github" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer"><span data-t="github"></span><svg class="small"><use href="#external"/></svg></a>
         </div>
@@ -80,30 +106,18 @@
     <div id="fault" class="empty wrap" hidden><p role="alert" data-t="error">Could not load the catalog.</p><button class="outline" id="retry" data-t="retry">Retry</button></div>
     <div id="content" hidden>
       <section class="hero" aria-labelledby="headline">
-        <div class="wrap copy">
-          <h1 id="headline" data-t="headline"></h1>
-          <p class="mission" data-t="mission"></p>
-          <a id="browse" href="#mods"><span data-t="browse"></span><svg><use href="#arrow"/></svg></a>
-        </div>
-        <div id="scene" class="waves" aria-hidden="true">
-          <svg id="horizon" class="visual" viewBox="0 0 1600 440" preserveAspectRatio="none" focusable="false" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
-                <stop stop-color="var(--blue)" stop-opacity=".38"/>
-                <stop offset=".22" stop-color="var(--accent)"/>
-                <stop offset=".56" stop-color="var(--aqua)"/>
-                <stop offset=".86" stop-color="var(--blue)" stop-opacity=".57"/>
-                <stop offset="1" stop-color="var(--blue)" stop-opacity=".24"/>
-              </linearGradient>
-              <linearGradient id="azure" x1="0" y1="0" x2="1" y2="0">
-                <stop stop-color="var(--blue)" stop-opacity=".29"/>
-                <stop offset=".42" stop-color="var(--blue)" stop-opacity=".48"/>
-                <stop offset=".76" stop-color="var(--blue)"/>
-                <stop offset=".9" stop-color="var(--aqua)"/>
-                <stop offset="1" stop-color="var(--accent)" stop-opacity=".56"/>
-              </linearGradient>
-            </defs>
-          </svg>
+        <div class="wrap stage">
+          <div class="copy">
+            <h1 id="headline" data-t="headline"></h1>
+            <p class="mission" data-t="mission"></p>
+            <div class="hero-actions">
+              <a id="browse" href="#mods"><span data-t="browse"></span><svg><use href="#arrow"/></svg></a>
+              <a class="read" data-doc="README" target="_blank" rel="noopener noreferrer"><svg><use href="#book"/></svg><span data-t="projectDocs"></span></a>
+            </div>
+          </div>
+          <div id="scene" aria-hidden="true">
+            <svg id="optics" class="visual" viewBox="0 0 1000 720" focusable="false" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
         </div>
         <button id="motion" hidden data-label="pauseMotion" aria-controls="scene"><svg aria-hidden="true"><use href="#pause"/></svg></button>
       </section>
@@ -125,10 +139,17 @@
       <section id="engines" aria-labelledby="roadmapTitle" tabindex="-1">
         <div class="wrap roadmap">
           <div class="intro">
-            <h2 id="roadmapTitle" data-t="roadmap"></h2>
+            <h2 id="roadmapTitle" data-t="developers"></h2>
             <p data-t="engineIntro"></p>
+            <div class="links">
+              <a data-doc="CONTRIBUTING" target="_blank" rel="noopener noreferrer"><span data-t="volunteer"></span><svg class="small"><use href="#external"/></svg></a>
+              <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer"><span data-t="template"></span><svg class="small"><use href="#external"/></svg></a>
+            </div>
           </div>
-          <div id="engineList"></div>
+          <div class="adapters">
+            <h3 data-t="roadmap"></h3>
+            <div id="engineList"></div>
+          </div>
         </div>
       </section>
       <section class="wrap next" id="request" aria-labelledby="nextTitle">
@@ -150,36 +171,52 @@
     <article>
       <div class="mod-row">
         <div class="identity">
-          <div class="name"><h3><bdi></bdi></h3><a class="version release" target="_blank" rel="noopener noreferrer" data-label="release"><bdi></bdi></a></div>
-          <div class="spec" dir="ltr"><bdi class="platform"></bdi><bdi class="loader-name"></bdi><bdi class="code"></bdi></div>
+          <div class="name">
+            <h3><bdi></bdi></h3>
+            <span class="verified"><svg><use href="#checked"/></svg><span data-t="verified"></span></span>
+          </div>
+          <p class="summary"></p>
         </div>
-        <span class="verified"><svg><use href="#checked"/></svg><span data-t="verified"></span></span>
         <div class="row-actions">
           <a class="download zip" data-label="zip"><svg><use href="#download"/></svg>ZIP</a>
           <a class="download fomod" data-label="fomod"><svg><use href="#download"/></svg>FOMOD</a>
-          <button class="guide" aria-expanded="false"><span data-t="install"></span><svg class="small"><use href="#down"/></svg></button>
         </div>
       </div>
-      <section class="instructions" hidden>
-        <p class="summary"></p>
+      <dl class="spec">
+        <div><dt data-t="compatibility"></dt><dd class="compatibility" dir="ltr"><bdi class="platform"></bdi><bdi class="loader-name"></bdi></dd></div>
+        <div><dt data-t="category"></dt><dd><bdi class="code"></bdi></dd></div>
+        <div><dt data-t="version"></dt><dd><a class="version release" target="_blank" rel="noopener noreferrer" data-label="release"><bdi></bdi><svg class="small"><use href="#external"/></svg></a></dd></div>
+        <div><dt data-t="updated"></dt><dd><time class="updated" dir="ltr"></time></dd></div>
+      </dl>
+      <div class="mod-links">
+        <button class="guide" aria-expanded="false"><svg><use href="#book"/></svg><span data-t="install"></span><svg class="small"><use href="#down"/></svg></button>
+        <button class="history" aria-expanded="false"><svg><use href="#clock"/></svg><span data-t="history"></span><svg class="small"><use href="#down"/></svg></button>
+        <a class="source" target="_blank" rel="noopener noreferrer"><svg><use href="#code"/></svg><span data-t="source"></span><svg class="small"><use href="#external"/></svg></a>
+      </div>
+      <section class="instructions" hidden data-label="install">
         <p data-step="requirement"></p>
         <div class="methods">
           <div><h4 data-t="manual"></h4><p data-step="zipHelp"></p></div>
           <div><h4 data-t="manager"></h4><p data-step="fomodHelp"></p></div>
         </div>
         <p data-step="check"></p><p data-step="modLanguage"></p>
-        <div class="links">
-          <a class="source" target="_blank" rel="noopener noreferrer"><svg><use href="#code"/></svg><span data-t="source"></span></a>
-          <a class="notes" target="_blank" rel="noopener noreferrer"><span data-t="release"></span><svg><use href="#external"/></svg></a>
-        </div>
       </section>
+      <ol class="releases" hidden data-label="history"></ol>
     </article>
+  </template>
+  <template id="releaseRow">
+    <li>
+      <a class="notes" target="_blank" rel="noopener noreferrer">
+        <bdi></bdi><time dir="ltr"></time><span></span><svg class="small"><use href="#external"/></svg>
+      </a>
+    </li>
   </template>
   <footer class="wrap">
     <a class="license" href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><svg><use href="#logo"/></svg><span data-t="brand">Phobia-Safe Hub</span> <span>· MIT</span></a>
     <div class="links">
-      <a id="footerContribute" target="_blank" rel="noopener noreferrer" data-t="volunteer"></a>
-      <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer"><span data-t="template"></span><svg class="small"><use href="#external"/></svg></a>
+      <a data-doc="README" target="_blank" rel="noopener noreferrer" data-t="projectDocs"></a>
+      <a id="footerContribute" data-doc="CONTRIBUTING" target="_blank" rel="noopener noreferrer" data-t="volunteer"></a>
+      <a data-doc="CHANGELOG" target="_blank" rel="noopener noreferrer" data-t="changelog"></a>
     </div>
     <div class="themes" role="group" data-label="theme">
       <button aria-pressed="false" data-mode="system" data-label="system"><svg><use href="#system"/></svg></button>
@@ -205,6 +242,6 @@
       <div class="actions"><button type="button" class="close" data-t="cancel"></button><button class="primary" type="submit"><span data-t="submit"></span><svg><use href="#external"/></svg></button></div>
     </form>
   </dialog>
-  <script type="module" src="./app.js?v=20261226f"></script>
+  <script type="module" src="./app.js?v=20261226g"></script>
 </body>
 </html>

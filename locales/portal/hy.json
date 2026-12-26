@@ -57,5 +57,18 @@
   "portal.light": "Բաց",
   "portal.dark": "Մուգ",
   "portal.pauseMotion": "Դադարեցնել ֆոնային անիմացիան",
-  "portal.playMotion": "Միացնել ֆոնային անիմացիան"
+  "portal.playMotion": "Միացնել ֆոնային անիմացիան",
+  "portal.overview": "Ընդհանուր նկարագիր",
+  "portal.games": "Աջակցվող խաղեր",
+  "portal.developers": "Մշակողներ",
+  "portal.docs": "Փաստաթղթեր",
+  "portal.projectDocs": "Նախագծի ուղեցույց",
+  "portal.changelog": "Փոփոխությունների մատյան",
+  "portal.compatibility": "Համատեղելիություն",
+  "portal.version": "Տարբերակ",
+  "portal.updated": "Թարմացված է",
+  "portal.history": "Տարբերակների պատմություն",
+  "portal.release120": "Ներկառուցված փոխարինումներ՝ ըստ տեղանքի և մակարդակի",
+  "portal.release110": "Խաղի ներսում կարգավիճակի և փորձարկման գործիքներ",
+  "portal.release100": "Առաջին թողարկում"
 }

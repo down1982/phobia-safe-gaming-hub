@@ -57,5 +57,18 @@
   "portal.light": "Ljocht",
   "portal.dark": "Donker",
   "portal.pauseMotion": "Eftergrûnanimaasje pauzearje",
-  "portal.playMotion": "Eftergrûnanimaasje ôfspylje"
+  "portal.playMotion": "Eftergrûnanimaasje ôfspylje",
+  "portal.overview": "Oersjoch",
+  "portal.games": "Stipe spultsjes",
+  "portal.developers": "Untwikkelders",
+  "portal.docs": "Dokumintaasje",
+  "portal.projectDocs": "Projektgids",
+  "portal.changelog": "Feroaringslogboek",
+  "portal.compatibility": "Kompatibiliteit",
+  "portal.version": "Ferzje",
+  "portal.updated": "Bywurke",
+  "portal.history": "Ferzjeskiednis",
+  "portal.release120": "Yngeboude ferfangingen neffens terrein en nivo",
+  "portal.release110": "Status en testark yn it spul",
+  "portal.release100": "Earste útjefte"
 }

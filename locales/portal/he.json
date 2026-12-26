@@ -57,5 +57,18 @@
   "portal.light": "בהיר",
   "portal.dark": "כהה",
   "portal.pauseMotion": "השהיית הנפשת הרקע",
-  "portal.playMotion": "הפעלת הנפשת הרקע"
+  "portal.playMotion": "הפעלת הנפשת הרקע",
+  "portal.overview": "סקירה כללית",
+  "portal.games": "משחקים נתמכים",
+  "portal.developers": "מפתחים",
+  "portal.docs": "תיעוד",
+  "portal.projectDocs": "מדריך הפרויקט",
+  "portal.changelog": "יומן שינויים",
+  "portal.compatibility": "תאימות",
+  "portal.version": "גרסה",
+  "portal.updated": "עודכן",
+  "portal.history": "היסטוריית גרסאות",
+  "portal.release120": "תחליפים מובנים לפי שטח ורמה",
+  "portal.release110": "כלי סטטוס ובדיקה בתוך המשחק",
+  "portal.release100": "פרסום ראשון"
 }

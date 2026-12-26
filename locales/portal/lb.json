@@ -57,5 +57,18 @@
   "portal.light": "Hell",
   "portal.dark": "Däischter",
   "portal.pauseMotion": "Hannergrondanimatioun pauséieren",
-  "portal.playMotion": "Hannergrondanimatioun ofspillen"
+  "portal.playMotion": "Hannergrondanimatioun ofspillen",
+  "portal.overview": "Iwwersiicht",
+  "portal.games": "Ënnerstëtzt Spiller",
+  "portal.developers": "Entwéckler",
+  "portal.docs": "Dokumentatioun",
+  "portal.projectDocs": "Projetguide",
+  "portal.changelog": "Ännerungsprotokoll",
+  "portal.compatibility": "Kompatibilitéit",
+  "portal.version": "Versioun",
+  "portal.updated": "Aktualiséiert",
+  "portal.history": "Versiounsgeschicht",
+  "portal.release120": "Eegen Ersetzungen no Terrain a Niveau",
+  "portal.release110": "Status- an Testinstrumenter am Spill",
+  "portal.release100": "Éischt Verëffentlechung"
 }

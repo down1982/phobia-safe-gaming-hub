@@ -57,5 +57,18 @@
   "portal.light": "روشن",
   "portal.dark": "تیره",
   "portal.pauseMotion": "توقف پویانمایی پس‌زمینه",
-  "portal.playMotion": "پخش پویانمایی پس‌زمینه"
+  "portal.playMotion": "پخش پویانمایی پس‌زمینه",
+  "portal.overview": "نمای کلی",
+  "portal.games": "بازی‌های پشتیبانی‌شده",
+  "portal.developers": "توسعه‌دهندگان",
+  "portal.docs": "مستندات",
+  "portal.projectDocs": "راهنمای پروژه",
+  "portal.changelog": "فهرست تغییرات",
+  "portal.compatibility": "سازگاری",
+  "portal.version": "نسخه",
+  "portal.updated": "به‌روزرسانی‌شده",
+  "portal.history": "تاریخچه نسخه‌ها",
+  "portal.release120": "جایگزین‌های بومی بر اساس زمین و سطح",
+  "portal.release110": "ابزارهای وضعیت و آزمایش درون بازی",
+  "portal.release100": "انتشار اولیه"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Clar",
   "portal.dark": "Escur",
   "portal.pauseMotion": "Metre en pausa l’animacion de fons",
-  "portal.playMotion": "Legir l’animacion de fons"
+  "portal.playMotion": "Legir l’animacion de fons",
+  "portal.overview": "Apercebut",
+  "portal.games": "Jòcs preses en carga",
+  "portal.developers": "Desvolopaires",
+  "portal.docs": "Documentacion",
+  "portal.projectDocs": "Guida del projècte",
+  "portal.changelog": "Jornal de las modificacions",
+  "portal.compatibility": "Compatibilitat",
+  "portal.version": "Version",
+  "portal.updated": "Actualizat",
+  "portal.history": "Istoric de las versions",
+  "portal.release120": "Remplaçaments natius segon lo terren e lo nivèl",
+  "portal.release110": "Aisinas d’estatut e de tèst dins lo jòc",
+  "portal.release100": "Lançament inicial"
 }

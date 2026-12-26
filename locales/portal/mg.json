@@ -57,5 +57,18 @@
   "portal.light": "Mazava",
   "portal.dark": "Maizina",
   "portal.pauseMotion": "Atsaharo vetivety ny sary mihetsika ambadika",
-  "portal.playMotion": "Alefaso ny sary mihetsika ambadika"
+  "portal.playMotion": "Alefaso ny sary mihetsika ambadika",
+  "portal.overview": "Topimaso",
+  "portal.games": "Lalao tohanana",
+  "portal.developers": "Mpamorona",
+  "portal.docs": "Antontan-taratasy",
+  "portal.projectDocs": "Torolalana momba ny tetikasa",
+  "portal.changelog": "Firaketana fanovana",
+  "portal.compatibility": "Fifanarahana",
+  "portal.version": "Kinova",
+  "portal.updated": "Nohavaozina",
+  "portal.history": "Tantaran’ny kinova",
+  "portal.release120": "Fanoloana avy amin’ny lalao araka ny tany sy ny ambaratonga",
+  "portal.release110": "Fitaovana hijerena sata sy hitsapana ao anaty lalao",
+  "portal.release100": "Famoahana voalohany"
 }

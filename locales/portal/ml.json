@@ -57,5 +57,18 @@
   "portal.light": "ലൈറ്റ്",
   "portal.dark": "ഡാർക്ക്",
   "portal.pauseMotion": "പശ്ചാത്തല ആനിമേഷൻ താൽക്കാലികമായി നിർത്തുക",
-  "portal.playMotion": "പശ്ചാത്തല ആനിമേഷൻ പ്ലേ ചെയ്യുക"
+  "portal.playMotion": "പശ്ചാത്തല ആനിമേഷൻ പ്ലേ ചെയ്യുക",
+  "portal.overview": "അവലോകനം",
+  "portal.games": "പിന്തുണയുള്ള ഗെയിമുകൾ",
+  "portal.developers": "ഡെവലപ്പർമാർ",
+  "portal.docs": "ഡോക്യുമെന്റേഷൻ",
+  "portal.projectDocs": "പദ്ധതി മാർഗനിർദേശം",
+  "portal.changelog": "മാറ്റങ്ങളുടെ രേഖ",
+  "portal.compatibility": "അനുയോജ്യത",
+  "portal.version": "പതിപ്പ്",
+  "portal.updated": "പുതുക്കിയത്",
+  "portal.history": "പതിപ്പുകളുടെ ചരിത്രം",
+  "portal.release120": "ഭൂപ്രദേശവും ലെവലും അടിസ്ഥാനമാക്കിയുള്ള ഗെയിമിലെ പകരങ്ങൾ",
+  "portal.release110": "ഗെയിമിനുള്ളിലെ നിലയും പരിശോധനാ ഉപകരണങ്ങളും",
+  "portal.release100": "ആദ്യ പതിപ്പ്"
 }

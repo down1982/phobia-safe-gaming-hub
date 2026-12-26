@@ -57,5 +57,18 @@
   "portal.light": "Šviesi",
   "portal.dark": "Tamsi",
   "portal.pauseMotion": "Pristabdyti fono animaciją",
-  "portal.playMotion": "Paleisti fono animaciją"
+  "portal.playMotion": "Paleisti fono animaciją",
+  "portal.overview": "Apžvalga",
+  "portal.games": "Palaikomi žaidimai",
+  "portal.developers": "Kūrėjai",
+  "portal.docs": "Dokumentacija",
+  "portal.projectDocs": "Projekto vadovas",
+  "portal.changelog": "Pakeitimų žurnalas",
+  "portal.compatibility": "Suderinamumas",
+  "portal.version": "Versija",
+  "portal.updated": "Atnaujinta",
+  "portal.history": "Versijų istorija",
+  "portal.release120": "Integruoti pakaitalai pagal vietovę ir lygį",
+  "portal.release110": "Būsenos ir testavimo įrankiai žaidime",
+  "portal.release100": "Pirmasis leidimas"
 }

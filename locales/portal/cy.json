@@ -57,5 +57,18 @@
   "portal.light": "Golau",
   "portal.dark": "Tywyll",
   "portal.pauseMotion": "Oedi’r animeiddiad cefndir",
-  "portal.playMotion": "Chwarae’r animeiddiad cefndir"
+  "portal.playMotion": "Chwarae’r animeiddiad cefndir",
+  "portal.overview": "Trosolwg",
+  "portal.games": "Gemau â chymorth",
+  "portal.developers": "Datblygwyr",
+  "portal.docs": "Dogfennau",
+  "portal.projectDocs": "Canllaw’r prosiect",
+  "portal.changelog": "Cofnod newidiadau",
+  "portal.compatibility": "Cydnawsedd",
+  "portal.version": "Fersiwn",
+  "portal.updated": "Diweddarwyd",
+  "portal.history": "Hanes fersiynau",
+  "portal.release120": "Amnewidiadau brodorol yn ôl tir a lefel",
+  "portal.release110": "Statws ac offer profi yn y gêm",
+  "portal.release100": "Rhyddhad cyntaf"
 }

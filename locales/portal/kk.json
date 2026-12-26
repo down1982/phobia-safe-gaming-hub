@@ -57,5 +57,18 @@
   "portal.light": "Ашық",
   "portal.dark": "Қою",
   "portal.pauseMotion": "Фон анимациясын кідірту",
-  "portal.playMotion": "Фон анимациясын ойнату"
+  "portal.playMotion": "Фон анимациясын ойнату",
+  "portal.overview": "Шолу",
+  "portal.games": "Қолдау көрсетілетін ойындар",
+  "portal.developers": "Әзірлеушілер",
+  "portal.docs": "Құжаттама",
+  "portal.projectDocs": "Жоба нұсқаулығы",
+  "portal.changelog": "Өзгерістер журналы",
+  "portal.compatibility": "Үйлесімділік",
+  "portal.version": "Нұсқа",
+  "portal.updated": "Жаңартылған күні",
+  "portal.history": "Нұсқалар тарихы",
+  "portal.release120": "Жер бедері мен деңгейге сай кіріктірілген алмастырулар",
+  "portal.release110": "Ойын ішіндегі күй және сынақ құралдары",
+  "portal.release100": "Алғашқы шығарылым"
 }

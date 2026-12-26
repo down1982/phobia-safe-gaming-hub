@@ -57,5 +57,18 @@
   "portal.light": "Fẹ́ẹ́rẹ́",
   "portal.dark": "Dúdú",
   "portal.pauseMotion": "Dá ìṣípò ẹ̀yìn dúró díẹ̀",
-  "portal.playMotion": "Tẹ̀síwájú ìṣípò ẹ̀yìn"
+  "portal.playMotion": "Tẹ̀síwájú ìṣípò ẹ̀yìn",
+  "portal.overview": "Àkópọ̀",
+  "portal.games": "Àwọn eré tí a ṣe àtìlẹ́yìn fún",
+  "portal.developers": "Àwọn olùdàgbàsókè",
+  "portal.docs": "Àwọn ìwé àlàyé",
+  "portal.projectDocs": "Ìtọ́sọ́nà iṣẹ́ àkànṣe",
+  "portal.changelog": "Àkọsílẹ̀ ìyípadà",
+  "portal.compatibility": "Ìbámu",
+  "portal.version": "Ẹ̀yà",
+  "portal.updated": "Ọjọ́ ìmúdójúìwọ̀n",
+  "portal.history": "Ìtàn àwọn ẹ̀yà",
+  "portal.release120": "Àwọn àfidípò inú eré gẹ́gẹ́ bí ilẹ̀ àti ìpele",
+  "portal.release110": "Àwọn irinṣẹ́ ipò àti ìdánwò nínú eré",
+  "portal.release100": "Ìtẹ̀jáde àkọ́kọ́"
 }

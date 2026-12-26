@@ -57,5 +57,18 @@
   "portal.light": "Chiedza",
   "portal.dark": "Rima",
   "portal.pauseMotion": "Misa kwechinguva kufamba kwemashure",
-  "portal.playMotion": "Ridza kufamba kwemashure"
+  "portal.playMotion": "Ridza kufamba kwemashure",
+  "portal.overview": "Pfupiso",
+  "portal.games": "Mitambo inotsigirwa",
+  "portal.developers": "Vagadziri",
+  "portal.docs": "Zvinyorwa",
+  "portal.projectDocs": "Gwaro repurojekiti",
+  "portal.changelog": "Nhoroondo yeshanduko",
+  "portal.compatibility": "Kuenderana",
+  "portal.version": "Shanduro",
+  "portal.updated": "Zuva rekuvandudzwa",
+  "portal.history": "Nhoroondo dzeshanduro",
+  "portal.release120": "Zvinotsiva zvemumutambo zvichienderana nenzvimbo nedanho",
+  "portal.release110": "Zvishandiso zvemamiriro nekuedza mumutambo",
+  "portal.release100": "Kuburitswa kwekutanga"
 }

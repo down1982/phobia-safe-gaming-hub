@@ -57,5 +57,18 @@
   "portal.light": "Világos",
   "portal.dark": "Sötét",
   "portal.pauseMotion": "Háttéranimáció szüneteltetése",
-  "portal.playMotion": "Háttéranimáció lejátszása"
+  "portal.playMotion": "Háttéranimáció lejátszása",
+  "portal.overview": "Áttekintés",
+  "portal.games": "Támogatott játékok",
+  "portal.developers": "Fejlesztők",
+  "portal.docs": "Dokumentáció",
+  "portal.projectDocs": "Projektútmutató",
+  "portal.changelog": "Változásnapló",
+  "portal.compatibility": "Kompatibilitás",
+  "portal.version": "Verzió",
+  "portal.updated": "Frissítve",
+  "portal.history": "Verzióelőzmények",
+  "portal.release120": "Beépített helyettesítések terep és szint alapján",
+  "portal.release110": "Játékon belüli állapot- és tesztelőeszközök",
+  "portal.release100": "Első kiadás"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Cerah",
   "portal.dark": "Gelap",
   "portal.pauseMotion": "Jeda animasi latar",
-  "portal.playMotion": "Mainkan animasi latar"
+  "portal.playMotion": "Mainkan animasi latar",
+  "portal.overview": "Gambaran keseluruhan",
+  "portal.games": "Permainan disokong",
+  "portal.developers": "Pembangun",
+  "portal.docs": "Dokumentasi",
+  "portal.projectDocs": "Panduan projek",
+  "portal.changelog": "Log perubahan",
+  "portal.compatibility": "Keserasian",
+  "portal.version": "Versi",
+  "portal.updated": "Dikemas kini",
+  "portal.history": "Sejarah versi",
+  "portal.release120": "Pengganti terbina dalam mengikut rupa bumi dan tahap",
+  "portal.release110": "Alat status dan ujian dalam permainan",
+  "portal.release100": "Keluaran pertama"
 }

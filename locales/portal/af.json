@@ -57,5 +57,18 @@
   "portal.light": "Lig",
   "portal.dark": "Donker",
   "portal.pauseMotion": "Laat agtergrondanimasie wag",
-  "portal.playMotion": "Speel agtergrondanimasie af"
+  "portal.playMotion": "Speel agtergrondanimasie af",
+  "portal.overview": "Oorsig",
+  "portal.games": "Ondersteunde speletjies",
+  "portal.developers": "Ontwikkelaars",
+  "portal.docs": "Dokumentasie",
+  "portal.projectDocs": "Projekgids",
+  "portal.changelog": "Veranderingslog",
+  "portal.compatibility": "Versoenbaarheid",
+  "portal.version": "Weergawe",
+  "portal.updated": "Opgedateer",
+  "portal.history": "Weergawegeskiedenis",
+  "portal.release120": "Ingeboude vervangings volgens terrein en vlak",
+  "portal.release110": "In-speletjie-status en toetsgereedskap",
+  "portal.release100": "Aanvanklike vrystelling"
 }

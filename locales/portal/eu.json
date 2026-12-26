@@ -57,5 +57,18 @@
   "portal.light": "Argia",
   "portal.dark": "Iluna",
   "portal.pauseMotion": "Pausatu atzeko animazioa",
-  "portal.playMotion": "Erreproduzitu atzeko animazioa"
+  "portal.playMotion": "Erreproduzitu atzeko animazioa",
+  "portal.overview": "Ikuspegi orokorra",
+  "portal.games": "Onartutako jokoak",
+  "portal.developers": "Garatzaileak",
+  "portal.docs": "Dokumentazioa",
+  "portal.projectDocs": "Proiektuaren gida",
+  "portal.changelog": "Aldaketen erregistroa",
+  "portal.compatibility": "Bateragarritasuna",
+  "portal.version": "Bertsioa",
+  "portal.updated": "Eguneratua",
+  "portal.history": "Bertsioen historia",
+  "portal.release120": "Jokoaren berezko ordezkoak, lurraren eta mailaren arabera",
+  "portal.release110": "Joko barruko egoera eta probatzeko tresnak",
+  "portal.release100": "Lehen argitalpena"
 }

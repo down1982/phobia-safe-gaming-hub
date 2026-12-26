@@ -57,5 +57,18 @@
   "portal.light": "Okukhanyayo",
   "portal.dark": "Okumnyama",
   "portal.pauseMotion": "Misa ukugqwayiza kwangemuva",
-  "portal.playMotion": "Dlala ukugqwayiza kwangemuva"
+  "portal.playMotion": "Dlala ukugqwayiza kwangemuva",
+  "portal.overview": "Uhlolojikelele",
+  "portal.games": "Imidlalo esekelwayo",
+  "portal.developers": "Abathuthukisi",
+  "portal.docs": "Imibhalo",
+  "portal.projectDocs": "Umhlahlandlela wephrojekthi",
+  "portal.changelog": "Irekhodi lezinguquko",
+  "portal.compatibility": "Ukuhambisana",
+  "portal.version": "Inguqulo",
+  "portal.updated": "Kubuyekezwe",
+  "portal.history": "Umlando wezinguqulo",
+  "portal.release120": "Okushintshayo komdlalo ngokwendawo nezinga",
+  "portal.release110": "Amathuluzi esimo nokuhlola emdlalweni",
+  "portal.release100": "Ukukhishwa kokuqala"
 }

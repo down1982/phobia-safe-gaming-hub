@@ -57,5 +57,18 @@
   "portal.light": "Ljóst",
   "portal.dark": "Dökkt",
   "portal.pauseMotion": "Gera bakgrunnshreyfingu í hlé",
-  "portal.playMotion": "Spila bakgrunnshreyfingu"
+  "portal.playMotion": "Spila bakgrunnshreyfingu",
+  "portal.overview": "Yfirlit",
+  "portal.games": "Studdir leikir",
+  "portal.developers": "Forritarar",
+  "portal.docs": "Skjölun",
+  "portal.projectDocs": "Verkefnisleiðbeiningar",
+  "portal.changelog": "Breytingaskrá",
+  "portal.compatibility": "Samhæfni",
+  "portal.version": "Útgáfa",
+  "portal.updated": "Uppfært",
+  "portal.history": "Útgáfusaga",
+  "portal.release120": "Innbyggðar staðgöngur eftir landslagi og stigi",
+  "portal.release110": "Verkfæri fyrir stöðu og prófanir í leiknum",
+  "portal.release100": "Fyrsta útgáfa"
 }

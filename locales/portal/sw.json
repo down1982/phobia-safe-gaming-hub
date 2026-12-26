@@ -57,5 +57,18 @@
   "portal.light": "Nuru",
   "portal.dark": "Giza",
   "portal.pauseMotion": "Sitisha uhuishaji wa mandharinyuma",
-  "portal.playMotion": "Cheza uhuishaji wa mandharinyuma"
+  "portal.playMotion": "Cheza uhuishaji wa mandharinyuma",
+  "portal.overview": "Muhtasari",
+  "portal.games": "Michezo inayoungwa mkono",
+  "portal.developers": "Wasanidi",
+  "portal.docs": "Nyaraka",
+  "portal.projectDocs": "Mwongozo wa mradi",
+  "portal.changelog": "Kumbukumbu ya mabadiliko",
+  "portal.compatibility": "Uoanifu",
+  "portal.version": "Toleo",
+  "portal.updated": "Ilisasishwa",
+  "portal.history": "Historia ya matoleo",
+  "portal.release120": "Vitengo mbadala vya mchezo kulingana na eneo na kiwango",
+  "portal.release110": "Zana za hali na majaribio ndani ya mchezo",
+  "portal.release100": "Toleo la kwanza"
 }

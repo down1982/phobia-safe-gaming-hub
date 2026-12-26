@@ -57,5 +57,18 @@
   "portal.light": "Licht",
   "portal.dark": "Donker",
   "portal.pauseMotion": "Achtergrondanimatie pauzeren",
-  "portal.playMotion": "Achtergrondanimatie afspelen"
+  "portal.playMotion": "Achtergrondanimatie afspelen",
+  "portal.overview": "Overzicht",
+  "portal.games": "Ondersteunde games",
+  "portal.developers": "Ontwikkelaars",
+  "portal.docs": "Documentatie",
+  "portal.projectDocs": "Projectgids",
+  "portal.changelog": "Wijzigingslogboek",
+  "portal.compatibility": "Compatibiliteit",
+  "portal.version": "Versie",
+  "portal.updated": "Bijgewerkt",
+  "portal.history": "Versiegeschiedenis",
+  "portal.release120": "Ingebouwde vervangingen op basis van terrein en niveau",
+  "portal.release110": "Status- en testhulpmiddelen in de game",
+  "portal.release100": "Eerste uitgave"
 }

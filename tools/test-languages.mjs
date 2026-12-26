@@ -22,10 +22,12 @@ assert.equal(normalize('français'),'francais');
 
 const strings = JSON.parse(read('locales/en-US.json'));
 const html = read('portal/index.html');
-const assets = [...html.matchAll(/(?:src|href)="\.\/(?:app\.js|horizon\.js|styles\.css)\?v=([^"]+)"/g)];
+const assets = [...html.matchAll(/(?:src|href)="\.\/(?:app\.js|optics\.js|styles\.css)\?v=([^"]+)"/g)];
 assert.equal(assets.length,3);
 assert.equal(new Set(assets.map(asset => asset[1])).size,1);
-assert.ok(read('portal/app.js').includes("import('./horizon.js?v=" + assets[0][1] + "')"));
+assert.ok(read('portal/app.js').includes("import('./optics.js?v=" + assets[0][1] + "')"));
+assert.match(html, /id="optics" class="visual"/);
+assert.match(read('portal/optics.js'), /prefers-reduced-motion/);
 assert.match(html,/<html [^>]*data-theme="dark"/);
 assert.ok(html.includes('<title>' + strings['portal.brand'] + ' · ' + strings['portal.initiative'] + '</title>'));
 assert.ok(html.includes('name="description" content="' + strings['portal.mission'] + '"'));
@@ -50,6 +52,13 @@ assert.match(html, /<button id="navRequest"[^>]*aria-haspopup="dialog"[^>]*data-
 assert.doesNotMatch(hero, /data-t="request"/);
 assert.match(html, /id="footerContribute"[^>]*data-t="volunteer"/);
 assert.match(hero,/<button id="motion"[^>]*aria-controls="scene"/);
+for (const [,name] of html.matchAll(/data-doc="([A-Z]+)"/g)) {
+  for (const suffix of ['.md','.zh-CN.md']) assert.ok(read(name + suffix).trim());
+}
+const navigation = html.match(/<nav [^>]*>([\s\S]*?)<\/nav>/)?.[1];
+for (const key of ['overview','games','developers','docs']) {
+  assert.ok(navigation.includes('data-t="' + key + '"'), key);
+}
 for (const tag of tags) {
   const dir = ['en-US', 'zh-CN'].includes(tag) ? 'locales/' : 'locales/portal/';
   const dict = JSON.parse(read(dir + tag + '.json'));
@@ -70,6 +79,19 @@ for (const target of html.matchAll(/(?:href="#|aria-controls="|aria-labelledby="
 assert.equal(new Set(games.map(game => game.id)).size, games.length);
 for (const game of games) {
   assert.ok(!hero.includes(game.titleEn), 'Keep individual titles in the directory');
+  if (game.releases?.length) {
+    assert.equal(game.releases[0].version, game.version, game.id);
+    assert.equal(new Set(game.releases.map(entry => entry.version)).size, game.releases.length);
+    let previous;
+    for (const {version,date,noteKey} of game.releases) {
+      assert.match(version, /^\d+\.\d+\.\d+(?:-[\w.-]+)?$/);
+      assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
+      assert.equal(new Date(date).toISOString().slice(0,10), date);
+      assert.ok(!previous || previous >= date, 'Order releases newest first');
+      assert.ok(noteKey.startsWith('portal.') && strings[noteKey], noteKey);
+      previous = date;
+    }
+  }
   for (const [step,key] of Object.entries(game.guideKeys ?? {})) {
     assert.ok(steps.has(step), step);
     assert.ok(strings[key], key);
@@ -85,4 +107,4 @@ for (const engine of engines) {
   assert.ok(['available', 'planned'].includes(engine.status));
   assert.ok(strings['portal.' + engine.status]);
 }
-console.log('Language, search, platform, game guide and engine roadmap checks passed.');
+console.log('Language, navigation, search, release history, game guide and engine roadmap checks passed.');

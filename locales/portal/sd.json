@@ -57,5 +57,18 @@
   "portal.light": "هلڪو",
   "portal.dark": "اونداهو",
   "portal.pauseMotion": "پس منظر جي حرڪت روڪيو",
-  "portal.playMotion": "پس منظر جي حرڪت هلايو"
+  "portal.playMotion": "پس منظر جي حرڪت هلايو",
+  "portal.overview": "جائزو",
+  "portal.games": "سپورٽ ڪيل رانديون",
+  "portal.developers": "ڊولپر",
+  "portal.docs": "دستاويز",
+  "portal.projectDocs": "پروجيڪٽ جي رهنمائي",
+  "portal.changelog": "تبديليءَ جو رڪارڊ",
+  "portal.compatibility": "مطابقت",
+  "portal.version": "ورزن",
+  "portal.updated": "تازه ڪاري جي تاريخ",
+  "portal.history": "ورزن جي تاريخ",
+  "portal.release120": "زمين ۽ سطح موجب راند جا اصل متبادل",
+  "portal.release110": "راند ۾ حالت ۽ جاچ جا اوزار",
+  "portal.release100": "پهريون رليز"
 }

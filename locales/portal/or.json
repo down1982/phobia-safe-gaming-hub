@@ -57,5 +57,18 @@
   "portal.light": "ହାଲୁକା",
   "portal.dark": "ଗାଢ଼",
   "portal.pauseMotion": "ପୃଷ୍ଠଭୂମି ଆନିମେସନ୍ ବିରତି କରନ୍ତୁ",
-  "portal.playMotion": "ପୃଷ୍ଠଭୂମି ଆନିମେସନ୍ ଚଳାନ୍ତୁ"
+  "portal.playMotion": "ପୃଷ୍ଠଭୂମି ଆନିମେସନ୍ ଚଳାନ୍ତୁ",
+  "portal.overview": "ସମୀକ୍ଷା",
+  "portal.games": "ସମର୍ଥିତ ଗେମ୍",
+  "portal.developers": "ଡେଭଲପର୍",
+  "portal.docs": "ଡକ୍ୟୁମେଣ୍ଟେସନ୍",
+  "portal.projectDocs": "ପ୍ରୋଜେକ୍ଟ ଗାଇଡ୍",
+  "portal.changelog": "ପରିବର୍ତ୍ତନ ତାଲିକା",
+  "portal.compatibility": "ସୁସଙ୍ଗତତା",
+  "portal.version": "ଭର୍ସନ୍",
+  "portal.updated": "ଅଦ୍ୟତନ ତାରିଖ",
+  "portal.history": "ଭର୍ସନ୍ ଇତିହାସ",
+  "portal.release120": "ଭୂମି ଓ ସ୍ତର ଅନୁସାରେ ଗେମ୍‌ର ମୂଳ ବିକଳ୍ପ",
+  "portal.release110": "ଗେମ୍ ଭିତରେ ସ୍ଥିତି ଓ ପରୀକ୍ଷଣ ଉପକରଣ",
+  "portal.release100": "ପ୍ରଥମ ପ୍ରକାଶନ"
 }

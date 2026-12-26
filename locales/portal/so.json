@@ -57,5 +57,18 @@
   "portal.light": "Iftiin",
   "portal.dark": "Mugdi",
   "portal.pauseMotion": "Hakinta dhaqdhaqaaqa asalka",
-  "portal.playMotion": "Daar dhaqdhaqaaqa asalka"
+  "portal.playMotion": "Daar dhaqdhaqaaqa asalka",
+  "portal.overview": "Dulmar",
+  "portal.games": "Ciyaaraha la taageero",
+  "portal.developers": "Horumariyeyaal",
+  "portal.docs": "Dukumentiyo",
+  "portal.projectDocs": "Hagaha mashruuca",
+  "portal.changelog": "Diiwaanka isbeddellada",
+  "portal.compatibility": "Iswaafajin",
+  "portal.version": "Nooc",
+  "portal.updated": "La cusboonaysiiyey",
+  "portal.history": "Taariikhda noocyada",
+  "portal.release120": "Beddellada asalka ah ee ku salaysan dhulka iyo heerka",
+  "portal.release110": "Qalabka xaaladda iyo tijaabada ciyaarta dhexdeeda",
+  "portal.release100": "Sii-dayntii ugu horreysay"
 }

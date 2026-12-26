@@ -57,5 +57,18 @@
   "portal.light": "淺色",
   "portal.dark": "深色",
   "portal.pauseMotion": "暫停背景動畫",
-  "portal.playMotion": "播放背景動畫"
+  "portal.playMotion": "播放背景動畫",
+  "portal.overview": "總覽",
+  "portal.games": "支援的遊戲",
+  "portal.developers": "開發者",
+  "portal.docs": "文件",
+  "portal.projectDocs": "專案指南",
+  "portal.changelog": "更新日誌",
+  "portal.compatibility": "相容性",
+  "portal.version": "版本",
+  "portal.updated": "更新日期",
+  "portal.history": "版本紀錄",
+  "portal.release120": "依地形與等級選擇原生替換單位",
+  "portal.release110": "遊戲內狀態查看與測試工具",
+  "portal.release100": "首次發布"
 }

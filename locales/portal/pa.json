@@ -57,5 +57,18 @@
   "portal.light": "ਹਲਕਾ",
   "portal.dark": "ਗੂੜ੍ਹਾ",
   "portal.pauseMotion": "ਪਿਛੋਕੜ ਐਨੀਮੇਸ਼ਨ ਰੋਕੋ",
-  "portal.playMotion": "ਪਿਛੋਕੜ ਐਨੀਮੇਸ਼ਨ ਚਲਾਓ"
+  "portal.playMotion": "ਪਿਛੋਕੜ ਐਨੀਮੇਸ਼ਨ ਚਲਾਓ",
+  "portal.overview": "ਸੰਖੇਪ ਜਾਣਕਾਰੀ",
+  "portal.games": "ਸਮਰਥਿਤ ਗੇਮਾਂ",
+  "portal.developers": "ਡਿਵੈਲਪਰ",
+  "portal.docs": "ਦਸਤਾਵੇਜ਼",
+  "portal.projectDocs": "ਪ੍ਰੋਜੈਕਟ ਗਾਈਡ",
+  "portal.changelog": "ਤਬਦੀਲੀਆਂ ਦਾ ਵੇਰਵਾ",
+  "portal.compatibility": "ਅਨੁਕੂਲਤਾ",
+  "portal.version": "ਵਰਜਨ",
+  "portal.updated": "ਅੱਪਡੇਟ ਦੀ ਮਿਤੀ",
+  "portal.history": "ਵਰਜਨ ਇਤਿਹਾਸ",
+  "portal.release120": "ਭੂ-ਦ੍ਰਿਸ਼ ਅਤੇ ਪੱਧਰ ਮੁਤਾਬਕ ਗੇਮ ਦੇ ਮੂਲ ਬਦਲ",
+  "portal.release110": "ਗੇਮ ਵਿੱਚ ਸਥਿਤੀ ਅਤੇ ਜਾਂਚ ਦੇ ਸਾਧਨ",
+  "portal.release100": "ਪਹਿਲੀ ਰਿਲੀਜ਼"
 }

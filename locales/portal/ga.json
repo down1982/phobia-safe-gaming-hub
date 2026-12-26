@@ -57,5 +57,18 @@
   "portal.light": "Geal",
   "portal.dark": "Dorcha",
   "portal.pauseMotion": "Cuir beochan an chúlra ar sos",
-  "portal.playMotion": "Seinn beochan an chúlra"
+  "portal.playMotion": "Seinn beochan an chúlra",
+  "portal.overview": "Forbhreathnú",
+  "portal.games": "Cluichí a dtacaítear leo",
+  "portal.developers": "Forbróirí",
+  "portal.docs": "Doiciméid",
+  "portal.projectDocs": "Treoir an tionscadail",
+  "portal.changelog": "Loga athruithe",
+  "portal.compatibility": "Comhoiriúnacht",
+  "portal.version": "Leagan",
+  "portal.updated": "Nuashonraithe",
+  "portal.history": "Stair leaganacha",
+  "portal.release120": "Ionadaigh dhúchasacha de réir tír-raoin agus leibhéil",
+  "portal.release110": "Stádas agus uirlisí tástála sa chluiche",
+  "portal.release100": "An chéad eisiúint"
 }

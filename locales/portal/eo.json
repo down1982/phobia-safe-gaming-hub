@@ -57,5 +57,18 @@
   "portal.light": "Hela",
   "portal.dark": "Malhela",
   "portal.pauseMotion": "Paŭzigi la fonan animacion",
-  "portal.playMotion": "Ludi la fonan animacion"
+  "portal.playMotion": "Ludi la fonan animacion",
+  "portal.overview": "Superrigardo",
+  "portal.games": "Subtenataj ludoj",
+  "portal.developers": "Programistoj",
+  "portal.docs": "Dokumentaro",
+  "portal.projectDocs": "Projekta gvidilo",
+  "portal.changelog": "Ŝanĝprotokolo",
+  "portal.compatibility": "Kongrueco",
+  "portal.version": "Versio",
+  "portal.updated": "Ĝisdatigita",
+  "portal.history": "Versihistorio",
+  "portal.release120": "Denaskaj anstataŭaĵoj laŭ tereno kaj nivelo",
+  "portal.release110": "Stato kaj testiloj en la ludo",
+  "portal.release100": "Unua eldono"
 }

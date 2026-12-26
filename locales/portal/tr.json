@@ -57,5 +57,18 @@
   "portal.light": "Açık",
   "portal.dark": "Koyu",
   "portal.pauseMotion": "Arka plan animasyonunu duraklat",
-  "portal.playMotion": "Arka plan animasyonunu oynat"
+  "portal.playMotion": "Arka plan animasyonunu oynat",
+  "portal.overview": "Genel bakış",
+  "portal.games": "Desteklenen oyunlar",
+  "portal.developers": "Geliştiriciler",
+  "portal.docs": "Belgeler",
+  "portal.projectDocs": "Proje rehberi",
+  "portal.changelog": "Değişiklik günlüğü",
+  "portal.compatibility": "Uyumluluk",
+  "portal.version": "Sürüm",
+  "portal.updated": "Güncellenme tarihi",
+  "portal.history": "Sürüm geçmişi",
+  "portal.release120": "Arazi ve seviyeye göre oyunun kendi birimleriyle değiştirme",
+  "portal.release110": "Oyun içi durum ve test araçları",
+  "portal.release100": "İlk sürüm"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Chjaru",
   "portal.dark": "Scuru",
   "portal.pauseMotion": "Mette in pausa l’animazione di fondu",
-  "portal.playMotion": "Ripruduce l’animazione di fondu"
+  "portal.playMotion": "Ripruduce l’animazione di fondu",
+  "portal.overview": "Panoramica",
+  "portal.games": "Ghjochi sustenuti",
+  "portal.developers": "Sviluppatori",
+  "portal.docs": "Ducumentazione",
+  "portal.projectDocs": "Guida di u prughjettu",
+  "portal.changelog": "Registru di i cambiamenti",
+  "portal.compatibility": "Cumpatibilità",
+  "portal.version": "Versione",
+  "portal.updated": "Aghjurnatu",
+  "portal.history": "Storia di e versioni",
+  "portal.release120": "Rimpiazzamenti nativi secondu u terrenu è u livellu",
+  "portal.release110": "Statutu è strumenti di prova in ghjocu",
+  "portal.release100": "Prima publicazione"
 }

@@ -57,5 +57,18 @@
   "portal.light": "ብሩህ",
   "portal.dark": "ጨለማ",
   "portal.pauseMotion": "የጀርባ እንቅስቃሴን ለጊዜው አቁም",
-  "portal.playMotion": "የጀርባ እንቅስቃሴን አጫውት"
+  "portal.playMotion": "የጀርባ እንቅስቃሴን አጫውት",
+  "portal.overview": "አጠቃላይ እይታ",
+  "portal.games": "የሚደገፉ ጨዋታዎች",
+  "portal.developers": "አልሚዎች",
+  "portal.docs": "ሰነዶች",
+  "portal.projectDocs": "የፕሮጀክት መመሪያ",
+  "portal.changelog": "የለውጥ መዝገብ",
+  "portal.compatibility": "ተኳሃኝነት",
+  "portal.version": "ስሪት",
+  "portal.updated": "የተዘመነበት",
+  "portal.history": "የስሪት ታሪክ",
+  "portal.release120": "በመልክዓ ምድርና በደረጃ የተመረጡ የውስጥ ምትኮች",
+  "portal.release110": "በጨዋታው ውስጥ ሁኔታና የሙከራ መሣሪያዎች",
+  "portal.release100": "የመጀመሪያ ልቀት"
 }

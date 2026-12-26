@@ -57,5 +57,18 @@
   "portal.light": "Deschisă",
   "portal.dark": "Închisă",
   "portal.pauseMotion": "Pauză animație de fundal",
-  "portal.playMotion": "Redă animația de fundal"
+  "portal.playMotion": "Redă animația de fundal",
+  "portal.overview": "Prezentare generală",
+  "portal.games": "Jocuri acceptate",
+  "portal.developers": "Dezvoltatori",
+  "portal.docs": "Documentație",
+  "portal.projectDocs": "Ghidul proiectului",
+  "portal.changelog": "Jurnal de modificări",
+  "portal.compatibility": "Compatibilitate",
+  "portal.version": "Versiune",
+  "portal.updated": "Actualizat",
+  "portal.history": "Istoricul versiunilor",
+  "portal.release120": "Înlocuitori nativi în funcție de teren și nivel",
+  "portal.release110": "Instrumente de stare și testare în joc",
+  "portal.release100": "Lansare inițială"
 }

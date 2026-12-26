@@ -5,6 +5,8 @@
 All notable changes to Phobia-Safe Gaming Hub will be documented in this file.
 
 ## 2026-12-26
+- Redesigned the wordmark, navigation and full-screen introduction around three glass panels. Kept the existing palette and limited animation to two moving highlights.
+- Added compatibility, release dates and expandable version history to the mod library. Added developer and documentation links and translated the new interface across 104 locales.
 - Updated the homepage to describe what the mods hide or replace. Synced the description in link previews and the page shown without JavaScript.
 - Moved the catalog below a full-screen introduction with animated mint and blue curves. Browsing on a touch screen now keeps the keyboard closed until the player taps search.
 - Simplified the homepage to one main action and a cool silver-blue horizon. Moved game requests to the navigation menu and simplified the mod list and search controls.

@@ -57,5 +57,18 @@
   "portal.light": "Светла",
   "portal.dark": "Тъмна",
   "portal.pauseMotion": "Постави на пауза анимацията на фона",
-  "portal.playMotion": "Пусни анимацията на фона"
+  "portal.playMotion": "Пусни анимацията на фона",
+  "portal.overview": "Обзор",
+  "portal.games": "Поддържани игри",
+  "portal.developers": "Разработчици",
+  "portal.docs": "Документация",
+  "portal.projectDocs": "Ръководство за проекта",
+  "portal.changelog": "Дневник на промените",
+  "portal.compatibility": "Съвместимост",
+  "portal.version": "Версия",
+  "portal.updated": "Обновено",
+  "portal.history": "История на версиите",
+  "portal.release120": "Вградени замени според терена и нивото",
+  "portal.release110": "Статус и инструменти за тестване в играта",
+  "portal.release100": "Първо издание"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Svetla",
   "portal.dark": "Temna",
   "portal.pauseMotion": "Začasno ustavi animacijo ozadja",
-  "portal.playMotion": "Predvajaj animacijo ozadja"
+  "portal.playMotion": "Predvajaj animacijo ozadja",
+  "portal.overview": "Pregled",
+  "portal.games": "Podprte igre",
+  "portal.developers": "Razvijalci",
+  "portal.docs": "Dokumentacija",
+  "portal.projectDocs": "Vodnik po projektu",
+  "portal.changelog": "Dnevnik sprememb",
+  "portal.compatibility": "Združljivost",
+  "portal.version": "Različica",
+  "portal.updated": "Posodobljeno",
+  "portal.history": "Zgodovina različic",
+  "portal.release120": "Izvorne zamenjave glede na teren in stopnjo",
+  "portal.release110": "Orodja za stanje in preizkušanje v igri",
+  "portal.release100": "Prva izdaja"
 }

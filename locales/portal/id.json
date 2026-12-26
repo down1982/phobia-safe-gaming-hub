@@ -57,5 +57,18 @@
   "portal.light": "Terang",
   "portal.dark": "Gelap",
   "portal.pauseMotion": "Jeda animasi latar",
-  "portal.playMotion": "Putar animasi latar"
+  "portal.playMotion": "Putar animasi latar",
+  "portal.overview": "Ringkasan",
+  "portal.games": "Game yang didukung",
+  "portal.developers": "Pengembang",
+  "portal.docs": "Dokumentasi",
+  "portal.projectDocs": "Panduan proyek",
+  "portal.changelog": "Riwayat perubahan",
+  "portal.compatibility": "Kompatibilitas",
+  "portal.version": "Versi",
+  "portal.updated": "Diperbarui",
+  "portal.history": "Riwayat versi",
+  "portal.release120": "Pengganti bawaan berdasarkan medan dan level",
+  "portal.release110": "Alat status dan pengujian dalam game",
+  "portal.release100": "Rilis awal"
 }

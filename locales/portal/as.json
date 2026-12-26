@@ -57,5 +57,18 @@
   "portal.light": "পাতল",
   "portal.dark": "গাঢ়",
   "portal.pauseMotion": "পটভূমিৰ এনিমেচন থমকাওক",
-  "portal.playMotion": "পটভূমিৰ এনিমেচন চলাওক"
+  "portal.playMotion": "পটভূমিৰ এনিমেচন চলাওক",
+  "portal.overview": "সাৰাংশ",
+  "portal.games": "সমৰ্থিত গেমসমূহ",
+  "portal.developers": "বিকাশকাৰীসকল",
+  "portal.docs": "নথিপত্ৰ",
+  "portal.projectDocs": "প্ৰকল্পৰ নিৰ্দেশিকা",
+  "portal.changelog": "পৰিৱৰ্তনৰ তালিকা",
+  "portal.compatibility": "সামঞ্জস্যতা",
+  "portal.version": "সংস্কৰণ",
+  "portal.updated": "আপডেট কৰা হৈছে",
+  "portal.history": "সংস্কৰণৰ ইতিহাস",
+  "portal.release120": "ভূভাগ আৰু স্তৰ অনুসৰি অন্তৰ্নিৰ্মিত বিকল্প",
+  "portal.release110": "গেমৰ ভিতৰত স্থিতি আৰু পৰীক্ষাৰ সঁজুলি",
+  "portal.release100": "প্ৰথম প্ৰকাশ"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Yorug‘",
   "portal.dark": "Qorong‘i",
   "portal.pauseMotion": "Fon animatsiyasini pauza qilish",
-  "portal.playMotion": "Fon animatsiyasini ijro etish"
+  "portal.playMotion": "Fon animatsiyasini ijro etish",
+  "portal.overview": "Umumiy koʻrinish",
+  "portal.games": "Qoʻllab-quvvatlanadigan oʻyinlar",
+  "portal.developers": "Dasturchilar",
+  "portal.docs": "Hujjatlar",
+  "portal.projectDocs": "Loyiha qoʻllanmasi",
+  "portal.changelog": "Oʻzgarishlar jurnali",
+  "portal.compatibility": "Moslik",
+  "portal.version": "Versiya",
+  "portal.updated": "Yangilangan sana",
+  "portal.history": "Versiyalar tarixi",
+  "portal.release120": "Hudud va darajaga mos oʻyinning asl muqobillari",
+  "portal.release110": "Oʻyin ichida holat va sinov vositalari",
+  "portal.release100": "Dastlabki nashr"
 }

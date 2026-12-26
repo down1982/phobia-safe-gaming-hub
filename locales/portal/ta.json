@@ -57,5 +57,18 @@
   "portal.light": "வெளிர்",
   "portal.dark": "இருள்",
   "portal.pauseMotion": "பின்னணி அசைவூட்டத்தை இடைநிறுத்து",
-  "portal.playMotion": "பின்னணி அசைவூட்டத்தை இயக்கு"
+  "portal.playMotion": "பின்னணி அசைவூட்டத்தை இயக்கு",
+  "portal.overview": "கண்ணோட்டம்",
+  "portal.games": "ஆதரிக்கப்படும் விளையாட்டுகள்",
+  "portal.developers": "உருவாக்குநர்கள்",
+  "portal.docs": "ஆவணங்கள்",
+  "portal.projectDocs": "திட்ட வழிகாட்டி",
+  "portal.changelog": "மாற்றப் பதிவு",
+  "portal.compatibility": "இணக்கத்தன்மை",
+  "portal.version": "பதிப்பு",
+  "portal.updated": "புதுப்பிக்கப்பட்டது",
+  "portal.history": "பதிப்பு வரலாறு",
+  "portal.release120": "நிலப்பகுதி மற்றும் நிலைக்கு ஏற்ப விளையாட்டின் சொந்த மாற்றுகள்",
+  "portal.release110": "விளையாட்டில் நிலை மற்றும் சோதனைக் கருவிகள்",
+  "portal.release100": "முதல் வெளியீடு"
 }

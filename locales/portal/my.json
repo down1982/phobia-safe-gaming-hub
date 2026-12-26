@@ -57,5 +57,18 @@
   "portal.light": "အလင်း",
   "portal.dark": "အမှောင်",
   "portal.pauseMotion": "နောက်ခံလှုပ်ရှားမှုကို ခေတ္တရပ်ရန်",
-  "portal.playMotion": "နောက်ခံလှုပ်ရှားမှုကို ဖွင့်ရန်"
+  "portal.playMotion": "နောက်ခံလှုပ်ရှားမှုကို ဖွင့်ရန်",
+  "portal.overview": "ခြုံငုံသုံးသပ်ချက်",
+  "portal.games": "ပံ့ပိုးထားသောဂိမ်းများ",
+  "portal.developers": "ဖန်တီးသူများ",
+  "portal.docs": "စာရွက်စာတမ်းများ",
+  "portal.projectDocs": "ပရောဂျက်လမ်းညွှန်",
+  "portal.changelog": "ပြောင်းလဲမှုမှတ်တမ်း",
+  "portal.compatibility": "ကိုက်ညီမှု",
+  "portal.version": "ဗားရှင်း",
+  "portal.updated": "မွမ်းမံသည့်နေ့",
+  "portal.history": "ဗားရှင်းမှတ်တမ်း",
+  "portal.release120": "မြေပြင်နှင့် အဆင့်အလိုက် ဂိမ်းမူရင်းအစားထိုးမှုများ",
+  "portal.release110": "ဂိမ်းတွင်း အခြေအနေနှင့် စမ်းသပ်ကိရိယာများ",
+  "portal.release100": "ပထမဆုံးထုတ်ဝေမှု"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Sklaer",
   "portal.dark": "Teñval",
   "portal.pauseMotion": "Ehanañ fiñv ar foñs",
-  "portal.playMotion": "Lenn fiñv ar foñs"
+  "portal.playMotion": "Lenn fiñv ar foñs",
+  "portal.overview": "Trosolwg",
+  "portal.games": "C’hoarioù skoret",
+  "portal.developers": "Diorroerien",
+  "portal.docs": "Teulioù",
+  "portal.projectDocs": "Sturlevr ar raktres",
+  "portal.changelog": "Roll ar c’hemmoù",
+  "portal.compatibility": "Kenglotusted",
+  "portal.version": "Stumm",
+  "portal.updated": "Hizivaet",
+  "portal.history": "Istor ar stummoù",
+  "portal.release120": "Erlec’hioù orin hervez an dachenn hag al live",
+  "portal.release110": "Statud ha binvioù amprouiñ er c’hoari",
+  "portal.release100": "Embannadur kentañ"
 }

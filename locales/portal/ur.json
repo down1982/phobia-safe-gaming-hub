@@ -57,5 +57,18 @@
   "portal.light": "ہلکا",
   "portal.dark": "گہرا",
   "portal.pauseMotion": "پس منظر کی اینیمیشن روکیں",
-  "portal.playMotion": "پس منظر کی اینیمیشن چلائیں"
+  "portal.playMotion": "پس منظر کی اینیمیشن چلائیں",
+  "portal.overview": "جائزہ",
+  "portal.games": "معاونت یافتہ گیمز",
+  "portal.developers": "ڈویلپرز",
+  "portal.docs": "دستاویزات",
+  "portal.projectDocs": "پروجیکٹ گائیڈ",
+  "portal.changelog": "تبدیلیوں کا ریکارڈ",
+  "portal.compatibility": "مطابقت",
+  "portal.version": "ورژن",
+  "portal.updated": "تازہ کاری کی تاریخ",
+  "portal.history": "ورژن کی تاریخ",
+  "portal.release120": "علاقے اور سطح کے مطابق گیم کے اصل متبادل",
+  "portal.release110": "گیم میں حالت اور جانچ کے اوزار",
+  "portal.release100": "پہلی ریلیز"
 }

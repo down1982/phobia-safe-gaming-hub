@@ -57,5 +57,18 @@
   "portal.light": "Цайвар",
   "portal.dark": "Бараан",
   "portal.pauseMotion": "Дэвсгэр хөдөлгөөнийг түр зогсоох",
-  "portal.playMotion": "Дэвсгэр хөдөлгөөнийг тоглуулах"
+  "portal.playMotion": "Дэвсгэр хөдөлгөөнийг тоглуулах",
+  "portal.overview": "Тойм",
+  "portal.games": "Дэмждэг тоглоомууд",
+  "portal.developers": "Хөгжүүлэгчид",
+  "portal.docs": "Баримт бичиг",
+  "portal.projectDocs": "Төслийн гарын авлага",
+  "portal.changelog": "Өөрчлөлтийн бүртгэл",
+  "portal.compatibility": "Нийцтэй байдал",
+  "portal.version": "Хувилбар",
+  "portal.updated": "Шинэчилсэн",
+  "portal.history": "Хувилбарын түүх",
+  "portal.release120": "Газар нутаг ба түвшинд тохирсон тоглоомын үндсэн орлуулга",
+  "portal.release110": "Тоглоом доторх төлөв ба туршилтын хэрэгслүүд",
+  "portal.release100": "Анхны хувилбар"
 }

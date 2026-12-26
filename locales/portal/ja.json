@@ -57,5 +57,18 @@
   "portal.light": "ライト",
   "portal.dark": "ダーク",
   "portal.pauseMotion": "背景アニメーションを一時停止",
-  "portal.playMotion": "背景アニメーションを再生"
+  "portal.playMotion": "背景アニメーションを再生",
+  "portal.overview": "概要",
+  "portal.games": "対応ゲーム",
+  "portal.developers": "開発者",
+  "portal.docs": "ドキュメント",
+  "portal.projectDocs": "プロジェクトガイド",
+  "portal.changelog": "変更履歴",
+  "portal.compatibility": "互換性",
+  "portal.version": "バージョン",
+  "portal.updated": "更新日",
+  "portal.history": "バージョン履歴",
+  "portal.release120": "地形とレベルに応じたゲーム標準の置換",
+  "portal.release110": "ゲーム内の状態表示とテストツール",
+  "portal.release100": "初回リリース"
 }

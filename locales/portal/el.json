@@ -57,5 +57,18 @@
   "portal.light": "Ανοιχτόχρωμο",
   "portal.dark": "Σκούρο",
   "portal.pauseMotion": "Παύση κινούμενου φόντου",
-  "portal.playMotion": "Αναπαραγωγή κινούμενου φόντου"
+  "portal.playMotion": "Αναπαραγωγή κινούμενου φόντου",
+  "portal.overview": "Επισκόπηση",
+  "portal.games": "Υποστηριζόμενα παιχνίδια",
+  "portal.developers": "Προγραμματιστές",
+  "portal.docs": "Τεκμηρίωση",
+  "portal.projectDocs": "Οδηγός έργου",
+  "portal.changelog": "Αρχείο αλλαγών",
+  "portal.compatibility": "Συμβατότητα",
+  "portal.version": "Έκδοση",
+  "portal.updated": "Ενημερώθηκε",
+  "portal.history": "Ιστορικό εκδόσεων",
+  "portal.release120": "Εγγενείς αντικαταστάσεις βάσει εδάφους και επιπέδου",
+  "portal.release110": "Κατάσταση και εργαλεία δοκιμών μέσα στο παιχνίδι",
+  "portal.release100": "Πρώτη κυκλοφορία"
 }

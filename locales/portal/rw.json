@@ -57,5 +57,18 @@
   "portal.light": "Urumuri",
   "portal.dark": "Umwijima",
   "portal.pauseMotion": "Hagarika akanyerera ko inyuma by’igihe gito",
-  "portal.playMotion": "Kina akanyerera ko inyuma"
+  "portal.playMotion": "Kina akanyerera ko inyuma",
+  "portal.overview": "Incamake",
+  "portal.games": "Imikino ishyigikiwe",
+  "portal.developers": "Abateza imbere",
+  "portal.docs": "Inyandiko",
+  "portal.projectDocs": "Amabwiriza y’umushinga",
+  "portal.changelog": "Amateka y’impinduka",
+  "portal.compatibility": "Gukorana neza",
+  "portal.version": "Verisiyo",
+  "portal.updated": "Itariki yavugururiwe",
+  "portal.history": "Amateka ya verisiyo",
+  "portal.release120": "Ibisimbura bisanzwe hakurikijwe ahantu n’urwego",
+  "portal.release110": "Ibikoresho by’imimerere n’ibizamini mu mukino",
+  "portal.release100": "Isohoka rya mbere"
 }

@@ -57,5 +57,18 @@
   "portal.light": "Светла",
   "portal.dark": "Темна",
   "portal.pauseMotion": "Паузирај ја анимацијата во заднина",
-  "portal.playMotion": "Пушти ја анимацијата во заднина"
+  "portal.playMotion": "Пушти ја анимацијата во заднина",
+  "portal.overview": "Преглед",
+  "portal.games": "Поддржани игри",
+  "portal.developers": "Програмери",
+  "portal.docs": "Документација",
+  "portal.projectDocs": "Водич за проектот",
+  "portal.changelog": "Дневник на промени",
+  "portal.compatibility": "Компатибилност",
+  "portal.version": "Верзија",
+  "portal.updated": "Ажурирано",
+  "portal.history": "Историја на верзии",
+  "portal.release120": "Вградени замени според терен и ниво",
+  "portal.release110": "Алатки за статус и тестирање во играта",
+  "portal.release100": "Прво издание"
 }

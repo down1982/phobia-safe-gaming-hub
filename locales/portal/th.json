@@ -57,5 +57,18 @@
   "portal.light": "สว่าง",
   "portal.dark": "มืด",
   "portal.pauseMotion": "หยุดภาพเคลื่อนไหวพื้นหลังชั่วคราว",
-  "portal.playMotion": "เล่นภาพเคลื่อนไหวพื้นหลัง"
+  "portal.playMotion": "เล่นภาพเคลื่อนไหวพื้นหลัง",
+  "portal.overview": "ภาพรวม",
+  "portal.games": "เกมที่รองรับ",
+  "portal.developers": "นักพัฒนา",
+  "portal.docs": "เอกสาร",
+  "portal.projectDocs": "คู่มือโครงการ",
+  "portal.changelog": "บันทึกการเปลี่ยนแปลง",
+  "portal.compatibility": "ความเข้ากันได้",
+  "portal.version": "เวอร์ชัน",
+  "portal.updated": "อัปเดตเมื่อ",
+  "portal.history": "ประวัติเวอร์ชัน",
+  "portal.release120": "หน่วยทดแทนที่มีในเกมตามภูมิประเทศและระดับ",
+  "portal.release110": "เครื่องมือตรวจสอบสถานะและทดสอบในเกม",
+  "portal.release100": "เผยแพร่ครั้งแรก"
 }

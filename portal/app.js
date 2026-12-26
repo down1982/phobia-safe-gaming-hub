@@ -4,8 +4,8 @@ const $ = selector => document.querySelector(selector);
 const repo = 'https://github.com/down1982/phobia-safe-gaming-hub';
 const root = new URL(import.meta.url).pathname.endsWith('/portal/app.js') ? '../' : './';
 const localeCache = new Map();
-let catalog, engines, languages, categories, current, english, strings, revision = 0;
-const expanded = new Set();
+let catalog, engines, languages, categories, current, english, strings, releaseDate, revision = 0;
+const expanded = new Map();
 
 async function json(file) {
   const response = await fetch(new URL(root + file, import.meta.url), {cache: 'no-cache'});
@@ -56,6 +56,7 @@ async function switchLanguage(choice, remember = false) {
   if (id !== revision) return;
   if (!dict) throw new Error('locales');
   current = languages.find(l => l.tag === actual);
+  releaseDate = new Intl.DateTimeFormat(actual, {dateStyle:'medium', timeZone:'UTC'});
   strings = dict;
   if (remember) prefer(choice && actual === selected ? selected : null);
   document.documentElement.lang = actual;
@@ -67,7 +68,11 @@ async function switchLanguage(choice, remember = false) {
   $('#notice').hidden = actual === selected;
   $('#langName').textContent = current.name;
   $('#langButton').title = t('language') + ' · ' + current.name;
-  $('#footerContribute').href = repo + '/blob/main/CONTRIBUTING' + (actual.startsWith('zh') ? '.zh-CN' : '') + '.md';
+  for (const link of document.querySelectorAll('[data-doc]')) {
+    const suffix = actual.startsWith('zh') ? '.zh-CN.md' : '.md';
+    link.href = repo + '/blob/main/' + link.dataset.doc + suffix;
+    link.hreflang = actual.startsWith('zh') ? 'zh-CN' : 'en';
+  }
   translate(document);
   $('#langButton').setAttribute('aria-label', $('#langButton').title);
   $('#motion').title = t($('#motion').dataset.label);
@@ -75,6 +80,7 @@ async function switchLanguage(choice, remember = false) {
   renderEngines();
   updateCategories();
   renderGames();
+  if (!$('nav').hidden) fitNavigation();
 }
 
 function updateCategories() {
@@ -106,10 +112,47 @@ function renderEngines() {
   }
 }
 
+// Fit the actual translated labels, including the system font and zoom.
+// Measure only at setup, on a language change, or when the header resizes.
+function fitNavigation() {
+  const nav = $('nav');
+  const narrow = matchMedia('(max-width: 960px)').matches;
+  if (!narrow) nav.classList.remove('compact');
+  nav.classList.toggle('compact', narrow || nav.scrollWidth > nav.clientWidth + 1);
+}
+
 function wireNavigation() {
   const button = $('#navButton');
   const menu = $('#navigation');
+  const docs = $('#docs');
+  const links = Array.from(menu.querySelectorAll('.section-link'));
+  const sections = links.map(link => $(link.hash));
+  let currentLink = menu.querySelector('[aria-current]');
+  function markSection() {
+    // Use a single reading line so a short catalog still has an active link.
+    const line = Math.min(innerHeight * .35, 300);
+    const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 1;
+    let active = links[0];
+    for (const [i,section] of sections.entries()) {
+      if (section.getBoundingClientRect().top <= line) active = links[i];
+    }
+    // On tall monitors both sections can fit at once. Preserve the section
+    // the visitor chose when the browser cannot scroll it up to the header.
+    if (atEnd && (location.hash === '#engines' || sections[1].getBoundingClientRect().top < 0)) {
+      active = links[2];
+    }
+    if (currentLink !== active) {
+      currentLink?.removeAttribute('aria-current');
+      active.setAttribute('aria-current', 'location');
+      currentLink = active;
+    }
+  }
+  document.addEventListener('scroll', markSection, {passive:true});
+  window.addEventListener('hashchange', markSection);
+  new ResizeObserver(markSection).observe($('#content'));
+  markSection();
   function openMenu(show, focus = false) {
+    if (!show) docs.open = false;
     if (menu.classList.contains('open') === show) return;
     menu.classList.toggle('open', show);
     button.setAttribute('aria-expanded', String(show));
@@ -120,17 +163,26 @@ function wireNavigation() {
   // Return focus to the menu button when the dialog closes on narrow screens.
   $('#navRequest').addEventListener('click', () => openMenu(false, true));
   document.addEventListener('click', event => {
-    if (!button.contains(event.target)) openMenu(false);
+    if (button.contains(event.target) || docs.querySelector('summary').contains(event.target)) return;
+    openMenu(false);
   });
   document.addEventListener('focusin', event => {
+    if (!docs.contains(event.target)) docs.open = false;
     if (!menu.contains(event.target) && !button.contains(event.target)) openMenu(false);
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menu.classList.contains('open')) openMenu(false, true);
+    if (event.key !== 'Escape') return;
+    if (docs.open) {
+      docs.open = false;
+      docs.querySelector('summary').focus();
+    } else if (menu.classList.contains('open')) openMenu(false, true);
   });
-  window.addEventListener('resize', () => {
-    if (!button.offsetWidth) openMenu(false);
-  });
+  fitNavigation();
+  new ResizeObserver(() => {
+    fitNavigation();
+    if (!button.offsetWidth && menu.classList.contains('open')) openMenu(false);
+    markSection();
+  }).observe($('.head'));
   $('#browse').onclick = event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
@@ -166,6 +218,57 @@ function wireThemes() {
   }
 }
 
+function releaseUrl(game, version) {
+  if (!game.repoUrl?.startsWith('https://github.com/') || !version) return '';
+  return game.repoUrl + '/releases/tag/v' + encodeURIComponent(version);
+}
+
+function renderHistory(card, game) {
+  const history = card.querySelector('.releases');
+  const updated = card.querySelector('.updated');
+  const latest = game.releases?.find(entry => entry.version === game.version);
+  const setDate = (target, date) => {
+    target.dateTime = date;
+    target.textContent = releaseDate.format(new Date(date));
+  };
+  updated.closest('div').hidden = !latest;
+  if (latest) setDate(updated, latest.date);
+  for (const release of game.releases || []) {
+    const href = releaseUrl(game, release.version);
+    if (!href) continue;
+    const item = $('#releaseRow').content.firstElementChild.cloneNode(true);
+    item.querySelector('a').href = href;
+    item.querySelector('bdi').textContent = 'v' + release.version;
+    setDate(item.querySelector('time'), release.date);
+    item.querySelector('span').textContent = strings[release.noteKey] || english?.[release.noteKey] || t('release');
+    history.append(item);
+  }
+  card.querySelector('.history').hidden = !history.childElementCount;
+}
+
+function wirePanels(card, id) {
+  const panels = [
+    [card.querySelector('.guide'), card.querySelector('.instructions'), 'guide'],
+    [card.querySelector('.history'), card.querySelector('.releases'), 'history']
+  ];
+  function reflect() {
+    for (const [button, panel, name] of panels) {
+      panel.hidden = expanded.get(id) !== name;
+      button.setAttribute('aria-expanded', String(!panel.hidden));
+    }
+  }
+  for (const [button, panel, name] of panels) {
+    panel.id = name + '-' + id;
+    button.setAttribute('aria-controls', panel.id);
+    button.onclick = () => {
+      if (panel.hidden) expanded.set(id, name);
+      else expanded.delete(id);
+      reflect();
+    };
+  }
+  reflect();
+}
+
 function renderGames() {
   const query = normalize($('#query').value);
   const category = $('#categories').value;
@@ -180,6 +283,8 @@ function renderGames() {
     const card = $('#game').content.firstElementChild.cloneNode(true);
     translate(card);
     const el = key => card.querySelector(key);
+    el('h3').id = 'game-' + game.id;
+    card.setAttribute('aria-labelledby', el('h3').id);
     el('h3 bdi').textContent = gameTitle(game);
     el('.version bdi').textContent = 'v' + game.version;
     el('.version').setAttribute('aria-label', t('release') + ' · v' + game.version);
@@ -191,14 +296,13 @@ function renderGames() {
     }
     el('.code').textContent = game.categories.map(id => categories.find(c => c.code === id)?.shortCode || id).join(' · ');
     for (const [key, href] of Object.entries({zip:game.standaloneUrl, fomod:game.fomodUrl,
-      source:game.repoUrl, release:game.repoUrl && game.repoUrl + '/releases/tag/v' + game.version})) {
+      source:game.repoUrl, release:releaseUrl(game, game.version)})) {
       const link = el('.' + key);
       if (!href || !href.startsWith('https://github.com/')) { link.hidden = true; continue; }
       link.href = href;
     }
     el('.release').title = t('release');
-    el('.notes').href = el('.release').href;
-    el('.notes').hidden = el('.release').hidden;
+    renderHistory(card, game);
     for (const step of card.querySelectorAll('[data-step]')) {
       const key = game.guideKeys?.[step.dataset.step];
       step.textContent = strings[key] || english?.[key] || '';
@@ -209,21 +313,10 @@ function renderGames() {
     }
     el('.methods').hidden = !el('.methods > div:not([hidden])');
     el('.summary').hidden = !el('.summary').textContent;
+    el('.guide').hidden = !el('[data-step]:not([hidden])');
     el('.zip').title = t('manual');
     el('.fomod').title = t('manager');
-    const guide = el('.guide'), instructions = el('.instructions');
-    instructions.id = 'guide-' + game.id;
-    guide.setAttribute('aria-controls', instructions.id);
-    function reflect() {
-      instructions.hidden = !expanded.has(game.id);
-      guide.setAttribute('aria-expanded', String(!instructions.hidden));
-    }
-    guide.onclick = () => {
-      if (instructions.hidden) expanded.add(game.id);
-      else expanded.delete(game.id);
-      reflect();
-    };
-    reflect();
+    wirePanels(card, game.id);
     list.append(card);
   }
   $('#empty').hidden = list.childElementCount > 0;
@@ -360,8 +453,8 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
-    import('./horizon.js?v=20261226f').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
-      .catch(() => { /* The gradient remains if the optional curves cannot load. */ });
+    import('./optics.js?v=20261226g').then(({drawOptics}) => drawOptics($('#optics'), $('#motion'), t))
+      .catch(() => { /* The navigation and downloads work without the illustration. */ });
   } catch (error) {
     console.error(error);
     $('#fault').hidden = false;
