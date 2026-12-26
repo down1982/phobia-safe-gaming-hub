@@ -30,6 +30,8 @@ assert.match(html,/<html [^>]*data-theme="dark"/);
 assert.ok(html.includes('<title>' + strings['portal.brand'] + ' · ' + strings['portal.initiative'] + '</title>'));
 assert.ok(html.includes('name="description" content="' + strings['portal.mission'] + '"'));
 assert.ok(html.includes('property="og:description" content="' + strings['portal.mission'] + '"'));
+assert.ok(html.includes('<h1>' + strings['portal.headline'] + '</h1>'));
+assert.ok(html.includes('<p>' + strings['portal.mission'] + '</p>'));
 for (const match of html.matchAll(/data-(?:t|label|placeholder)="([^"]+)"/g)) {
   assert.ok(strings['portal.' + match[1]], match[1]);
 }

@@ -360,7 +360,7 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
-    import('./horizon.js?v=20261226e').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
+    import('./horizon.js?v=20261226f').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
       .catch(() => { /* The gradient remains if the optional curves cannot load. */ });
   } catch (error) {
     console.error(error);

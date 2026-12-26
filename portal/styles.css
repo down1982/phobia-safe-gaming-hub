@@ -1,7 +1,7 @@
 /* Chinese display subset. Interface text uses the reader's own system fonts. */
 @font-face {
   font-family:HubSans;
-  src:url("./fonts/sans.woff2?v=410") format("woff2");
+  src:url("./fonts/sans.woff2?v=410-2") format("woff2");
   font-weight:410;
   font-display:swap;
 }
