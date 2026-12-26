@@ -40,5 +40,13 @@
   "portal.template": "Modèl mod",
   "portal.error": "Pa t kapab chaje katalòg la.",
   "portal.retry": "Eseye ankò",
-  "portal.fallback": "Tradiksyon an pa disponib. Tèks anglè a parèt."
+  "portal.fallback": "Tradiksyon an pa disponib. Tèks anglè a parèt.",
+  "portal.initiative": "Pwojè aksè ak sous ouvè",
+  "portal.headline": "Jwe san tèt chaje.",
+  "portal.mission": "N ap kreye filtè vizyèl pou divès jwèt pou jwè yo ka evite kontni ki deranje yo.",
+  "portal.browse": "Gade mod yo",
+  "portal.library": "Bibliyotèk mod yo",
+  "portal.roadmap": "Plan motè jwèt yo",
+  "portal.available": "Disponib",
+  "portal.planned": "Planifye"
 }

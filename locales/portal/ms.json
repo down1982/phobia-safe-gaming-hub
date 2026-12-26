@@ -40,5 +40,13 @@
   "portal.template": "Templat mod",
   "portal.error": "Katalog tidak dapat dimuatkan.",
   "portal.retry": "Cuba lagi",
-  "portal.fallback": "Terjemahan tidak tersedia. Memaparkan bahasa Inggeris."
+  "portal.fallback": "Terjemahan tidak tersedia. Memaparkan bahasa Inggeris.",
+  "portal.initiative": "Projek kebolehcapaian sumber terbuka",
+  "portal.headline": "Bermain dengan tenang.",
+  "portal.mission": "Kami membina penapis visual untuk pelbagai permainan supaya pemain boleh mengelakkan kandungan yang mengganggu.",
+  "portal.browse": "Teroka mod",
+  "portal.library": "Pustaka mod",
+  "portal.roadmap": "Pelan hala tuju integrasi enjin",
+  "portal.available": "Tersedia",
+  "portal.planned": "Dirancang"
 }

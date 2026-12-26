@@ -40,5 +40,13 @@
   "portal.template": "Mod sablon",
   "portal.error": "A katalógus betöltése nem sikerült.",
   "portal.retry": "Újra",
-  "portal.fallback": "A fordítás nem érhető el. Az angol szöveg látható."
+  "portal.fallback": "A fordítás nem érhető el. Az angol szöveg látható.",
+  "portal.initiative": "Nyílt forráskódú akadálymentesítési projekt",
+  "portal.headline": "Játssz nyugodtan.",
+  "portal.mission": "Különböző játékokhoz készítünk vizuális szűrőket, hogy a játékosok elkerülhessék a felkavaró tartalmakat.",
+  "portal.browse": "Modok böngészése",
+  "portal.library": "Modkönyvtár",
+  "portal.roadmap": "Játékmotor-terv",
+  "portal.available": "Elérhető",
+  "portal.planned": "Tervezett"
 }

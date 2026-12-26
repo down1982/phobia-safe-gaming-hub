@@ -40,3 +40,8 @@ powershell -ExecutionPolicy Bypass -File tools/validate-platform.ps1
 2. Register the language tag, native name and English name in `catalog/languages.json`. Add `"dir": "rtl"` for right-to-left scripts.
 3. Serve the repository locally and open `/portal/?lang=<tag>`. Check narrow screens, instructions, filters and the request form. Do not upload gameplay images or sensitive descriptions.
 4. Run `pwsh -File tools/validate-platform.ps1` and `node tools/test-languages.mjs`.
+
+## Maintaining the library and engine roadmap
+
+- Give each entry in the `games` array in `catalog/games.json` a unique `id`. Use `titleKey`, `summaryKey` and `guideKeys` for localized names, descriptions and installation steps. Link only to published packages. Unavailable downloads are hidden.
+- Add engine records to the `engines` array. Set `path` to the documentation folder under `adapters/`. Change `planned` to `available` only when an implementation exists. Keep the homepage introduction independent of any one game.

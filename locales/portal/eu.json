@@ -40,5 +40,13 @@
   "portal.template": "Mod-txantiloia",
   "portal.error": "Ezin izan da katalogoa kargatu.",
   "portal.retry": "Saiatu berriro",
-  "portal.fallback": "Itzulpena ez dago erabilgarri. Ingelesez erakusten."
+  "portal.fallback": "Itzulpena ez dago erabilgarri. Ingelesez erakusten.",
+  "portal.initiative": "Irisgarritasun-proiektu irekia",
+  "portal.headline": "Jokatu lasai.",
+  "portal.mission": "Hainbat jokotarako ikusizko iragazkiak egiten ditugu, jokalariek eduki kezkagarriak saihestu ahal izateko.",
+  "portal.browse": "Arakatu modak",
+  "portal.library": "Moden liburutegia",
+  "portal.roadmap": "Joko-motorren ibilbide-orria",
+  "portal.available": "Eskuragarri",
+  "portal.planned": "Planifikatuta"
 }

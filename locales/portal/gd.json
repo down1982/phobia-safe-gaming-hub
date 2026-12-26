@@ -40,5 +40,13 @@
   "portal.template": "Teamplaid mod",
   "portal.error": "Cha b’ urrainn an catalog a luchdachadh.",
   "portal.retry": "Feuch ris a-rithist",
-  "portal.fallback": "Chan eil eadar-theangachadh ri fhaighinn. A’ sealltainn Beurla."
+  "portal.fallback": "Chan eil eadar-theangachadh ri fhaighinn. A’ sealltainn Beurla.",
+  "portal.initiative": "Pròiseact ruigsinneachd le còd fosgailte",
+  "portal.headline": "Cluich le fois inntinn.",
+  "portal.mission": "Bidh sinn a’ cruthachadh criathragan lèirsinneach airson diofar gheamannan gus an urrainn do chluicheadairean susbaint throm a sheachnadh.",
+  "portal.browse": "Brabhsaich modhan",
+  "portal.library": "Leabharlann nam modhan",
+  "portal.roadmap": "Mapa-rathaid nan einnseanan geama",
+  "portal.available": "Ri fhaighinn",
+  "portal.planned": "Air a phlanadh"
 }

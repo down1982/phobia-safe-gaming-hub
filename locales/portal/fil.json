@@ -40,5 +40,13 @@
   "portal.template": "Mod template",
   "portal.error": "Hindi ma-load ang catalog.",
   "portal.retry": "Subukan muli",
-  "portal.fallback": "Hindi available ang pagsasalin. English ang ipinapakita."
+  "portal.fallback": "Hindi available ang pagsasalin. English ang ipinapakita.",
+  "portal.initiative": "Proyektong accessibility na open-source",
+  "portal.headline": "Maglaro nang panatag.",
+  "portal.mission": "Gumagawa kami ng mga visual filter para sa iba’t ibang laro para maiwasan ng mga manlalaro ang nakababahalang content.",
+  "portal.browse": "Mag-browse ng mga mod",
+  "portal.library": "Mod library",
+  "portal.roadmap": "Roadmap ng mga game engine",
+  "portal.available": "Available",
+  "portal.planned": "Nakaplano"
 }

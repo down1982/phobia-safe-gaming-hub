@@ -40,5 +40,13 @@
   "portal.template": "Qaabka mod-ka",
   "portal.error": "Buugga lama soo rari karin.",
   "portal.retry": "Mar kale isku day",
-  "portal.fallback": "Tarjumaad lama hayo. Waxaa muuqda qoraalka Ingiriisiga."
+  "portal.fallback": "Tarjumaad lama hayo. Waxaa muuqda qoraalka Ingiriisiga.",
+  "portal.initiative": "Mashruuc helitaan oo il furan",
+  "portal.headline": "Ku ciyaar deganaan.",
+  "portal.mission": "Waxaan ciyaaro kala duwan u samaynaa shaandhooyin muuqaal ah si ciyaartoydu uga fogaadaan waxyaabaha dhibka leh.",
+  "portal.browse": "Baadh mods",
+  "portal.library": "Maktabadda mods-ka",
+  "portal.roadmap": "Qorshaha matoorada ciyaaraha",
+  "portal.available": "Waa la heli karaa",
+  "portal.planned": "La qorsheeyey"
 }

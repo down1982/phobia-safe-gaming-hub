@@ -40,5 +40,13 @@
   "portal.template": "Šablóna modu",
   "portal.error": "Katalóg sa nepodarilo načítať.",
   "portal.retry": "Skúsiť znova",
-  "portal.fallback": "Preklad nie je dostupný. Zobrazuje sa anglický text."
+  "portal.fallback": "Preklad nie je dostupný. Zobrazuje sa anglický text.",
+  "portal.initiative": "Open-source projekt prístupnosti",
+  "portal.headline": "Hrajte bez obáv.",
+  "portal.mission": "Vytvárame vizuálne filtre pre rôzne hry, aby sa hráči mohli vyhnúť znepokojujúcemu obsahu.",
+  "portal.browse": "Prehliadať mody",
+  "portal.library": "Knižnica modov",
+  "portal.roadmap": "Plán podpory enginov",
+  "portal.available": "Dostupné",
+  "portal.planned": "Plánované"
 }

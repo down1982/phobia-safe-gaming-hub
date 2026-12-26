@@ -40,5 +40,13 @@
   "portal.template": "موڈ ٹیمپلیٹ",
   "portal.error": "کیٹلاگ لوڈ نہیں ہو سکا۔",
   "portal.retry": "دوبارہ کوشش کریں",
-  "portal.fallback": "ترجمہ دستیاب نہیں۔ انگریزی دکھائی جا رہی ہے۔"
+  "portal.fallback": "ترجمہ دستیاب نہیں۔ انگریزی دکھائی جا رہی ہے۔",
+  "portal.initiative": "اوپن سورس رسائی کا منصوبہ",
+  "portal.headline": "اطمینان سے کھیلیں۔",
+  "portal.mission": "ہم مختلف گیمز کے لیے بصری فلٹر بناتے ہیں تاکہ کھلاڑی پریشان کن مواد سے بچ سکیں۔",
+  "portal.browse": "موڈز دیکھیں",
+  "portal.library": "موڈ لائبریری",
+  "portal.roadmap": "گیم انجن روڈمیپ",
+  "portal.available": "دستیاب",
+  "portal.planned": "منصوبہ بند"
 }

@@ -40,5 +40,13 @@
   "portal.template": "Šablon moda",
   "portal.error": "Učitavanje kataloga nije uspelo.",
   "portal.retry": "Pokušaj ponovo",
-  "portal.fallback": "Prevod nije dostupan. Prikazuje se engleski tekst."
+  "portal.fallback": "Prevod nije dostupan. Prikazuje se engleski tekst.",
+  "portal.initiative": "Open-source projekat pristupačnosti",
+  "portal.headline": "Igrajte bez brige.",
+  "portal.mission": "Pravimo vizuelne filtere za različite igre kako bi igrači mogli da izbegnu uznemirujući sadržaj.",
+  "portal.browse": "Pregledaj modove",
+  "portal.library": "Biblioteka modova",
+  "portal.roadmap": "Plan podrške za endžine",
+  "portal.available": "Dostupno",
+  "portal.planned": "Planirano"
 }

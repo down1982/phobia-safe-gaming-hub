@@ -40,5 +40,13 @@
   "portal.template": "Modely mod",
   "portal.error": "Tsy afaka nampiditra ny katalaogy.",
   "portal.retry": "Andramo indray",
-  "portal.fallback": "Tsy misy ny fandikan-teny. Ny lahatsoratra anglisy no aseho."
+  "portal.fallback": "Tsy misy ny fandikan-teny. Ny lahatsoratra anglisy no aseho.",
+  "portal.initiative": "Tetikasa fahafahana miditra misokatra kaody",
+  "portal.headline": "Milalaova am-pitoniana.",
+  "portal.mission": "Mamorona sivana hita maso ho an’ny lalao samihafa izahay mba hahafahan’ny mpilalao misoroka votoaty mampitebiteby.",
+  "portal.browse": "Hijery mods",
+  "portal.library": "Tranombokin’ny mods",
+  "portal.roadmap": "Drafitry ny motera lalao",
+  "portal.available": "Azo ampiasaina",
+  "portal.planned": "Kasaina"
 }

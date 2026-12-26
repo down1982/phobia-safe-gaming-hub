@@ -40,5 +40,13 @@
   "portal.template": "Plantilla de mod",
   "portal.error": "No s’ha pogut carregar el catàleg.",
   "portal.retry": "Torna-ho a provar",
-  "portal.fallback": "Traducció no disponible. Es mostra en anglès."
+  "portal.fallback": "Traducció no disponible. Es mostra en anglès.",
+  "portal.initiative": "Project d’accessibilitat de codi obert",
+  "portal.headline": "Juga amb tranquil·litat.",
+  "portal.mission": "Creem filtres visuals per a diversos jocs perquè els jugadors puguin evitar contingut angoixant.",
+  "portal.browse": "Explora els mods",
+  "portal.library": "Biblioteca de mods",
+  "portal.roadmap": "Full de ruta dels motors",
+  "portal.available": "Disponible",
+  "portal.planned": "Previst"
 }

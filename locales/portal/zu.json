@@ -40,5 +40,13 @@
   "portal.template": "Isifanekiso se-mod",
   "portal.error": "Ayikwazanga ukulayisha ikhathalogi.",
   "portal.retry": "Zama futhi",
-  "portal.fallback": "Ukuhumusha akutholakali. Kuboniswa umbhalo wesiNgisi."
+  "portal.fallback": "Ukuhumusha akutholakali. Kuboniswa umbhalo wesiNgisi.",
+  "portal.initiative": "Iphrojekthi yokufinyeleleka enekhodi evulekile",
+  "portal.headline": "Dlala ngokuthula.",
+  "portal.mission": "Sakha izihlungi ezibonakalayo zemidlalo ehlukahlukene ukuze abadlali bagweme okuqukethwe okuphazamisayo.",
+  "portal.browse": "Phequlula ama-mod",
+  "portal.library": "Umtapo wama-mod",
+  "portal.roadmap": "Uhlelo lwezinjini zemidlalo",
+  "portal.available": "Kuyatholakala",
+  "portal.planned": "Kuhleliwe"
 }

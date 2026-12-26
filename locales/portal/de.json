@@ -40,5 +40,13 @@
   "portal.template": "Mod-Vorlage",
   "portal.error": "Katalog konnte nicht geladen werden.",
   "portal.retry": "Erneut versuchen",
-  "portal.fallback": "Übersetzung nicht verfügbar. Englisch wird angezeigt."
+  "portal.fallback": "Übersetzung nicht verfügbar. Englisch wird angezeigt.",
+  "portal.initiative": "Open-Source-Projekt für Barrierefreiheit",
+  "portal.headline": "Spiel unbeschwert.",
+  "portal.mission": "Wir entwickeln visuelle Filter für verschiedene Spiele, damit Spieler belastende Inhalte vermeiden können.",
+  "portal.browse": "Mods entdecken",
+  "portal.library": "Mod-Bibliothek",
+  "portal.roadmap": "Roadmap für Spiel-Engines",
+  "portal.available": "Verfügbar",
+  "portal.planned": "Geplant"
 }

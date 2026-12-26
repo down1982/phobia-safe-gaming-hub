@@ -40,5 +40,13 @@
   "portal.template": "Predloga moda",
   "portal.error": "Kataloga ni bilo mogoče naložiti.",
   "portal.retry": "Poskusi znova",
-  "portal.fallback": "Prevod ni na voljo. Prikazano je angleško besedilo."
+  "portal.fallback": "Prevod ni na voljo. Prikazano je angleško besedilo.",
+  "portal.initiative": "Odprtokodni projekt dostopnosti",
+  "portal.headline": "Igrajte brez skrbi.",
+  "portal.mission": "Ustvarjamo vizualne filtre za različne igre, da se igralci lahko izognejo vznemirljivi vsebini.",
+  "portal.browse": "Brskaj po modih",
+  "portal.library": "Knjižnica modov",
+  "portal.roadmap": "Načrt podpore za pogone",
+  "portal.available": "Na voljo",
+  "portal.planned": "Načrtovano"
 }

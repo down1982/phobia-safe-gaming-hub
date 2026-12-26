@@ -40,5 +40,13 @@
   "portal.template": "Viðbótasniðmát",
   "portal.error": "Ekki tókst að hlaða vörulistanum.",
   "portal.retry": "Reyna aftur",
-  "portal.fallback": "Þýðing ekki tiltæk. Sýni ensku."
+  "portal.fallback": "Þýðing ekki tiltæk. Sýni ensku.",
+  "portal.initiative": "Opinn hugbúnaður fyrir aðgengi",
+  "portal.headline": "Spilaðu með hugarró.",
+  "portal.mission": "Við búum til sjónrænar síur fyrir ólíka leiki svo spilarar geti forðast krefjandi efni.",
+  "portal.browse": "Skoða viðbætur",
+  "portal.library": "Viðbótasafn",
+  "portal.roadmap": "Vegvísir leikjavéla",
+  "portal.available": "Tiltækt",
+  "portal.planned": "Áætlað"
 }

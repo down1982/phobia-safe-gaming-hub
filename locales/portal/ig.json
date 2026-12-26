@@ -40,5 +40,13 @@
   "portal.template": "Ụdị mod",
   "portal.error": "Enweghị ike ibudata ndepụta ahụ.",
   "portal.retry": "Nwaa ọzọ",
-  "portal.fallback": "Ntụgharị asụsụ adịghị. A na-egosi Bekee."
+  "portal.fallback": "Ntụgharị asụsụ adịghị. A na-egosi Bekee.",
+  "portal.initiative": "Ọrụ nnweta nwere koodu mepere emepe",
+  "portal.headline": "Jiri obi iru ala gwuo egwu.",
+  "portal.mission": "Anyị na-arụ ihe nzacha anya maka egwuregwu dị iche iche ka ndị egwuregwu nwee ike izere ọdịnaya na-akpasu iwe.",
+  "portal.browse": "Lelee mods",
+  "portal.library": "Ọba akwụkwọ mods",
+  "portal.roadmap": "Atụmatụ injin egwuregwu",
+  "portal.available": "Dị",
+  "portal.planned": "E mere atụmatụ"
 }

@@ -40,5 +40,13 @@
   "portal.template": "મોડ નમૂનો",
   "portal.error": "કૅટલૉગ લોડ થઈ શક્યું નહીં.",
   "portal.retry": "ફરી પ્રયાસ કરો",
-  "portal.fallback": "અનુવાદ ઉપલબ્ધ નથી. અંગ્રેજી બતાવાય છે."
+  "portal.fallback": "અનુવાદ ઉપલબ્ધ નથી. અંગ્રેજી બતાવાય છે.",
+  "portal.initiative": "ઓપન-સોર્સ ઍક્સેસિબિલિટી પ્રોજેક્ટ",
+  "portal.headline": "નિઃચિંતા થઈને રમો.",
+  "portal.mission": "ખેલાડીઓ અસ્વસ્થ કરતી સામગ્રી ટાળી શકે તે માટે અમે વિવિધ ગેમ્સ માટે દૃશ્ય ફિલ્ટર બનાવીએ છીએ.",
+  "portal.browse": "મોડ્સ જુઓ",
+  "portal.library": "મોડ લાઇબ્રેરી",
+  "portal.roadmap": "ગેમ એન્જિન રોડમેપ",
+  "portal.available": "ઉપલબ્ધ",
+  "portal.planned": "આયોજિત"
 }

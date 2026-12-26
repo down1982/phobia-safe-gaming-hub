@@ -4,7 +4,7 @@ const $ = selector => document.querySelector(selector);
 const repo = 'https://github.com/down1982/phobia-safe-gaming-hub';
 const root = new URL(import.meta.url).pathname.endsWith('/portal/app.js') ? '../' : './';
 const localeCache = new Map();
-let catalog, languages, categories, current, english, strings, revision = 0;
+let catalog, engines, languages, categories, current, english, strings, revision = 0;
 const expanded = new Set();
 
 async function json(file) {
@@ -60,13 +60,15 @@ async function switchLanguage(choice, remember = false) {
   if (remember) prefer(choice && actual === selected ? selected : null);
   document.documentElement.lang = actual;
   document.documentElement.dir = current.dir || 'ltr';
-  document.title = t('title') + ' · ' + t('brand');
-  $('meta[name="description"]').content = t('tagline');
+  document.title = t('brand') + ' · ' + t('initiative');
+  $('meta[name="description"]').content = t('mission');
   $('#notice').hidden = actual === selected;
   $('#langName').textContent = current.name;
   $('#langButton').title = t('language') + ' · ' + current.name;
   $('#contribute').href = repo + '/blob/main/CONTRIBUTING' + (actual.startsWith('zh') ? '.zh-CN' : '') + '.md';
+  $('#footerContribute').href = $('#contribute').href;
   translate(document);
+  renderEngines();
   updateCategories();
   renderGames();
 }
@@ -82,7 +84,63 @@ function updateCategories() {
 }
 
 function gameTitle(game) {
-  return strings[game.titleKey] || game.titleEn;
+  return strings[game.titleKey] || (current.tag.startsWith('zh') && game.titleZh) || game.titleEn;
+}
+
+function renderEngines() {
+  const list = $('#engines');
+  list.replaceChildren();
+  for (const engine of engines) {
+    const row = $('#engine').content.firstElementChild.cloneNode(true);
+    row.href = repo + '/tree/main/adapters/' + encodeURIComponent(engine.path);
+    row.querySelector('bdi').textContent = engine.name;
+    row.querySelector('small').textContent = engine.adapter;
+    row.querySelector('.status').textContent = t(engine.status);
+    row.classList.toggle('ready', engine.status === 'available');
+    translate(row);
+    list.append(row);
+  }
+}
+
+function selectTab(panel, focus = false) {
+  const showEngines = panel === 'engines';
+  $('.tools').hidden = showEngines;
+  for (const tab of document.querySelectorAll('[role=tab]')) {
+    const id = tab.getAttribute('aria-controls');
+    const selected = id === panel;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    document.getElementById(id).hidden = !selected;
+    if (focus && selected) tab.focus({ preventScroll:true });
+  }
+}
+
+function wireDirectory() {
+  const syncHash = () => selectTab(location.hash === '#engines' ? 'engines' : 'mods');
+  syncHash();
+  window.addEventListener('hashchange', syncHash);
+  for (const tab of document.querySelectorAll('[role=tab]')) {
+    tab.onclick = () => {
+      const id = tab.getAttribute('aria-controls');
+      selectTab(id, true);
+      history.replaceState(null, '', '#' + id);
+    };
+    tab.onkeydown = event => {
+      if (!['ArrowRight','ArrowLeft','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      const other = tab.id === 'tab-mods' ? 'engines' : 'mods';
+      const next = event.key === 'Home' ? 'mods' : event.key === 'End' ? 'engines' : other;
+      $('#tab-' + next).click();
+    };
+  }
+  $('#browse').onclick = event => {
+    event.preventDefault();
+    selectTab('mods');
+    history.replaceState(null, '', '#mods');
+    $('#query').focus({preventScroll:true});
+    $('#directory').scrollIntoView({block:'start'});
+  };
+  if (['#mods', '#engines'].includes(location.hash)) $('#directory').scrollIntoView({block:'start'});
 }
 
 function renderGames() {
@@ -101,17 +159,33 @@ function renderGames() {
     const el = key => card.querySelector(key);
     el('h2 bdi').textContent = gameTitle(game);
     el('.version bdi').textContent = 'v' + game.version;
+    el('.version').setAttribute('aria-label', t('release') + ' · v' + game.version);
     el('.verified').hidden = game.status !== 'verified';
     el('.summary').textContent = strings[game.summaryKey] || english?.[game.summaryKey] || '';
-    el('.platform').textContent = game.platform;
-    el('.loader-name').textContent = game.loader;
+    for (const [key, value] of [['platform',game.platform], ['loader-name',game.loader]]) {
+      el('.' + key).hidden = !value;
+      el('.' + key).textContent = value || '';
+    }
     el('.code').textContent = game.categories.map(id => categories.find(c => c.code === id)?.shortCode || id).join(' · ');
     for (const [key, href] of Object.entries({zip:game.standaloneUrl, fomod:game.fomodUrl,
-      source:game.repoUrl, release:game.repoUrl + '/releases/tag/v' + game.version})) {
+      source:game.repoUrl, release:game.repoUrl && game.repoUrl + '/releases/tag/v' + game.version})) {
       const link = el('.' + key);
       if (!href || !href.startsWith('https://github.com/')) { link.hidden = true; continue; }
       link.href = href;
     }
+    el('.release').title = t('release');
+    el('.notes').href = el('.release').href;
+    el('.notes').hidden = el('.release').hidden;
+    for (const step of card.querySelectorAll('[data-step]')) {
+      const key = game.guideKeys?.[step.dataset.step];
+      step.textContent = strings[key] || english?.[key] || '';
+      step.hidden = !step.textContent;
+    }
+    for (const method of card.querySelectorAll('.methods > div')) {
+      method.hidden = method.querySelector('p').hidden;
+    }
+    el('.methods').hidden = !el('.methods > div:not([hidden])');
+    el('.summary').hidden = !el('.summary').textContent;
     el('.zip').title = t('manual');
     el('.fomod').title = t('manager');
     const guide = el('.guide'), instructions = el('.instructions');
@@ -218,6 +292,7 @@ function submit(event) {
 }
 
 function wire() {
+  wireDirectory();
   $('#query').oninput = renderGames;
   $('#categories').onchange = renderGames;
   $('#clear').onclick = () => {
@@ -253,12 +328,14 @@ async function init() {
     languages = available.value;
     categories = cats.value?.categories || [];
     catalog = games.value?.games || [];
+    engines = games.value?.engines || [];
     const requested = new URLSearchParams(location.search).get('lang');
     await switchLanguage(requested || readPreference());
     if (!categories.length || !games.value) throw new Error('catalog');
-    wire();
     $('nav').hidden = false;
     $('#content').hidden = false;
+    $('#loading').hidden = true;
+    wire();
   } catch (error) {
     console.error(error);
     $('#fault').hidden = false;

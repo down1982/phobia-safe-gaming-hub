@@ -40,5 +40,13 @@
   "portal.template": "Model mod-i",
   "portal.error": "Katalogu nuk u ngarkua dot.",
   "portal.retry": "Provo përsëri",
-  "portal.fallback": "Përkthimi nuk ofrohet. Po shfaqet anglishtja."
+  "portal.fallback": "Përkthimi nuk ofrohet. Po shfaqet anglishtja.",
+  "portal.initiative": "Projekt me burim të hapur për aksesueshmërinë",
+  "portal.headline": "Luaj i qetë.",
+  "portal.mission": "Krijojmë filtra pamorë për lojëra të ndryshme, që lojtarët të shmangin përmbajtjen shqetësuese.",
+  "portal.browse": "Shfleto mod-et",
+  "portal.library": "Biblioteka e mod-eve",
+  "portal.roadmap": "Harta rrugore e motorëve të lojës",
+  "portal.available": "Në dispozicion",
+  "portal.planned": "I planifikuar"
 }

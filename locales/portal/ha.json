@@ -40,5 +40,13 @@
   "portal.template": "Samfurin mod",
   "portal.error": "An kasa loda kundin.",
   "portal.retry": "Sake gwadawa",
-  "portal.fallback": "Ba a sami fassara ba. Ana nuna Turanci."
+  "portal.fallback": "Ba a sami fassara ba. Ana nuna Turanci.",
+  "portal.initiative": "Aikin samun dama mai buɗaɗɗen tushe",
+  "portal.headline": "Yi wasa cikin kwanciyar hankali.",
+  "portal.mission": "Muna gina matatun gani don wasanni daban-daban domin ’yan wasa su guji abubuwan da ke tayar da hankali.",
+  "portal.browse": "Duba mods",
+  "portal.library": "Laburaren mods",
+  "portal.roadmap": "Tsarin injinan wasanni",
+  "portal.available": "Akwai",
+  "portal.planned": "An tsara"
 }

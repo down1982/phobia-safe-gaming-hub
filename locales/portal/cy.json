@@ -40,5 +40,13 @@
   "portal.template": "Templed mod",
   "portal.error": "Methwyd llwytho’r catalog.",
   "portal.retry": "Rhoi cynnig arall arni",
-  "portal.fallback": "Nid yw’r cyfieithiad ar gael. Yn dangos Saesneg."
+  "portal.fallback": "Nid yw’r cyfieithiad ar gael. Yn dangos Saesneg.",
+  "portal.initiative": "Prosiect hygyrchedd cod agored",
+  "portal.headline": "Chwaraewch gyda thawelwch meddwl.",
+  "portal.mission": "Rydym yn creu hidlwyr gweledol ar gyfer gemau gwahanol er mwyn helpu chwaraewyr i osgoi cynnwys trallodus.",
+  "portal.browse": "Pori modiau",
+  "portal.library": "Llyfrgell modiau",
+  "portal.roadmap": "Map ffordd peiriannau gemau",
+  "portal.available": "Ar gael",
+  "portal.planned": "Wedi’i gynllunio"
 }

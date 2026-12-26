@@ -40,5 +40,13 @@
   "portal.template": "ਮੋਡ ਨਮੂਨਾ",
   "portal.error": "ਕੈਟਾਲਾਗ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ।",
   "portal.retry": "ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
-  "portal.fallback": "ਅਨੁਵਾਦ ਉਪਲਬਧ ਨਹੀਂ। ਅੰਗਰੇਜ਼ੀ ਦਿਖਾਈ ਜਾ ਰਹੀ ਹੈ।"
+  "portal.fallback": "ਅਨੁਵਾਦ ਉਪਲਬਧ ਨਹੀਂ। ਅੰਗਰੇਜ਼ੀ ਦਿਖਾਈ ਜਾ ਰਹੀ ਹੈ।",
+  "portal.initiative": "ਓਪਨ-ਸੋਰਸ ਪਹੁੰਚਯੋਗਤਾ ਪ੍ਰੋਜੈਕਟ",
+  "portal.headline": "ਬੇਫ਼ਿਕਰ ਹੋ ਕੇ ਖੇਡੋ।",
+  "portal.mission": "ਖਿਡਾਰੀ ਪਰੇਸ਼ਾਨ ਕਰਨ ਵਾਲੀ ਸਮੱਗਰੀ ਤੋਂ ਬਚ ਸਕਣ, ਇਸ ਲਈ ਅਸੀਂ ਵੱਖ-ਵੱਖ ਗੇਮਾਂ ਲਈ ਦ੍ਰਿਸ਼ਟੀ ਫਿਲਟਰ ਬਣਾਉਂਦੇ ਹਾਂ।",
+  "portal.browse": "ਮੋਡ ਵੇਖੋ",
+  "portal.library": "ਮੋਡ ਲਾਇਬ੍ਰੇਰੀ",
+  "portal.roadmap": "ਗੇਮ ਇੰਜਣ ਰੋਡਮੈਪ",
+  "portal.available": "ਉਪਲਬਧ",
+  "portal.planned": "ਯੋਜਨਾਬੱਧ"
 }

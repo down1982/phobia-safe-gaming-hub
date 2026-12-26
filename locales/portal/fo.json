@@ -40,5 +40,13 @@
   "portal.template": "Mod snið",
   "portal.error": "Katalogið kundi ikki lesast inn.",
   "portal.retry": "Royn aftur",
-  "portal.fallback": "Týðing er ikki tøk. Vísir enskt."
+  "portal.fallback": "Týðing er ikki tøk. Vísir enskt.",
+  "portal.initiative": "Open source atkomuligar verkætlan",
+  "portal.headline": "Spæl við friði í huga.",
+  "portal.mission": "Vit gera sjónlig filter til ymisk spøl, so leikarar kunnu sleppa undan tyngjandi innihaldi.",
+  "portal.browse": "Kanna mods",
+  "portal.library": "Modsavn",
+  "portal.roadmap": "Vegleiðing fyri spælmotorar",
+  "portal.available": "Tøkt",
+  "portal.planned": "Ætlað"
 }

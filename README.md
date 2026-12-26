@@ -2,11 +2,11 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-Zero-contact visual filter mods — install safely without seeing triggers.
+We build open-source visual filters for different games so players can avoid distressing content. Players can request a game, and developers can contribute engine adapters and rule packs.
 
-- **Portal**: <https://down1982.github.io/phobia-safe-gaming-hub/>
-- **Game #0**: [For The King — FTK-TargetEntityFilter](https://github.com/down1982/FTK-TargetEntityFilter)
-- **Mod Template**: [open-mod-template](https://github.com/down1982/open-mod-template)
+[Visit the hub](https://down1982.github.io/phobia-safe-gaming-hub/) · [Mod library](https://down1982.github.io/phobia-safe-gaming-hub/#mods) · [Engine roadmap](https://down1982.github.io/phobia-safe-gaming-hub/#engines) · [Contribute](CONTRIBUTING.md)
+
+A Unity Mono adapter is available. Unreal Engine and Godot support is planned. Each game still needs its own integration and testing.
 
 ## Website languages and downloads
 
@@ -14,7 +14,7 @@ Zero-contact visual filter mods — install safely without seeing triggers.
 
 The portal offers 104 language and regional options. Use the globe to search by native name, English name or language tag. A link such as `?lang=ja` overrides the current visit. Manual selection is saved locally. Choose “Use browser language” to reset. English is the fallback. AI-assisted translations are open to native-speaker review.
 
-For The King (first game) v1.2.0 offers a manual ZIP and a FOMOD installer. The in-game mod supports English and Simplified Chinese. Expand the installation guide on the game card. Categories use neutral codes only.
+Our first project, [For The King](https://github.com/down1982/FTK-TargetEntityFilter) v1.2.0, offers a manual ZIP and a FOMOD installer. The in-game mod supports English and Simplified Chinese. Expand the installation guide in each directory entry. Categories use neutral codes only.
 
 ## Structure
 | Path | Purpose |

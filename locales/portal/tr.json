@@ -40,5 +40,13 @@
   "portal.template": "Mod şablonu",
   "portal.error": "Katalog yüklenemedi.",
   "portal.retry": "Yeniden dene",
-  "portal.fallback": "Çeviri kullanılamıyor. İngilizce metin gösteriliyor."
+  "portal.fallback": "Çeviri kullanılamıyor. İngilizce metin gösteriliyor.",
+  "portal.initiative": "Açık kaynaklı erişilebilirlik projesi",
+  "portal.headline": "İçiniz rahat oynayın.",
+  "portal.mission": "Oyuncuların rahatsız edici içerikten kaçınabilmesi için farklı oyunlara görsel filtreler geliştiriyoruz.",
+  "portal.browse": "Modlara göz at",
+  "portal.library": "Mod kitaplığı",
+  "portal.roadmap": "Oyun motoru yol haritası",
+  "portal.available": "Kullanılabilir",
+  "portal.planned": "Planlandı"
 }

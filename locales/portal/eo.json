@@ -40,5 +40,13 @@
   "portal.template": "Mod-ŝablono",
   "portal.error": "Ne eblis ŝargi la katalogon.",
   "portal.retry": "Reprovi",
-  "portal.fallback": "Traduko ne disponeblas. Montrata estas la angla."
+  "portal.fallback": "Traduko ne disponeblas. Montrata estas la angla.",
+  "portal.initiative": "Malfermfonta alirebleca projekto",
+  "portal.headline": "Ludu trankvile.",
+  "portal.mission": "Ni kreas vidajn filtrilojn por diversaj ludoj, por ke ludantoj povu eviti afliktajn enhavojn.",
+  "portal.browse": "Foliumi modifojn",
+  "portal.library": "Biblioteko de modifoj",
+  "portal.roadmap": "Plano pri ludmotoroj",
+  "portal.available": "Disponebla",
+  "portal.planned": "Planita"
 }

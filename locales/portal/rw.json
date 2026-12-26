@@ -40,5 +40,13 @@
   "portal.template": "Imiterere ya mod",
   "portal.error": "Ntibyashobotse gufungura urutonde.",
   "portal.retry": "Ongera ugerageze",
-  "portal.fallback": "Ubuhinduzi ntibuboneka. Herekanwa inyandiko y’Icyongereza."
+  "portal.fallback": "Ubuhinduzi ntibuboneka. Herekanwa inyandiko y’Icyongereza.",
+  "portal.initiative": "Umushinga ufasha abantu ufite inkomoko ifunguye",
+  "portal.headline": "Kina ufite umutuzo.",
+  "portal.mission": "Dukora muyunguruzi igaragara y’imikino itandukanye kugira ngo abakina birinde ibibabangamira.",
+  "portal.browse": "Reba mods",
+  "portal.library": "Isomero rya mods",
+  "portal.roadmap": "Gahunda za moteri z’imikino",
+  "portal.available": "Birahari",
+  "portal.planned": "Byateganyijwe"
 }

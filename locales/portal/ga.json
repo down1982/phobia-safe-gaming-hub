@@ -40,5 +40,13 @@
   "portal.template": "Teimpléad mod",
   "portal.error": "Níorbh fhéidir an chatalóg a luchtú.",
   "portal.retry": "Bain triail eile as",
-  "portal.fallback": "Níl an t-aistriúchán ar fáil. Taispeántar Béarla."
+  "portal.fallback": "Níl an t-aistriúchán ar fáil. Taispeántar Béarla.",
+  "portal.initiative": "Tionscadal inrochtaineachta foinse oscailte",
+  "portal.headline": "Imir go suaimhneach.",
+  "portal.mission": "Cruthaímid scagairí amhairc do chluichí éagsúla ionas gur féidir le himreoirí ábhar suaiteach a sheachaint.",
+  "portal.browse": "Brabhsáil modhnuithe",
+  "portal.library": "Leabharlann modhnuithe",
+  "portal.roadmap": "Treochlár na n-inneall cluiche",
+  "portal.available": "Ar fáil",
+  "portal.planned": "Beartaithe"
 }

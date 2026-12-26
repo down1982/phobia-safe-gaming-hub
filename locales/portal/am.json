@@ -40,5 +40,13 @@
   "portal.template": "የሞድ አብነት",
   "portal.error": "ካታሎጉን መጫን አልተቻለም።",
   "portal.retry": "እንደገና ሞክር",
-  "portal.fallback": "ትርጉሙ የለም። የእንግሊዝኛ ጽሑፍ እየታየ ነው።"
+  "portal.fallback": "ትርጉሙ የለም። የእንግሊዝኛ ጽሑፍ እየታየ ነው።",
+  "portal.initiative": "የክፍት ምንጭ ተደራሽነት ፕሮጀክት",
+  "portal.headline": "በሰላም ይጫወቱ።",
+  "portal.mission": "ተጫዋቾች የሚረብሽ ይዘትን እንዳያዩ ለተለያዩ ጨዋታዎች የምስል ማጣሪያዎችን እንሠራለን።",
+  "portal.browse": "ሞዶችን ይመልከቱ",
+  "portal.library": "የሞድ ቤተ-መጻሕፍት",
+  "portal.roadmap": "የጨዋታ ሞተር ዕቅድ",
+  "portal.available": "ይገኛል",
+  "portal.planned": "የታቀደ"
 }

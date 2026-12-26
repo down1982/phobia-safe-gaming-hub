@@ -40,5 +40,13 @@
   "portal.template": "Plantilla de mod",
   "portal.error": "No se pudo cargar el catálogo.",
   "portal.retry": "Reintentar",
-  "portal.fallback": "Traducción no disponible. Se muestra el inglés."
+  "portal.fallback": "Traducción no disponible. Se muestra el inglés.",
+  "portal.initiative": "Proyecto de accesibilidad de código abierto",
+  "portal.headline": "Juega con tranquilidad.",
+  "portal.mission": "Creamos filtros visuales para distintos juegos para que cada jugador pueda evitar contenido angustioso.",
+  "portal.browse": "Explorar mods",
+  "portal.library": "Biblioteca de mods",
+  "portal.roadmap": "Hoja de ruta de motores",
+  "portal.available": "Disponible",
+  "portal.planned": "Previsto"
 }

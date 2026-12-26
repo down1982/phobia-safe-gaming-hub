@@ -40,5 +40,13 @@
   "portal.template": "모드 템플릿",
   "portal.error": "카탈로그를 불러오지 못했습니다.",
   "portal.retry": "다시 시도",
-  "portal.fallback": "번역을 사용할 수 없습니다. 영어를 표시합니다."
+  "portal.fallback": "번역을 사용할 수 없습니다. 영어를 표시합니다.",
+  "portal.initiative": "오픈 소스 접근성 프로젝트",
+  "portal.headline": "안심하고 게임을 즐기세요.",
+  "portal.mission": "다양한 게임의 시각 필터를 만들어 플레이어가 불편한 콘텐츠를 피할 수 있도록 합니다.",
+  "portal.browse": "모드 둘러보기",
+  "portal.library": "모드 라이브러리",
+  "portal.roadmap": "게임 엔진 로드맵",
+  "portal.available": "사용 가능",
+  "portal.planned": "예정"
 }

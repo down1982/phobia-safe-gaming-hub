@@ -40,5 +40,13 @@
   "portal.template": "Anakuhi mod",
   "portal.error": "ʻAʻole hiki ke hoʻouka i ka papa inoa.",
   "portal.retry": "E hoʻāʻo hou",
-  "portal.fallback": "ʻAʻole loaʻa ka unuhi. Hōʻike ʻia ka ʻōlelo Pelekania."
+  "portal.fallback": "ʻAʻole loaʻa ka unuhi. Hōʻike ʻia ka ʻōlelo Pelekania.",
+  "portal.initiative": "Papahana kōkua kumu hāmama",
+  "portal.headline": "Pāʻani me ka maluhia o ka manaʻo.",
+  "portal.mission": "Hana mākou i nā kānana ʻike no nā pāʻani like ʻole i hiki i nā mea pāʻani ke pale i nā ʻike hoʻonāukiuki.",
+  "portal.browse": "Nānā i nā mods",
+  "portal.library": "Waihona mods",
+  "portal.roadmap": "Papa hana no nā ʻenekini pāʻani",
+  "portal.available": "Loaʻa",
+  "portal.planned": "Hoʻolālā ʻia"
 }

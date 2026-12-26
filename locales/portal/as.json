@@ -40,5 +40,13 @@
   "portal.template": "মড টেমপ্লেট",
   "portal.error": "কেটেলগ লোড কৰিব পৰা নগ’ল।",
   "portal.retry": "পুনৰ চেষ্টা",
-  "portal.fallback": "অনুবাদ উপলব্ধ নহয়। ইংৰাজী দেখুওৱা হৈছে।"
+  "portal.fallback": "অনুবাদ উপলব্ধ নহয়। ইংৰাজী দেখুওৱা হৈছে।",
+  "portal.initiative": "মুক্ত-উৎস অভিগম্যতা প্ৰকল্প",
+  "portal.headline": "নিশ্চিন্তে খেলক।",
+  "portal.mission": "খেলুৱৈয়ে অস্বস্তিকৰ বিষয়বস্তু এৰাই চলিব পৰাকৈ আমি বিভিন্ন গেমৰ বাবে দৃশ্যমান ফিল্টাৰ তৈয়াৰ কৰোঁ।",
+  "portal.browse": "মড চাওক",
+  "portal.library": "মড লাইব্ৰেৰী",
+  "portal.roadmap": "গেম ইঞ্জিন ৰোডমেপ",
+  "portal.available": "উপলব্ধ",
+  "portal.planned": "পৰিকল্পিত"
 }

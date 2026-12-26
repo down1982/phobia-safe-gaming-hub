@@ -30,7 +30,34 @@
         "為了吾王",
         "フォー・ザ・キング",
         "포더킹"
-      ]
+      ],
+      "guideKeys": {
+        "requirement": "portal.requirement",
+        "zipHelp": "portal.zipHelp",
+        "fomodHelp": "portal.fomodHelp",
+        "check": "portal.check",
+        "modLanguage": "portal.modLanguage"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Unity Mono",
+      "adapter": "BepInEx 5",
+      "status": "available",
+      "path": "unity-bepinex5"
+    },
+    {
+      "name": "Unreal Engine",
+      "adapter": "UE4SS / Pak",
+      "status": "planned",
+      "path": "unreal-ue4ss"
+    },
+    {
+      "name": "Godot",
+      "adapter": "Godot 3 / 4",
+      "status": "planned",
+      "path": "godot"
     }
   ]
 }

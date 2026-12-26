@@ -40,5 +40,13 @@
   "portal.template": "Modi mall",
   "portal.error": "Kataloogi laadimine ebaõnnestus.",
   "portal.retry": "Proovi uuesti",
-  "portal.fallback": "Tõlge pole saadaval. Kuvatakse ingliskeelne tekst."
+  "portal.fallback": "Tõlge pole saadaval. Kuvatakse ingliskeelne tekst.",
+  "portal.initiative": "Avatud lähtekoodiga ligipääsetavusprojekt",
+  "portal.headline": "Mängi rahuliku meelega.",
+  "portal.mission": "Loome eri mängudele visuaalseid filtreid, et mängijad saaksid häirivat sisu vältida.",
+  "portal.browse": "Sirvi mode",
+  "portal.library": "Modikogu",
+  "portal.roadmap": "Mängumootorite tegevuskava",
+  "portal.available": "Saadaval",
+  "portal.planned": "Planeeritud"
 }

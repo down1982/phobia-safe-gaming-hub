@@ -40,5 +40,13 @@
   "portal.template": "ແມ່ແບບມອດ",
   "portal.error": "ໂຫຼດລາຍການບໍ່ໄດ້.",
   "portal.retry": "ລອງອີກຄັ້ງ",
-  "portal.fallback": "ບໍ່ມີຄຳແປ. ກຳລັງສະແດງພາສາອັງກິດ."
+  "portal.fallback": "ບໍ່ມີຄຳແປ. ກຳລັງສະແດງພາສາອັງກິດ.",
+  "portal.initiative": "ໂຄງການການເຂົ້າເຖິງແບບໂອເພນຊອດ",
+  "portal.headline": "ຫຼິ້ນເກມຢ່າງສະບາຍໃຈ.",
+  "portal.mission": "ພວກເຮົາສ້າງຕົວກອງພາບສຳລັບເກມຕ່າງໆ ເພື່ອໃຫ້ຜູ້ຫຼິ້ນຫຼີກລ້ຽງເນື້ອຫາທີ່ລົບກວນໃຈໄດ້.",
+  "portal.browse": "ເບິ່ງມອດ",
+  "portal.library": "ຄັງມອດ",
+  "portal.roadmap": "ແຜນງານຮອງຮັບເອັນຈິນເກມ",
+  "portal.available": "ມີໃຫ້ໃຊ້",
+  "portal.planned": "ວາງແຜນໄວ້"
 }

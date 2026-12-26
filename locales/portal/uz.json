@@ -40,5 +40,13 @@
   "portal.template": "Mod shabloni",
   "portal.error": "Katalogni yuklab bo‘lmadi.",
   "portal.retry": "Qayta urinish",
-  "portal.fallback": "Tarjima mavjud emas. Inglizcha matn ko‘rsatilmoqda."
+  "portal.fallback": "Tarjima mavjud emas. Inglizcha matn ko‘rsatilmoqda.",
+  "portal.initiative": "Ochiq kodli imkoniyatlar loyihasi",
+  "portal.headline": "Xotirjam o‘ynang.",
+  "portal.mission": "O‘yinchilar bezovta qiluvchi mazmundan qochishi uchun turli o‘yinlarga vizual filtrlar yaratamiz.",
+  "portal.browse": "Modlarni ko‘rish",
+  "portal.library": "Modlar kutubxonasi",
+  "portal.roadmap": "O‘yin dvigatellari rejasi",
+  "portal.available": "Mavjud",
+  "portal.planned": "Rejalashtirilgan"
 }

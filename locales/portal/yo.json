@@ -40,5 +40,13 @@
   "portal.template": "Àpẹẹrẹ móòdù",
   "portal.error": "A kò lè gbé àkójọ náà wọlé.",
   "portal.retry": "Tún gbìyànjú",
-  "portal.fallback": "Ìtumọ̀ kò sí. A ń fi ọ̀rọ̀ Gẹ̀ẹ́sì hàn."
+  "portal.fallback": "Ìtumọ̀ kò sí. A ń fi ọ̀rọ̀ Gẹ̀ẹ́sì hàn.",
+  "portal.initiative": "Iṣẹ́ ìrọ̀rùn ìlò orísun-ṣíṣi",
+  "portal.headline": "Ṣeré láìsí àníyàn.",
+  "portal.mission": "A ń ṣe àlẹ̀mọ́ ojú fún onírúurú eré kí àwọn tó ń ṣeré lè yẹra fún àkóónú tó ń kó ìbànújẹ́ báni.",
+  "portal.browse": "Wo àwọn móòdù",
+  "portal.library": "Ilé-ìkàwé móòdù",
+  "portal.roadmap": "Ètò àwọn ẹ̀rọ eré",
+  "portal.available": "Wà nílẹ̀",
+  "portal.planned": "A ti ṣètò"
 }

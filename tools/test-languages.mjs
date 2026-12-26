@@ -29,9 +29,27 @@ for (const match of read('portal/app.js').matchAll(/\bt\('([^']+)'\)/g)) {
   assert.ok(strings['portal.' + match[1]], match[1]);
 }
 const codes = new Set(JSON.parse(read('catalog/categories.json')).categories.map(c => c.code));
-for (const game of JSON.parse(read('catalog/games.json')).games) {
+const {games, engines} = JSON.parse(read('catalog/games.json'));
+const steps = new Set(Array.from(html.matchAll(/data-step="([^"]+)"/g), match => match[1]));
+const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('<div class="wrap workspace"'));
+assert.ok(hero.includes('data-t="mission"') && hero.includes('data-t="browse"'));
+assert.doesNotMatch(hero, /data-t="game"|class="download|id="results"|<article/);
+assert.equal(new Set(games.map(game => game.id)).size, games.length);
+for (const game of games) {
+  assert.ok(!hero.includes(game.titleEn), 'Keep individual titles in the directory');
+  for (const [step,key] of Object.entries(game.guideKeys ?? {})) {
+    assert.ok(steps.has(step), step);
+    assert.ok(strings[key], key);
+  }
   if (game.titleKey) assert.ok(strings[game.titleKey]);
   if (game.summaryKey) assert.ok(strings[game.summaryKey]);
   for (const code of game.categories) assert.ok(codes.has(code));
 }
-console.log('Language negotiation, search and portal key checks passed.');
+assert.equal(new Set(engines.map(engine => engine.path)).size, engines.length);
+for (const engine of engines) {
+  assert.match(engine.path, /^[a-z0-9-]+$/);
+  assert.ok(read('adapters/' + engine.path + '/README.md').trim());
+  assert.ok(['available', 'planned'].includes(engine.status));
+  assert.ok(strings['portal.' + engine.status]);
+}
+console.log('Language, search, platform, game guide and engine roadmap checks passed.');

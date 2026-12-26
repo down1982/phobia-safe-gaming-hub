@@ -40,5 +40,13 @@
   "portal.template": "Modifikacijos šablonas",
   "portal.error": "Nepavyko įkelti katalogo.",
   "portal.retry": "Bandyti dar kartą",
-  "portal.fallback": "Vertimas nepasiekiamas. Rodomas tekstas anglų kalba."
+  "portal.fallback": "Vertimas nepasiekiamas. Rodomas tekstas anglų kalba.",
+  "portal.initiative": "Atvirojo kodo prieinamumo projektas",
+  "portal.headline": "Žaiskite ramiai.",
+  "portal.mission": "Kuriame įvairių žaidimų vaizdinius filtrus, kad žaidėjai galėtų išvengti trikdančio turinio.",
+  "portal.browse": "Naršyti modifikacijas",
+  "portal.library": "Modifikacijų biblioteka",
+  "portal.roadmap": "Žaidimų variklių planas",
+  "portal.available": "Prieinama",
+  "portal.planned": "Suplanuota"
 }

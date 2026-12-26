@@ -40,5 +40,13 @@
   "portal.template": "قالب تعديل",
   "portal.error": "تعذّر تحميل الفهرس.",
   "portal.retry": "إعادة المحاولة",
-  "portal.fallback": "الترجمة غير متاحة. يجري عرض الإنجليزية."
+  "portal.fallback": "الترجمة غير متاحة. يجري عرض الإنجليزية.",
+  "portal.initiative": "مشروع إتاحة مفتوح المصدر",
+  "portal.headline": "العب براحة بال.",
+  "portal.mission": "نطوّر مرشحات مرئية لألعاب مختلفة كي يتجنب اللاعبون المحتوى المزعج.",
+  "portal.browse": "تصفّح التعديلات",
+  "portal.library": "مكتبة التعديلات",
+  "portal.roadmap": "خارطة طريق محركات الألعاب",
+  "portal.available": "متاح",
+  "portal.planned": "مخطط له"
 }

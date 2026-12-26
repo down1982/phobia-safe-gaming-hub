@@ -40,5 +40,13 @@
   "portal.template": "Modèle de mod",
   "portal.error": "Impossible de charger le catalogue.",
   "portal.retry": "Réessayer",
-  "portal.fallback": "Traduction indisponible. Affichage en anglais."
+  "portal.fallback": "Traduction indisponible. Affichage en anglais.",
+  "portal.initiative": "Projet d’accessibilité open source",
+  "portal.headline": "Jouez l’esprit tranquille.",
+  "portal.mission": "Nous créons des filtres visuels pour différents jeux afin que chacun puisse éviter les contenus éprouvants.",
+  "portal.browse": "Parcourir les mods",
+  "portal.library": "Bibliothèque de mods",
+  "portal.roadmap": "Feuille de route des moteurs",
+  "portal.available": "Disponible",
+  "portal.planned": "Prévu"
 }

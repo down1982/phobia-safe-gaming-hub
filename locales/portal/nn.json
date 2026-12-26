@@ -40,5 +40,13 @@
   "portal.template": "Modmal",
   "portal.error": "Klarte ikkje å laste katalogen.",
   "portal.retry": "Prøv på nytt",
-  "portal.fallback": "Omsetjing ikkje tilgjengeleg. Viser engelsk."
+  "portal.fallback": "Omsetjing ikkje tilgjengeleg. Viser engelsk.",
+  "portal.initiative": "Open kjeldekode-prosjekt for tilgjenge",
+  "portal.headline": "Spel med ro i sjela.",
+  "portal.mission": "Vi lagar visuelle filter for ulike spel, slik at spelarar kan unngå belastande innhald.",
+  "portal.browse": "Bla gjennom moddar",
+  "portal.library": "Modbibliotek",
+  "portal.roadmap": "Vegkart for spelmotorar",
+  "portal.available": "Tilgjengeleg",
+  "portal.planned": "Planlagd"
 }

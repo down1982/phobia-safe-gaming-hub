@@ -40,5 +40,13 @@
   "portal.template": "תבנית מוד",
   "portal.error": "טעינת הקטלוג נכשלה.",
   "portal.retry": "ניסיון חוזר",
-  "portal.fallback": "התרגום אינו זמין. מוצגת אנגלית."
+  "portal.fallback": "התרגום אינו זמין. מוצגת אנגלית.",
+  "portal.initiative": "פרויקט נגישות בקוד פתוח",
+  "portal.headline": "לשחק בראש שקט.",
+  "portal.mission": "אנחנו יוצרים מסננים חזותיים למשחקים שונים, כדי ששחקנים יוכלו להימנע מתוכן מטריד.",
+  "portal.browse": "עיון במודים",
+  "portal.library": "ספריית מודים",
+  "portal.roadmap": "מפת דרכים למנועי משחק",
+  "portal.available": "זמין",
+  "portal.planned": "בתכנון"
 }

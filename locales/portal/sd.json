@@ -40,5 +40,13 @@
   "portal.template": "موڊ نمونو",
   "portal.error": "فهرست لوڊ نه ٿي سگهي.",
   "portal.retry": "ٻيهر ڪوشش ڪريو",
-  "portal.fallback": "ترجمو موجود ناهي. انگريزي ڏيکاري پئي وڃي."
+  "portal.fallback": "ترجمو موجود ناهي. انگريزي ڏيکاري پئي وڃي.",
+  "portal.initiative": "اوپن سورس رسائي جو منصوبو",
+  "portal.headline": "بي فڪر ٿي کيڏو.",
+  "portal.mission": "اسان مختلف راندين لاءِ بصري فلٽر ٺاهيون ٿا ته رانديگر پريشان ڪندڙ مواد کان بچي سگهن.",
+  "portal.browse": "موڊ ڏسو",
+  "portal.library": "موڊ لائبريري",
+  "portal.roadmap": "گيم انجڻ روڊميپ",
+  "portal.available": "موجود",
+  "portal.planned": "رٿيل"
 }

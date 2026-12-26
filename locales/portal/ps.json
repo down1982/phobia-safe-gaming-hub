@@ -40,5 +40,13 @@
   "portal.template": "د موډ بېلګه",
   "portal.error": "کتلاګ نه شو پرانیستلای.",
   "portal.retry": "بیا هڅه وکړئ",
-  "portal.fallback": "ژباړه نشته. انګلیسي ښودل کېږي."
+  "portal.fallback": "ژباړه نشته. انګلیسي ښودل کېږي.",
+  "portal.initiative": "د خلاصې سرچینې د لاسرسي پروژه",
+  "portal.headline": "په ډاډه زړه لوبه وکړئ.",
+  "portal.mission": "موږ د بېلابېلو لوبو لپاره بصري فلټرونه جوړوو، څو لوبغاړي له ځورونکي منځپانګې ډډه وکړي.",
+  "portal.browse": "موډونه وګورئ",
+  "portal.library": "د موډونو کتابتون",
+  "portal.roadmap": "د لوبې انجنونو نقشه",
+  "portal.available": "شتون لري",
+  "portal.planned": "پلان شوی"
 }

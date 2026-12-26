@@ -40,5 +40,13 @@
   "portal.template": "Modsjabloon",
   "portal.error": "Catalogus laden mislukt.",
   "portal.retry": "Opnieuw proberen",
-  "portal.fallback": "Vertaling niet beschikbaar. Engels wordt weergegeven."
+  "portal.fallback": "Vertaling niet beschikbaar. Engels wordt weergegeven.",
+  "portal.initiative": "Open-sourceproject voor toegankelijkheid",
+  "portal.headline": "Speel met een gerust hart.",
+  "portal.mission": "We maken visuele filters voor verschillende games, zodat spelers belastende inhoud kunnen vermijden.",
+  "portal.browse": "Mods bekijken",
+  "portal.library": "Modbibliotheek",
+  "portal.roadmap": "Roadmap voor game-engines",
+  "portal.available": "Beschikbaar",
+  "portal.planned": "Gepland"
 }

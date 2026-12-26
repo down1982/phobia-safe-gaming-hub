@@ -40,5 +40,13 @@
   "portal.template": "Cithakan mod",
   "portal.error": "Katalog ora bisa dimuat.",
   "portal.retry": "Coba maneh",
-  "portal.fallback": "Terjemahan ora kasedhiya. Nampilake basa Inggris."
+  "portal.fallback": "Terjemahan ora kasedhiya. Nampilake basa Inggris.",
+  "portal.initiative": "Proyek aksesibilitas sumber terbuka",
+  "portal.headline": "Dolanan kanthi ayem.",
+  "portal.mission": "Kita nggawe filter visual kanggo maneka game supaya pemain bisa nyingkiri konten sing gawe ora nyaman.",
+  "portal.browse": "Jelajahi mod",
+  "portal.library": "Pustaka mod",
+  "portal.roadmap": "Peta dalan engine game",
+  "portal.available": "Kasedhiya",
+  "portal.planned": "Direncanakake"
 }

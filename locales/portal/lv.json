@@ -40,5 +40,13 @@
   "portal.template": "Modu veidne",
   "portal.error": "Neizdevās ielādēt katalogu.",
   "portal.retry": "Mēģināt vēlreiz",
-  "portal.fallback": "Tulkojums nav pieejams. Tiek rādīts teksts angļu valodā."
+  "portal.fallback": "Tulkojums nav pieejams. Tiek rādīts teksts angļu valodā.",
+  "portal.initiative": "Atvērtā pirmkoda pieejamības projekts",
+  "portal.headline": "Spēlējiet mierīgi.",
+  "portal.mission": "Veidojam vizuālos filtrus dažādām spēlēm, lai spēlētāji varētu izvairīties no satraucoša satura.",
+  "portal.browse": "Pārlūkot modifikācijas",
+  "portal.library": "Modifikāciju bibliotēka",
+  "portal.roadmap": "Spēļu dzinēju ceļvedis",
+  "portal.available": "Pieejams",
+  "portal.planned": "Plānots"
 }

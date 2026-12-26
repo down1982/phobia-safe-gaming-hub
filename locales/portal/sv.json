@@ -40,5 +40,13 @@
   "portal.template": "Modmall",
   "portal.error": "Katalogen kunde inte läsas in.",
   "portal.retry": "Försök igen",
-  "portal.fallback": "Översättning saknas. Visar engelska."
+  "portal.fallback": "Översättning saknas. Visar engelska.",
+  "portal.initiative": "Öppen källkod för ökad tillgänglighet",
+  "portal.headline": "Spela med ro i sinnet.",
+  "portal.mission": "Vi skapar visuella filter för olika spel så att spelare kan undvika jobbigt innehåll.",
+  "portal.browse": "Bläddra bland moddar",
+  "portal.library": "Modbibliotek",
+  "portal.roadmap": "Färdplan för spelmotorer",
+  "portal.available": "Tillgänglig",
+  "portal.planned": "Planerad"
 }

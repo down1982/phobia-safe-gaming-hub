@@ -40,3 +40,8 @@ powershell -ExecutionPolicy Bypass -File tools/validate-platform.ps1
 2. 将语言代码、本地名称和英文名加入 `catalog/languages.json`。从右向左书写的语言增加 `"dir": "rtl"`。
 3. 在本地静态服务器访问 `/portal/?lang=语言标签`，检查窄屏、安装说明、分类和申请表单。请勿上传实际游戏画面或敏感描述。
 4. 运行 `pwsh -File tools/validate-platform.ps1` 和 `node tools/test-languages.mjs`。
+
+## 维护模组目录与引擎计划
+
+- 在 `catalog/games.json` 的 `games` 数组中为每款游戏分配唯一的 `id`。为本地化名称、摘要及安装步骤分别设置 `titleKey`、`summaryKey` 和 `guideKeys`。只提供已经发布的下载地址，缺少的安装方式会自动隐藏。
+- 将引擎记录放在 `engines` 数组中，用 `path` 指向 `adapters/` 下的说明目录。仅在有可用实现后才将状态从 `planned` 改为 `available`。首页主视觉保持与具体游戏无关。

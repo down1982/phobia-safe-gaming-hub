@@ -40,5 +40,13 @@
   "portal.template": "Mod-sjabloan",
   "portal.error": "Katalogus koe net laden wurde.",
   "portal.retry": "Opnij besykje",
-  "portal.fallback": "Oersetting net beskikber. Ingelsk wurdt werjûn."
+  "portal.fallback": "Oersetting net beskikber. Ingelsk wurdt werjûn.",
+  "portal.initiative": "Iepenboarneprojekt foar tagonklikens",
+  "portal.headline": "Spiel mei in rêstich gefoel.",
+  "portal.mission": "Wy meitsje fisuele filters foar ferskate spultsjes, sadat spilers drege ynhâld mije kinne.",
+  "portal.browse": "Mods besjen",
+  "portal.library": "Modbibleteek",
+  "portal.roadmap": "Roadmap foar spulmotoren",
+  "portal.available": "Beskikber",
+  "portal.planned": "Plend"
 }

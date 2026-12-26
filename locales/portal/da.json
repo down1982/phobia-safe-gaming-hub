@@ -40,5 +40,13 @@
   "portal.template": "Modskabelon",
   "portal.error": "Kataloget kunne ikke indlæses.",
   "portal.retry": "Prøv igen",
-  "portal.fallback": "Oversættelse ikke tilgængelig. Viser engelsk."
+  "portal.fallback": "Oversættelse ikke tilgængelig. Viser engelsk.",
+  "portal.initiative": "Open source-projekt for tilgængelighed",
+  "portal.headline": "Spil med ro i sindet.",
+  "portal.mission": "Vi laver visuelle filtre til forskellige spil, så spillere kan undgå belastende indhold.",
+  "portal.browse": "Gå på opdagelse i mods",
+  "portal.library": "Modbibliotek",
+  "portal.roadmap": "Køreplan for spilmotorer",
+  "portal.available": "Tilgængelig",
+  "portal.planned": "Planlagt"
 }

@@ -40,5 +40,13 @@
   "portal.template": "Mod şablonu",
   "portal.error": "Kataloqu yükləmək mümkün olmadı.",
   "portal.retry": "Yenidən cəhd et",
-  "portal.fallback": "Tərcümə mövcud deyil. İngiliscə mətn göstərilir."
+  "portal.fallback": "Tərcümə mövcud deyil. İngiliscə mətn göstərilir.",
+  "portal.initiative": "Açıq mənbəli əlçatanlıq layihəsi",
+  "portal.headline": "Rahatlıqla oynayın.",
+  "portal.mission": "Oyunçuların narahatedici məzmundan yayınması üçün müxtəlif oyunlara vizual filtrlər hazırlayırıq.",
+  "portal.browse": "Modlara bax",
+  "portal.library": "Mod kitabxanası",
+  "portal.roadmap": "Oyun mühərrikləri yol xəritəsi",
+  "portal.available": "Mövcuddur",
+  "portal.planned": "Planlaşdırılıb"
 }

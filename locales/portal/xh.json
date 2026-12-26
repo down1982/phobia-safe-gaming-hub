@@ -40,5 +40,13 @@
   "portal.template": "Itemplate yemod",
   "portal.error": "Ayikwazanga ukulayisha ikhathalogu.",
   "portal.retry": "Zama kwakhona",
-  "portal.fallback": "Uguqulelo alufumaneki. Kuboniswa umbhalo wesiNgesi."
+  "portal.fallback": "Uguqulelo alufumaneki. Kuboniswa umbhalo wesiNgesi.",
+  "portal.initiative": "Iprojekthi yofikeleleko enekhowudi evulekileyo",
+  "portal.headline": "Dlala ngoxolo lwengqondo.",
+  "portal.mission": "Sakha izihluzi ezibonakalayo zemidlalo eyahlukeneyo ukuze abadlali bakwazi ukuphepha umxholo ophazamisayo.",
+  "portal.browse": "Khangela iimods",
+  "portal.library": "Ithala leencwadi leemods",
+  "portal.roadmap": "Isicwangciso see-injini zemidlalo",
+  "portal.available": "Iyafumaneka",
+  "portal.planned": "Icwangcisiwe"
 }

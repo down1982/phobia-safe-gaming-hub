@@ -40,5 +40,13 @@
   "portal.template": "Modsjabloon",
   "portal.error": "Kon nie die katalogus laai nie.",
   "portal.retry": "Probeer weer",
-  "portal.fallback": "Vertaling nie beskikbaar nie. Engels word vertoon."
+  "portal.fallback": "Vertaling nie beskikbaar nie. Engels word vertoon.",
+  "portal.initiative": "Oopbron-toeganklikheidsprojek",
+  "portal.headline": "Speel met gemoedsrus.",
+  "portal.mission": "Ons bou visuele filters vir verskillende speletjies sodat spelers ontstellende inhoud kan vermy.",
+  "portal.browse": "Blaai deur mods",
+  "portal.library": "Modbiblioteek",
+  "portal.roadmap": "Padkaart vir speletjienjins",
+  "portal.available": "Beskikbaar",
+  "portal.planned": "Beplan"
 }
