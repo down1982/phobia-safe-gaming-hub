@@ -135,8 +135,11 @@ function wireNavigation() {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (location.hash !== '#mods') history.pushState(null, '', '#mods');
-    $('#query').focus({preventScroll:true});
-    $('#mods').scrollIntoView({block:'start'});
+    // Touch navigation should reveal the directory without opening a keyboard.
+    const touch = event.pointerType === 'touch' || matchMedia('(pointer: coarse)').matches;
+    const directory = $('#mods');
+    (touch ? directory : $('#query')).focus({preventScroll:true});
+    directory.scrollIntoView({block:'start'});
   };
   // A deep link may have been followed before the localized content was visible.
   if (['#mods', '#engines', '#request'].includes(location.hash)) {
@@ -357,8 +360,8 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
-    import('./horizon.js?v=20261226d').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
-      .catch(() => { /* A CSS sunset stays in place if the illustration is unavailable. */ });
+    import('./horizon.js?v=20261226e').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
+      .catch(() => { /* The gradient remains if the optional curves cannot load. */ });
   } catch (error) {
     console.error(error);
     $('#fault').hidden = false;

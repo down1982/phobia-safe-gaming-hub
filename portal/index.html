@@ -20,15 +20,16 @@
       if (mode === 'light' || mode === 'system') document.documentElement.dataset.theme = mode;
     } catch { /* The default dark palette also works without storage. */ }
   </script>
-  <link rel="preload" href="./fonts/reading.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="modulepreload" href="./i18n.js">
-  <link rel="modulepreload" href="./horizon.js?v=20261226d">
-  <link rel="stylesheet" href="./styles.css?v=20261226d">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -5 42 42'%3E%3Crect x='-3' y='-5' width='42' height='42' rx='9' fill='%23080a11'/%3E%3Cpath fill='%23adbeff' fill-rule='evenodd' d='M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z'/%3E%3C/svg%3E">
+  <link rel="modulepreload" href="./horizon.js?v=20261226e">
+  <link rel="stylesheet" href="./styles.css?v=20261226e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-5%20-2%2038%2038%22%3E%3Crect%20x%3D%22-5%22%20y%3D%22-2%22%20width%3D%2238%22%20height%3D%2238%22%20rx%3D%229%22%20fill%3D%22%23141a20%22/%3E%3Cpath%20d%3D%22M2%2013C9%201%2014%2025%2026%209M2%2020C9%208%2014%2032%2026%2016%22%20stroke%3D%22%23b7ead4%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22/%3E%3C/svg%3E">
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="logo" viewBox="0 0 36 32"><path fill="currentColor" fill-rule="evenodd" d="M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z"/></symbol>
+    <symbol id="logo" viewBox="0 0 28 32">
+      <path d="M2 13C9 1 14 25 26 9M2 20C9 8 14 32 26 16" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
@@ -84,10 +85,25 @@
           <p class="mission" data-t="mission"></p>
           <a id="browse" href="#mods"><span data-t="browse"></span><svg><use href="#arrow"/></svg></a>
         </div>
-        <div id="scene" class="landscape" aria-hidden="true">
-          <div class="sky"></div>
-          <div class="afterglow"></div>
-          <svg id="horizon" class="visual" xmlns="http://www.w3.org/2000/svg" focusable="false"></svg>
+        <div id="scene" class="waves" aria-hidden="true">
+          <svg id="horizon" class="visual" viewBox="0 0 1600 440" preserveAspectRatio="none" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
+                <stop stop-color="var(--blue)" stop-opacity=".38"/>
+                <stop offset=".22" stop-color="var(--accent)"/>
+                <stop offset=".56" stop-color="var(--aqua)"/>
+                <stop offset=".86" stop-color="var(--blue)" stop-opacity=".57"/>
+                <stop offset="1" stop-color="var(--blue)" stop-opacity=".24"/>
+              </linearGradient>
+              <linearGradient id="azure" x1="0" y1="0" x2="1" y2="0">
+                <stop stop-color="var(--blue)" stop-opacity=".29"/>
+                <stop offset=".42" stop-color="var(--blue)" stop-opacity=".48"/>
+                <stop offset=".76" stop-color="var(--blue)"/>
+                <stop offset=".9" stop-color="var(--aqua)"/>
+                <stop offset="1" stop-color="var(--accent)" stop-opacity=".56"/>
+              </linearGradient>
+            </defs>
+          </svg>
         </div>
         <button id="motion" hidden data-label="pauseMotion" aria-controls="scene"><svg aria-hidden="true"><use href="#pause"/></svg></button>
       </section>
@@ -189,6 +205,6 @@
       <div class="actions"><button type="button" class="close" data-t="cancel"></button><button class="primary" type="submit"><span data-t="submit"></span><svg><use href="#external"/></svg></button></div>
     </form>
   </dialog>
-  <script type="module" src="./app.js?v=20261226d"></script>
+  <script type="module" src="./app.js?v=20261226e"></script>
 </body>
 </html>

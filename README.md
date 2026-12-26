@@ -14,11 +14,11 @@ A Unity Mono adapter is available. Unreal Engine and Godot support is planned. E
 
 The portal offers 104 language and regional options. Use the globe to search by native name, English name or language tag. A link such as `?lang=ja` overrides the current visit. Manual selection is saved locally. Choose “Use browser language” to reset. English is the fallback. AI-assisted translations are open to native-speaker review.
 
-Select **Browse mods** to search the [mod library](https://down1982.github.io/phobia-safe-gaming-hub/#mods). **Request a game** is in the navigation menu and the [request section](https://down1982.github.io/phobia-safe-gaming-hub/#request). Find the contributor guide in the footer.
+Scroll past the full-screen introduction or select **Browse mods** to reach the [mod library](https://down1982.github.io/phobia-safe-gaming-hub/#mods). On touch screens, the keyboard stays closed until you tap the search field. **Request a game** is in the navigation menu and the [request section](https://down1982.github.io/phobia-safe-gaming-hub/#request). Find the contributor guide in the footer.
 
 The website opens in dark mode by default. Use the footer to choose a light or dark theme or follow your system. The browser saves this choice locally. The portal serves its own [display fonts](portal/fonts/).
 
-Use the control in the corner of the sunset to pause or resume it. A pause is saved in your browser. The scene stops while offscreen, in a background tab or behind a dialog. If you prefer reduced motion, it stays still unless you press play for this visit.
+The control in the corner of the animated waves pauses or resumes them. A pause is saved in your browser. The waves stop while offscreen, in a background tab or behind a dialog. If you prefer reduced motion, they stay still unless you press play for this visit.
 
 Our first project, [For The King](https://github.com/down1982/FTK-TargetEntityFilter) v1.2.0, offers a manual ZIP and a FOMOD installer. The in-game mod supports English and Simplified Chinese. Expand the installation guide in each directory entry. Categories use neutral codes only.
 

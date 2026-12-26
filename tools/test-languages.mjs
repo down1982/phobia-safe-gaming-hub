@@ -42,6 +42,8 @@ const steps = new Set(Array.from(html.matchAll(/data-step="([^"]+)"/g), match =>
 const hero = html.match(/<section class="hero"[^>]*>([\s\S]*?)<\/section>/)?.[1];
 assert.ok(hero, 'The homepage needs a project introduction');
 assert.ok(hero.includes('data-t="mission"') && hero.includes('data-t="browse"'));
+assert.match(hero, /<a id="browse" href="#mods">/);
+assert.ok(html.indexOf('id="mods"') > html.indexOf('id="scene"'));
 assert.match(html, /<button id="navRequest"[^>]*aria-haspopup="dialog"[^>]*data-t="request"/);
 assert.doesNotMatch(hero, /data-t="request"/);
 assert.match(html, /id="footerContribute"[^>]*data-t="volunteer"/);

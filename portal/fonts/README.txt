@@ -4,7 +4,11 @@ These local WOFF2 subsets are distributed under the SIL Open Font License 1.1.
 The accompanying license files apply to the fonts. The website requires no
 third-party font requests or build step.
 
-本站托管三份经过裁剪的 WOFF2 标题字体。字体分别遵循随附的 SIL 开放字体许可证 1.1。
+The current design loads HubSans for Chinese titles and uses system fonts
+elsewhere. The previous serif subsets are retained here for reference.
+
+当前页面仅为中文标题加载 HubSans，其余文字使用系统字体。旧版的两款衬线字体
+仍保留在本目录。三份子集分别遵循随附的 SIL 开放字体许可证 1.1。
 网站无需构建，也不向第三方请求字体。
 
 reading.woff2 · HubReading
@@ -16,8 +20,8 @@ Latin display subset with optical size 54 and weights 400 to 600.
 sans.woff2 · HubSans
 Noto Sans SC 2.04, Adobe. See sans-OFL.txt.
 https://github.com/google/fonts/tree/main/ofl/notosanssc
-Weight 410, subset for the dark theme's zh-CN and zh-TW display headings.
-深色主题使用的简繁中文黑体标题子集，字重 410。
+Weight 410, subset for zh-CN and zh-TW display headings in both themes.
+深浅主题通用的简繁中文黑体标题子集，字重 410。
 
 song.woff2 · HubSong
 Noto Serif SC 2.003, Google Inc. See song-OFL.txt.
