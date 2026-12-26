@@ -55,5 +55,7 @@
   "portal.theme": "Giao diện",
   "portal.system": "Theo hệ thống",
   "portal.light": "Sáng",
-  "portal.dark": "Tối"
+  "portal.dark": "Tối",
+  "portal.pauseMotion": "Tạm dừng hoạt ảnh nền",
+  "portal.playMotion": "Phát hoạt ảnh nền"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "Darstellung",
   "portal.system": "Systemdarstellung verwenden",
   "portal.light": "Hell",
-  "portal.dark": "Dunkel"
+  "portal.dark": "Dunkel",
+  "portal.pauseMotion": "Hintergrundanimation pausieren",
+  "portal.playMotion": "Hintergrundanimation abspielen"
 }

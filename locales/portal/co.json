@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Aduprà u tema di u sistema",
   "portal.light": "Chjaru",
-  "portal.dark": "Scuru"
+  "portal.dark": "Scuru",
+  "portal.pauseMotion": "Mette in pausa l’animazione di fondu",
+  "portal.playMotion": "Ripruduce l’animazione di fondu"
 }

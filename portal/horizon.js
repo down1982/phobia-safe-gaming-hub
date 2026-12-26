@@ -33,46 +33,61 @@ function paint(svg, width) {
   const dots = shape('pattern',{id:'dots',width:6,height:6,patternUnits:'userSpaceOnUse'},defs);
   path('M0 0h1.5v1.5H0z M3 3h1.5v1.5H3z','currentColor',.45,dots);
   const glow = shape('radialGradient',{id:'halo'},defs);
-  shape('stop',{'stop-color':'var(--sun)','stop-opacity':.85},glow);
-  shape('stop',{offset:1,'stop-color':'var(--sun)','stop-opacity':0},glow);
-  shape('ellipse',{cx:center,cy:155,rx:248,ry:155,fill:'url(#halo)'},scene);
+  shape('stop',{'stop-color':'var(--sun)'},glow);
+  shape('stop',{offset:.46,'stop-color':'var(--halo)','stop-opacity':.48},glow);
+  shape('stop',{offset:1,'stop-color':'var(--halo)','stop-opacity':0},glow);
+  shape('ellipse',{cx:center,cy:155,rx:258,ry:155,fill:'url(#halo)',class:'halo'},scene);
+
+  // Stagger a few paths instead of scheduling a timer for every pixel.
+  function stagger(d, fill, opacity, name, delay) {
+    const band = path(d,fill,opacity);
+    band.setAttribute('class',name);
+    band.style.setProperty('--delay',-delay + 's');
+  }
 
   // A sparse field of marks derived from the directional cross in the logo.
-  let points = '', glints = '';
-  for (let i=0;i<Math.floor(width / 3);i++) {
+  let points = '';
+  const glints = ['', '', ''];
+  for (let i=0;i<Math.floor(width / 4);i++) {
     const x = Math.floor(random()*width), y = Math.floor(166*Math.sqrt(random()));
     const size = random() < .9 ? 1.5 : 3;
     points += block(x,y,size,size);
   }
-  for (const [u,y,p] of [[.045,45,2],[.15,85,1.5],[.25,20,2],[.29,108,2.5],[.39,59,1.5],
-    [.45,98,1],[.57,39,2],[.655,88,1.5],[.72,64,2.5],[.856,21,1.5],[.91,81,2]]) {
+  const stars = [[.045,45,2],[.15,85,1.5],[.25,20,2],[.29,108,2.5],[.39,59,1.5],
+    [.45,98,1],[.57,39,2],[.655,88,1.5],[.72,64,2.5],[.856,21,1.5],[.91,81,2]];
+  stars.forEach(([u,y,p],i) => {
     const x = Math.floor(u*width);
-    glints += block(x-2*p,y,5*p,p) + block(x,y-2*p,p,5*p);
-  }
-  path(points,'var(--sun)',.66);
-  path(glints,'var(--sun)').setAttribute('class','glint');
+    glints[i%3] += block(x-2*p,y,5*p,p) + block(x,y-2*p,p,5*p);
+  });
+  path(points,'var(--star)',.55);
+  glints.forEach((d,i) => stagger(d,'var(--star)',.7,'glint',i*2.6));
 
   const sunlight = shape('clipPath',{id:'sunlight'},defs);
   let slits = block(0,0,width,133);
   for (let i=0;i<6;i++) slits += block(0,135+8*i,width,7-i);
   path(slits,'white',1,sunlight);
-  shape('circle',{cx:center,cy:146,r:57,fill:'var(--sun)','clip-path':'url(#sunlight)'},scene);
+  const disc = shape('linearGradient',{id:'sun',x2:0,y2:1},defs);
+  shape('stop',{'stop-color':'var(--sun)'},disc);
+  shape('stop',{offset:.82,'stop-color':'var(--sunset)'},disc);
+  shape('circle',{cx:center,cy:146,r:57,fill:'url(#sun)',class:'disc','clip-path':'url(#sunlight)'},scene);
 
-  const lake = shape('linearGradient',{id:'lake',x2:0,y2:1},defs);
-  shape('stop',{'stop-color':'var(--far)'},lake);
-  shape('stop',{offset:1,'stop-color':'var(--rose)'},lake);
+  const lake = shape('linearGradient',{id:'lake'},defs);
+  for (const [offset,color] of [[.26,'lake-edge'],[.5,'lake-core'],[.74,'lake-edge']]) {
+    shape('stop',{offset,'stop-color':'var(--' + color + ')'},lake);
+  }
   path(block(0,water,width,height-water),'url(#lake)');
-  let light = '', ripples = '';
+  const light = Array(6).fill(''), ripples = Array(4).fill('');
   for (let y=water;y<height;y+=4) {
+    const row = (y-water)/4;
     const w = Math.round(27 + 74 / (1 + (y-water)*.09) + random()*28);
-    light += block(Math.round(center - w/2 + (random()-.5)*32),y,w,random()>.6?3:2);
+    light[row%6] += block(Math.round(center - w/2 + (random()-.5)*32),y,w,random()>.6?3:2);
     for (let j=0;j<8;j++) {
       const x = Math.round(center + (random()-.5)*width*.69);
-      ripples += block(x,y,Math.floor(random()*47+6),random()>.6?2:1);
+      ripples[(row+j)%4] += block(x,y,Math.floor(random()*47+6),random()>.6?2:1);
     }
   }
-  path(ripples,'var(--ripple)',.55);
-  path(light,'var(--sun)',.88);
+  ripples.forEach((d,i) => stagger(d,'var(--ripple)',.4,'ripple',i*2));
+  light.forEach((d,i) => stagger(d,'var(--sun)',.81,'reflection',6-i));
 
   // Pixel steps follow the profile of each layer. One path per surface keeps
   // the drawing compact, without a separate DOM node for every small square.
@@ -102,7 +117,42 @@ function paint(svg, width) {
   svg.replaceChildren(scene);
 }
 
-export function drawHorizon(svg) {
+function wireMotion(scene, button, translate) {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false, visible = false, manualPlay = false;
+  try { paused = localStorage.getItem('psgh-motion') === 'paused'; } catch {}
+
+  function sync() {
+    const enabled = !paused && (!reduced.matches || manualPlay);
+    const playing = enabled && visible && !document.hidden;
+    // Do not instantiate animations for a static first visit. A user pause
+    // retains the exact frame so that resuming never restarts the scene.
+    if (playing || scene.hasAttribute('data-motion')) scene.dataset.motion = playing ? 'playing' : 'paused';
+    button.dataset.label = enabled ? 'pauseMotion' : 'playMotion';
+    button.title = translate(button.dataset.label);
+    button.setAttribute('aria-label',button.title);
+    button.querySelector('use').setAttribute('href',enabled ? '#pause' : '#play');
+  }
+  button.onclick = () => {
+    paused = button.dataset.label === 'pauseMotion';
+    manualPlay = !paused;
+    try {
+      if (paused) localStorage.setItem('psgh-motion','paused');
+      else localStorage.removeItem('psgh-motion');
+    } catch { /* Pause still works for this visit. */ }
+    sync();
+  };
+  reduced.addEventListener('change', () => { manualPlay = false; sync(); });
+  document.addEventListener('visibilitychange',sync);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  }).observe(scene);
+  sync();
+  button.hidden = false;
+}
+
+export function drawHorizon(svg, button, translate) {
   let frame, lastWidth;
   const update = () => {
     const {width,height:displayHeight} = svg.getBoundingClientRect();
@@ -114,6 +164,7 @@ export function drawHorizon(svg) {
     }
   };
   update();
+  wireMotion(svg.parentElement,button,translate);
   new ResizeObserver(() => {
     cancelAnimationFrame(frame);
     frame = requestAnimationFrame(update);

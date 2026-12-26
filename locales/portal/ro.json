@@ -55,5 +55,7 @@
   "portal.theme": "Temă",
   "portal.system": "Conform sistemului",
   "portal.light": "Deschisă",
-  "portal.dark": "Închisă"
+  "portal.dark": "Închisă",
+  "portal.pauseMotion": "Pauză animație de fundal",
+  "portal.playMotion": "Redă animația de fundal"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "المظهر",
   "portal.system": "استخدام مظهر النظام",
   "portal.light": "فاتح",
-  "portal.dark": "داكن"
+  "portal.dark": "داكن",
+  "portal.pauseMotion": "إيقاف الحركة في الخلفية مؤقتًا",
+  "portal.playMotion": "تشغيل الحركة في الخلفية"
 }

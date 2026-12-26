@@ -55,5 +55,7 @@
   "portal.theme": "തീം",
   "portal.system": "സിസ്റ്റം തീം ഉപയോഗിക്കുക",
   "portal.light": "ലൈറ്റ്",
-  "portal.dark": "ഡാർക്ക്"
+  "portal.dark": "ഡാർക്ക്",
+  "portal.pauseMotion": "പശ്ചാത്തല ആനിമേഷൻ താൽക്കാലികമായി നിർത്തുക",
+  "portal.playMotion": "പശ്ചാത്തല ആനിമേഷൻ പ്ലേ ചെയ്യുക"
 }

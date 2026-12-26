@@ -55,5 +55,7 @@
   "portal.theme": "Jigo",
   "portal.system": "Yi amfani da jigon tsarin",
   "portal.light": "Haske",
-  "portal.dark": "Duhu"
+  "portal.dark": "Duhu",
+  "portal.pauseMotion": "Dakatar da motsin bango",
+  "portal.playMotion": "Kunna motsin bango"
 }

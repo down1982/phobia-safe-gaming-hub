@@ -55,5 +55,7 @@
   "portal.theme": "Kaila",
   "portal.system": "E hoʻohana i ke kaila ʻōnaehana",
   "portal.light": "Mālamalama",
-  "portal.dark": "Pouli"
+  "portal.dark": "Pouli",
+  "portal.pauseMotion": "Hoʻomaha i ka ʻoniʻoni o ke kua",
+  "portal.playMotion": "Pāʻani i ka ʻoniʻoni o ke kua"
 }

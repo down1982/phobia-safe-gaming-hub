@@ -55,5 +55,7 @@
   "portal.theme": "Mandhari",
   "portal.system": "Tumia mandhari ya mfumo",
   "portal.light": "Nuru",
-  "portal.dark": "Giza"
+  "portal.dark": "Giza",
+  "portal.pauseMotion": "Sitisha uhuishaji wa mandharinyuma",
+  "portal.playMotion": "Cheza uhuishaji wa mandharinyuma"
 }

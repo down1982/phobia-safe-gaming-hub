@@ -55,5 +55,7 @@
   "portal.theme": "ଥିମ୍",
   "portal.system": "ସିଷ୍ଟମ୍ ଥିମ୍ ବ୍ୟବହାର କରନ୍ତୁ",
   "portal.light": "ହାଲୁକା",
-  "portal.dark": "ଗାଢ଼"
+  "portal.dark": "ଗାଢ଼",
+  "portal.pauseMotion": "ପୃଷ୍ଠଭୂମି ଆନିମେସନ୍ ବିରତି କରନ୍ତୁ",
+  "portal.playMotion": "ପୃଷ୍ଠଭୂମି ଆନିମେସନ୍ ଚଳାନ୍ତୁ"
 }

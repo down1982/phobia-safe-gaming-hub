@@ -55,5 +55,7 @@
   "portal.theme": "થીમ",
   "portal.system": "સિસ્ટમ થીમ વાપરો",
   "portal.light": "હળવી",
-  "portal.dark": "ઘેરી"
+  "portal.dark": "ઘેરી",
+  "portal.pauseMotion": "પૃષ્ઠભૂમિ એનિમેશન થોભાવો",
+  "portal.playMotion": "પૃષ્ઠભૂમિ એનિમેશન ચલાવો"
 }

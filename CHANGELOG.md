@@ -5,7 +5,7 @@
 All notable changes to Phobia-Safe Gaming Hub will be documented in this file.
 
 ## 2026-12-26
-- Redesigned the homepage around the cross-game project, with a pixel landscape, locally served display fonts and a choice of system, light and dark themes.
+- Made dark mode the default for the project homepage. Added an animated pixel sunset, a localized pause control, reduced motion support, locally served heading fonts and light and system theme options.
 - Gave the library and engine roadmap separate sections, keyboard navigation and direct links. Clarified that a game request is public once submitted on GitHub.
 - Added a picker for 104 locales, browser negotiation, language links, right-to-left layouts and automated translation checks.
 - Updated For The King to v1.2.0 with inline installation instructions, code-only filters and a GitHub request draft.

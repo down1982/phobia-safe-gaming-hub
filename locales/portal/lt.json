@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Pagal sistemos temą",
   "portal.light": "Šviesi",
-  "portal.dark": "Tamsi"
+  "portal.dark": "Tamsi",
+  "portal.pauseMotion": "Pristabdyti fono animaciją",
+  "portal.playMotion": "Paleisti fono animaciją"
 }

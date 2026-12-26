@@ -55,5 +55,7 @@
   "portal.theme": "تھیم",
   "portal.system": "سسٹم تھیم استعمال کریں",
   "portal.light": "ہلکا",
-  "portal.dark": "گہرا"
+  "portal.dark": "گہرا",
+  "portal.pauseMotion": "پس منظر کی اینیمیشن روکیں",
+  "portal.playMotion": "پس منظر کی اینیمیشن چلائیں"
 }

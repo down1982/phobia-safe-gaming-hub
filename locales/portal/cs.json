@@ -55,5 +55,7 @@
   "portal.theme": "Motiv",
   "portal.system": "Podle systému",
   "portal.light": "Světlý",
-  "portal.dark": "Tmavý"
+  "portal.dark": "Tmavý",
+  "portal.pauseMotion": "Pozastavit animaci pozadí",
+  "portal.playMotion": "Přehrát animaci pozadí"
 }

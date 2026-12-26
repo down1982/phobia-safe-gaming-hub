@@ -55,5 +55,7 @@
   "portal.theme": "Mövzu",
   "portal.system": "Sistem mövzusundan istifadə et",
   "portal.light": "Açıq",
-  "portal.dark": "Tünd"
+  "portal.dark": "Tünd",
+  "portal.pauseMotion": "Fon animasiyasını dayandır",
+  "portal.playMotion": "Fon animasiyasını oynat"
 }

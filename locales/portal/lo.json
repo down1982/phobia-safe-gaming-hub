@@ -55,5 +55,7 @@
   "portal.theme": "ຮູບແບບ",
   "portal.system": "ໃຊ້ຮູບແບບລະບົບ",
   "portal.light": "ສະຫວ່າງ",
-  "portal.dark": "ມືດ"
+  "portal.dark": "ມືດ",
+  "portal.pauseMotion": "ຢຸດພາບເຄື່ອນໄຫວພື້ນຫຼັງຊົ່ວຄາວ",
+  "portal.playMotion": "ຫຼິ້ນພາບເຄື່ອນໄຫວພື້ນຫຼັງ"
 }

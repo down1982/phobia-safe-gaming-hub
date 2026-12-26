@@ -55,5 +55,7 @@
   "portal.theme": "Þema",
   "portal.system": "Nota kerfisþema",
   "portal.light": "Ljóst",
-  "portal.dark": "Dökkt"
+  "portal.dark": "Dökkt",
+  "portal.pauseMotion": "Gera bakgrunnshreyfingu í hlé",
+  "portal.playMotion": "Spila bakgrunnshreyfingu"
 }

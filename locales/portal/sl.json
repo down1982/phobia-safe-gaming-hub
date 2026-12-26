@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Po sistemskih nastavitvah",
   "portal.light": "Svetla",
-  "portal.dark": "Temna"
+  "portal.dark": "Temna",
+  "portal.pauseMotion": "Začasno ustavi animacijo ozadja",
+  "portal.playMotion": "Predvajaj animacijo ozadja"
 }

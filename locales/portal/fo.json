@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Nýt systemtema",
   "portal.light": "Ljóst",
-  "portal.dark": "Myrkt"
+  "portal.dark": "Myrkt",
+  "portal.pauseMotion": "Steðga bakgrundsanimatión",
+  "portal.playMotion": "Spæla bakgrundsanimatión"
 }

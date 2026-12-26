@@ -55,5 +55,7 @@
   "portal.theme": "Umxholo",
   "portal.system": "Sebenzisa umxholo wenkqubo",
   "portal.light": "Okukhanyayo",
-  "portal.dark": "Okumnyama"
+  "portal.dark": "Okumnyama",
+  "portal.pauseMotion": "Nqumamisa oopopayi bangasemva",
+  "portal.playMotion": "Dlala oopopayi bangasemva"
 }

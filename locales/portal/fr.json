@@ -55,5 +55,7 @@
   "portal.theme": "Thème",
   "portal.system": "Suivre le thème du système",
   "portal.light": "Clair",
-  "portal.dark": "Sombre"
+  "portal.dark": "Sombre",
+  "portal.pauseMotion": "Mettre l’animation d’arrière-plan en pause",
+  "portal.playMotion": "Lire l’animation d’arrière-plan"
 }

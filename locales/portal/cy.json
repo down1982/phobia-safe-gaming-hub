@@ -55,5 +55,7 @@
   "portal.theme": "Thema",
   "portal.system": "Defnyddio thema’r system",
   "portal.light": "Golau",
-  "portal.dark": "Tywyll"
+  "portal.dark": "Tywyll",
+  "portal.pauseMotion": "Oedi’r animeiddiad cefndir",
+  "portal.playMotion": "Chwarae’r animeiddiad cefndir"
 }

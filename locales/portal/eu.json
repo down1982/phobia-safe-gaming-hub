@@ -55,5 +55,7 @@
   "portal.theme": "Gaia",
   "portal.system": "Erabili sistemaren gaia",
   "portal.light": "Argia",
-  "portal.dark": "Iluna"
+  "portal.dark": "Iluna",
+  "portal.pauseMotion": "Pausatu atzeko animazioa",
+  "portal.playMotion": "Erreproduzitu atzeko animazioa"
 }

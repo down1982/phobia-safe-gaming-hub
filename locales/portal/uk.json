@@ -55,5 +55,7 @@
   "portal.theme": "Тема оформлення",
   "portal.system": "Як у системі",
   "portal.light": "Світла",
-  "portal.dark": "Темна"
+  "portal.dark": "Темна",
+  "portal.pauseMotion": "Призупинити анімацію тла",
+  "portal.playMotion": "Відтворити анімацію тла"
 }

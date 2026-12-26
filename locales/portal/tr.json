@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Sistem temasını kullan",
   "portal.light": "Açık",
-  "portal.dark": "Koyu"
+  "portal.dark": "Koyu",
+  "portal.pauseMotion": "Arka plan animasyonunu duraklat",
+  "portal.playMotion": "Arka plan animasyonunu oynat"
 }

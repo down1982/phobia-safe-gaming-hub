@@ -55,5 +55,7 @@
   "portal.theme": "Motyw",
   "portal.system": "Zgodnie z systemem",
   "portal.light": "Jasny",
-  "portal.dark": "Ciemny"
+  "portal.dark": "Ciemny",
+  "portal.pauseMotion": "Wstrzymaj animację tła",
+  "portal.playMotion": "Odtwórz animację tła"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "အသွင်အပြင်",
   "portal.system": "စနစ်အသွင်အပြင်ကို သုံးရန်",
   "portal.light": "အလင်း",
-  "portal.dark": "အမှောင်"
+  "portal.dark": "အမှောင်",
+  "portal.pauseMotion": "နောက်ခံလှုပ်ရှားမှုကို ခေတ္တရပ်ရန်",
+  "portal.playMotion": "နောက်ခံလှုပ်ရှားမှုကို ဖွင့်ရန်"
 }

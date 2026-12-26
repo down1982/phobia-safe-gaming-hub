@@ -55,5 +55,7 @@
   "portal.theme": "ٿيم",
   "portal.system": "سسٽم ٿيم استعمال ڪريو",
   "portal.light": "هلڪو",
-  "portal.dark": "اونداهو"
+  "portal.dark": "اونداهو",
+  "portal.pauseMotion": "پس منظر جي حرڪت روڪيو",
+  "portal.playMotion": "پس منظر جي حرڪت هلايو"
 }

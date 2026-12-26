@@ -71,6 +71,7 @@ async function switchLanguage(choice, remember = false) {
   $('#footerContribute').href = $('#contribute').href;
   translate(document);
   $('#langButton').setAttribute('aria-label', $('#langButton').title);
+  $('#motion').title = t($('#motion').dataset.label);
   for (const button of document.querySelectorAll('[data-mode]')) button.title = t(button.dataset.mode);
   renderEngines();
   updateCategories();
@@ -148,16 +149,14 @@ function wireThemes() {
   const reflect = mode => {
     for (const item of buttons) item.setAttribute('aria-pressed', String(item.dataset.mode === mode));
   };
-  reflect(root.dataset.theme || 'system');
+  reflect(root.dataset.theme);
   for (const item of buttons) {
     item.onclick = () => {
       const mode = item.dataset.mode;
-      if (mode === 'system') delete root.dataset.theme;
-      else root.dataset.theme = mode;
+      root.dataset.theme = mode;
       reflect(mode);
       try {
-        if (mode === 'system') localStorage.removeItem('psgh-theme');
-        else localStorage.setItem('psgh-theme',mode);
+        localStorage.setItem('psgh-theme',mode);
       } catch { /* Keep the selection in memory for the current page. */ }
     };
   }
@@ -357,7 +356,7 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
-    import('./horizon.js').then(({drawHorizon}) => drawHorizon($('#horizon')))
+    import('./horizon.js?v=20261226c').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
       .catch(() => { /* A CSS sunset stays in place if the illustration is unavailable. */ });
   } catch (error) {
     console.error(error);

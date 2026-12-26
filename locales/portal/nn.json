@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Bruk systemtema",
   "portal.light": "Lyst",
-  "portal.dark": "Mørkt"
+  "portal.dark": "Mørkt",
+  "portal.pauseMotion": "Set bakgrunnsanimasjonen på pause",
+  "portal.playMotion": "Spel av bakgrunnsanimasjonen"
 }

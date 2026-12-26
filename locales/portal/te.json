@@ -55,5 +55,7 @@
   "portal.theme": "థీమ్",
   "portal.system": "సిస్టమ్ థీమ్ వాడండి",
   "portal.light": "లైట్",
-  "portal.dark": "డార్క్"
+  "portal.dark": "డార్క్",
+  "portal.pauseMotion": "నేపథ్య యానిమేషన్‌ను పాజ్ చేయండి",
+  "portal.playMotion": "నేపథ్య యానిమేషన్‌ను ప్లే చేయండి"
 }

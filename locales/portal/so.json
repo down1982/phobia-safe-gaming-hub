@@ -55,5 +55,7 @@
   "portal.theme": "Muuqaal",
   "portal.system": "Adeegso muuqaalka nidaamka",
   "portal.light": "Iftiin",
-  "portal.dark": "Mugdi"
+  "portal.dark": "Mugdi",
+  "portal.pauseMotion": "Hakinta dhaqdhaqaaqa asalka",
+  "portal.playMotion": "Daar dhaqdhaqaaqa asalka"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "テーマ",
   "portal.system": "システム設定に従う",
   "portal.light": "ライト",
-  "portal.dark": "ダーク"
+  "portal.dark": "ダーク",
+  "portal.pauseMotion": "背景アニメーションを一時停止",
+  "portal.playMotion": "背景アニメーションを再生"
 }

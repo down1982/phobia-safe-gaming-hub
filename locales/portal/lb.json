@@ -55,5 +55,7 @@
   "portal.theme": "Thema",
   "portal.system": "Systemthema benotzen",
   "portal.light": "Hell",
-  "portal.dark": "Däischter"
+  "portal.dark": "Däischter",
+  "portal.pauseMotion": "Hannergrondanimatioun pauséieren",
+  "portal.playMotion": "Hannergrondanimatioun ofspillen"
 }

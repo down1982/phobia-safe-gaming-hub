@@ -55,5 +55,7 @@
   "portal.theme": "Imiterere",
   "portal.system": "Koresha imiterere ya sisitemu",
   "portal.light": "Urumuri",
-  "portal.dark": "Umwijima"
+  "portal.dark": "Umwijima",
+  "portal.pauseMotion": "Hagarika akanyerera ko inyuma by’igihe gito",
+  "portal.playMotion": "Kina akanyerera ko inyuma"
 }

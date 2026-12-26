@@ -22,9 +22,11 @@ assert.equal(normalize('français'),'francais');
 
 const strings = JSON.parse(read('locales/en-US.json'));
 const html = read('portal/index.html');
-const assets = [...html.matchAll(/(?:src|href)="\.\/(?:app\.js|styles\.css)\?v=([^"]+)"/g)];
-assert.equal(assets.length,2);
-assert.equal(assets[0][1],assets[1][1]);
+const assets = [...html.matchAll(/(?:src|href)="\.\/(?:app\.js|horizon\.js|styles\.css)\?v=([^"]+)"/g)];
+assert.equal(assets.length,3);
+assert.equal(new Set(assets.map(asset => asset[1])).size,1);
+assert.ok(read('portal/app.js').includes("import('./horizon.js?v=" + assets[0][1] + "')"));
+assert.match(html,/<html [^>]*data-theme="dark"/);
 assert.ok(html.includes('<title>' + strings['portal.brand'] + ' · ' + strings['portal.initiative'] + '</title>'));
 assert.ok(html.includes('name="description" content="' + strings['portal.mission'] + '"'));
 assert.ok(html.includes('property="og:description" content="' + strings['portal.mission'] + '"'));
@@ -40,6 +42,13 @@ const steps = new Set(Array.from(html.matchAll(/data-step="([^"]+)"/g), match =>
 const hero = html.match(/<section class="hero"[^>]*>([\s\S]*?)<\/section>/)?.[1];
 assert.ok(hero, 'The homepage needs a project introduction');
 assert.ok(hero.includes('data-t="mission"') && hero.includes('data-t="browse"'));
+assert.match(hero,/<button id="motion"[^>]*aria-controls="scene"/);
+for (const tag of tags) {
+  const dir = ['en-US', 'zh-CN'].includes(tag) ? 'locales/' : 'locales/portal/';
+  const dict = JSON.parse(read(dir + tag + '.json'));
+  assert.ok(dict['portal.pauseMotion'] && dict['portal.playMotion'], tag);
+  assert.notEqual(dict['portal.pauseMotion'], dict['portal.playMotion'], tag);
+}
 assert.doesNotMatch(hero, /data-t="game"|class="download|id="results"|<article/);
 for (const id of ['mods','engines']) {
   assert.ok(html.includes('href="#' + id + '"'));

@@ -55,5 +55,7 @@
   "portal.theme": "தீம்",
   "portal.system": "சிஸ்டம் தீமைப் பயன்படுத்து",
   "portal.light": "வெளிர்",
-  "portal.dark": "இருள்"
+  "portal.dark": "இருள்",
+  "portal.pauseMotion": "பின்னணி அசைவூட்டத்தை இடைநிறுத்து",
+  "portal.playMotion": "பின்னணி அசைவூட்டத்தை இயக்கு"
 }

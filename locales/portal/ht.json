@@ -55,5 +55,7 @@
   "portal.theme": "Tèm",
   "portal.system": "Sèvi ak tèm sistèm nan",
   "portal.light": "Klè",
-  "portal.dark": "Fè nwa"
+  "portal.dark": "Fè nwa",
+  "portal.pauseMotion": "Mete animasyon fon an sou poz",
+  "portal.playMotion": "Lanse animasyon fon an"
 }

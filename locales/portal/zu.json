@@ -55,5 +55,7 @@
   "portal.theme": "Itimu",
   "portal.system": "Sebenzisa itimu yesistimu",
   "portal.light": "Okukhanyayo",
-  "portal.dark": "Okumnyama"
+  "portal.dark": "Okumnyama",
+  "portal.pauseMotion": "Misa ukugqwayiza kwangemuva",
+  "portal.playMotion": "Dlala ukugqwayiza kwangemuva"
 }

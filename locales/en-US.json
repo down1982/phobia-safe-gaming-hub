@@ -56,6 +56,8 @@
   "portal.system": "Use system theme",
   "portal.light": "Light",
   "portal.dark": "Dark",
+  "portal.pauseMotion": "Pause background animation",
+  "portal.playMotion": "Play background animation",
   "unity.mod.name": "Phobia-Safe Unity Core",
   "unity.config.general.enabled.desc": "Master toggle for the universal Unity zero-contact filter core.",
   "unity.config.general.language.desc": "Preferred locale code for config descriptions and logs (auto, en-US, or zh-CN).",

@@ -55,5 +55,7 @@
   "portal.theme": "තේමාව",
   "portal.system": "පද්ධති තේමාව භාවිත කරන්න",
   "portal.light": "ආලෝකමත්",
-  "portal.dark": "අඳුරු"
+  "portal.dark": "අඳුරු",
+  "portal.pauseMotion": "පසුබිම් සජීවිකරණය නවත්වන්න",
+  "portal.playMotion": "පසුබිම් සජීවිකරණය වාදනය කරන්න"
 }

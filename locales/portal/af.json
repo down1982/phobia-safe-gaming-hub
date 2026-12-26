@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Gebruik stelseltema",
   "portal.light": "Lig",
-  "portal.dark": "Donker"
+  "portal.dark": "Donker",
+  "portal.pauseMotion": "Laat agtergrondanimasie wag",
+  "portal.playMotion": "Speel agtergrondanimasie af"
 }

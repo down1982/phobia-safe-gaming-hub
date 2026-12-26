@@ -55,5 +55,7 @@
   "portal.theme": "Тақырып",
   "portal.system": "Жүйе тақырыбын қолдану",
   "portal.light": "Ашық",
-  "portal.dark": "Қою"
+  "portal.dark": "Қою",
+  "portal.pauseMotion": "Фон анимациясын кідірту",
+  "portal.playMotion": "Фон анимациясын ойнату"
 }

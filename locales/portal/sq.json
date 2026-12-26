@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Përdor temën e sistemit",
   "portal.light": "E çelët",
-  "portal.dark": "E errët"
+  "portal.dark": "E errët",
+  "portal.pauseMotion": "Ndalo animacionin e sfondit",
+  "portal.playMotion": "Luaj animacionin e sfondit"
 }

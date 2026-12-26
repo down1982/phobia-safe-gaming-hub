@@ -55,5 +55,7 @@
   "portal.theme": "外觀",
   "portal.system": "跟隨系統",
   "portal.light": "淺色",
-  "portal.dark": "深色"
+  "portal.dark": "深色",
+  "portal.pauseMotion": "暫停背景動畫",
+  "portal.playMotion": "播放背景動畫"
 }

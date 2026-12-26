@@ -55,5 +55,7 @@
   "portal.theme": "ערכת נושא",
   "portal.system": "שימוש בערכת המערכת",
   "portal.light": "בהיר",
-  "portal.dark": "כהה"
+  "portal.dark": "כהה",
+  "portal.pauseMotion": "השהיית הנפשת הרקע",
+  "portal.playMotion": "הפעלת הנפשת הרקע"
 }

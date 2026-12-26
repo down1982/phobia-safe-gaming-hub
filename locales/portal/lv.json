@@ -55,5 +55,7 @@
   "portal.theme": "Motīvs",
   "portal.system": "Kā sistēmā",
   "portal.light": "Gaišs",
-  "portal.dark": "Tumšs"
+  "portal.dark": "Tumšs",
+  "portal.pauseMotion": "Pauzēt fona animāciju",
+  "portal.playMotion": "Atskaņot fona animāciju"
 }

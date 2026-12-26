@@ -55,5 +55,7 @@
   "portal.theme": "Загвар",
   "portal.system": "Системийн загвар ашиглах",
   "portal.light": "Цайвар",
-  "portal.dark": "Бараан"
+  "portal.dark": "Бараан",
+  "portal.pauseMotion": "Дэвсгэр хөдөлгөөнийг түр зогсоох",
+  "portal.playMotion": "Дэвсгэр хөдөлгөөнийг тоглуулах"
 }

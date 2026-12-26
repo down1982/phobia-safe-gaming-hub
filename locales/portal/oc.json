@@ -55,5 +55,7 @@
   "portal.theme": "Tèma",
   "portal.system": "Utilizar lo tèma del sistèma",
   "portal.light": "Clar",
-  "portal.dark": "Escur"
+  "portal.dark": "Escur",
+  "portal.pauseMotion": "Metre en pausa l’animacion de fons",
+  "portal.playMotion": "Legir l’animacion de fons"
 }

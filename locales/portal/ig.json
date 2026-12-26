@@ -55,5 +55,7 @@
   "portal.theme": "Isiokwu",
   "portal.system": "Jiri isiokwu sistemụ",
   "portal.light": "Ìhè",
-  "portal.dark": "Ọchịchịrị"
+  "portal.dark": "Ọchịchịrị",
+  "portal.pauseMotion": "Kwụsị mmegharị ndabere nwa oge",
+  "portal.playMotion": "Kpọọ mmegharị ndabere"
 }

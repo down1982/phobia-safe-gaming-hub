@@ -55,5 +55,7 @@
   "portal.theme": "Āhua",
   "portal.system": "Whakamahia te āhua pūnaha",
   "portal.light": "Mārama",
-  "portal.dark": "Pōuri"
+  "portal.dark": "Pōuri",
+  "portal.pauseMotion": "Tatarihia te nekehanga papamuri",
+  "portal.playMotion": "Whakatangihia te nekehanga papamuri"
 }

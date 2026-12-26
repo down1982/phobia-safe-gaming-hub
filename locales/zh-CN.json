@@ -56,6 +56,8 @@
   "portal.system": "跟随系统",
   "portal.light": "浅色",
   "portal.dark": "深色",
+  "portal.pauseMotion": "暂停背景动画",
+  "portal.playMotion": "播放背景动画",
   "unity.mod.name": "Phobia-Safe Unity 通用内核",
   "unity.config.general.enabled.desc": "总开关：启用或禁用通用 Unity 零接触过滤内核。",
   "unity.config.general.language.desc": "配置说明与日志的首选语言代码（auto、en-US 或 zh-CN）。",

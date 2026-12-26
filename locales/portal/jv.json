@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Gunakake tema sistem",
   "portal.light": "Cerah",
-  "portal.dark": "Peteng"
+  "portal.dark": "Peteng",
+  "portal.pauseMotion": "Ngasoake animasi latar",
+  "portal.playMotion": "Puter animasi latar"
 }

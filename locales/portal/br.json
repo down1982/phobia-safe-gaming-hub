@@ -55,5 +55,7 @@
   "portal.theme": "Tem",
   "portal.system": "Implijout tem ar reizhiad",
   "portal.light": "Sklaer",
-  "portal.dark": "Teñval"
+  "portal.dark": "Teñval",
+  "portal.pauseMotion": "Ehanañ fiñv ar foñs",
+  "portal.playMotion": "Lenn fiñv ar foñs"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "Téama",
   "portal.system": "Úsáid téama an chórais",
   "portal.light": "Geal",
-  "portal.dark": "Dorcha"
+  "portal.dark": "Dorcha",
+  "portal.pauseMotion": "Cuir beochan an chúlra ar sos",
+  "portal.playMotion": "Seinn beochan an chúlra"
 }

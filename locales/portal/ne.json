@@ -55,5 +55,7 @@
   "portal.theme": "थिम",
   "portal.system": "प्रणालीको थिम प्रयोग गर्नुहोस्",
   "portal.light": "उज्यालो",
-  "portal.dark": "गाढा"
+  "portal.dark": "गाढा",
+  "portal.pauseMotion": "पृष्ठभूमिको एनिमेसन रोक्नुहोस्",
+  "portal.playMotion": "पृष्ठभूमिको एनिमेसन चलाउनुहोस्"
 }

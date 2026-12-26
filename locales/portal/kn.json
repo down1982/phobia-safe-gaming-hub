@@ -55,5 +55,7 @@
   "portal.theme": "ಥೀಮ್",
   "portal.system": "ಸಿಸ್ಟಮ್ ಥೀಮ್ ಬಳಸಿ",
   "portal.light": "ತಿಳಿ",
-  "portal.dark": "ಗಾಢ"
+  "portal.dark": "ಗಾಢ",
+  "portal.pauseMotion": "ಹಿನ್ನೆಲೆ ಅನಿಮೇಶನ್ ವಿರಾಮಗೊಳಿಸಿ",
+  "portal.playMotion": "ಹಿನ್ನೆಲೆ ಅನಿಮೇಶನ್ ಪ್ಲೇ ಮಾಡಿ"
 }

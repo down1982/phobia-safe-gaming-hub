@@ -55,5 +55,7 @@
   "portal.theme": "ገጽታ",
   "portal.system": "የስርዓቱን ገጽታ ተጠቀም",
   "portal.light": "ብሩህ",
-  "portal.dark": "ጨለማ"
+  "portal.dark": "ጨለማ",
+  "portal.pauseMotion": "የጀርባ እንቅስቃሴን ለጊዜው አቁም",
+  "portal.playMotion": "የጀርባ እንቅስቃሴን አጫውት"
 }

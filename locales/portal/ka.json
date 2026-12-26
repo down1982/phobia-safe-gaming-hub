@@ -55,5 +55,7 @@
   "portal.theme": "თემა",
   "portal.system": "სისტემის თემის გამოყენება",
   "portal.light": "ღია",
-  "portal.dark": "მუქი"
+  "portal.dark": "მუქი",
+  "portal.pauseMotion": "ფონის ანიმაციის შეჩერება",
+  "portal.playMotion": "ფონის ანიმაციის გაშვება"
 }

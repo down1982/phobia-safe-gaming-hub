@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Gamitin ang tema ng system",
   "portal.light": "Maliwanag",
-  "portal.dark": "Madilim"
+  "portal.dark": "Madilim",
+  "portal.pauseMotion": "I-pause ang animation sa background",
+  "portal.playMotion": "I-play ang animation sa background"
 }

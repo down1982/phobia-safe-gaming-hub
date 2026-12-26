@@ -55,5 +55,7 @@
   "portal.theme": "Dingindira",
   "portal.system": "Shandisa dingindira resisitimu",
   "portal.light": "Chiedza",
-  "portal.dark": "Rima"
+  "portal.dark": "Rima",
+  "portal.pauseMotion": "Misa kwechinguva kufamba kwemashure",
+  "portal.playMotion": "Ridza kufamba kwemashure"
 }

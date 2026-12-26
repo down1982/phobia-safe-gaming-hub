@@ -55,5 +55,7 @@
   "portal.theme": "থিম",
   "portal.system": "সিস্টেম থিম ব্যবহার করুন",
   "portal.light": "হালকা",
-  "portal.dark": "গাঢ়"
+  "portal.dark": "গাঢ়",
+  "portal.pauseMotion": "পটভূমির অ্যানিমেশন থামান",
+  "portal.playMotion": "পটভূমির অ্যানিমেশন চালান"
 }

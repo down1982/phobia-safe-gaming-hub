@@ -55,5 +55,7 @@
   "portal.theme": "រូបរាង",
   "portal.system": "ប្រើរូបរាងប្រព័ន្ធ",
   "portal.light": "ភ្លឺ",
-  "portal.dark": "ងងឹត"
+  "portal.dark": "ងងឹត",
+  "portal.pauseMotion": "ផ្អាកចលនាផ្ទៃខាងក្រោយ",
+  "portal.playMotion": "ចាក់ចលនាផ្ទៃខាងក្រោយ"
 }

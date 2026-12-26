@@ -55,5 +55,7 @@
   "portal.theme": "Cuspair",
   "portal.system": "Cleachd cuspair an t-siostaim",
   "portal.light": "Soilleir",
-  "portal.dark": "Dorcha"
+  "portal.dark": "Dorcha",
+  "portal.pauseMotion": "Cuir beòthachadh a’ chùlaibh na stad",
+  "portal.playMotion": "Cluich beòthachadh a’ chùlaibh"
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en-US" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,18 +9,22 @@
   <meta property="og:title" content="Phobia-Safe Hub · Open-source accessibility project">
   <meta property="og:description" content="We build visual filters for different games so players can avoid distressing content.">
   <meta property="og:url" content="https://down1982.github.io/phobia-safe-gaming-hub/">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark light">
   <script>
+    const systemLight = matchMedia('(prefers-color-scheme: light)');
+    const syncPalette = () => document.documentElement.classList.toggle('system-light', systemLight.matches);
+    syncPalette();
+    systemLight.addEventListener('change', syncPalette);
     try {
       const mode = localStorage.getItem('psgh-theme');
-      if (mode === 'dark' || mode === 'light') document.documentElement.dataset.theme = mode;
-    } catch { /* Follow the device when storage is unavailable. */ }
+      if (mode === 'light' || mode === 'system') document.documentElement.dataset.theme = mode;
+    } catch { /* The default dark palette also works without storage. */ }
   </script>
   <link rel="preload" href="./fonts/reading.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="modulepreload" href="./i18n.js">
-  <link rel="modulepreload" href="./horizon.js">
-  <link rel="stylesheet" href="./styles.css?v=20261226b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -5 42 42'%3E%3Crect x='-3' y='-5' width='42' height='42' rx='9' fill='%23fff6eb'/%3E%3Cpath fill='%23b92b55' fill-rule='evenodd' d='M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z'/%3E%3C/svg%3E">
+  <link rel="modulepreload" href="./horizon.js?v=20261226c">
+  <link rel="stylesheet" href="./styles.css?v=20261226c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -5 42 42'%3E%3Crect x='-3' y='-5' width='42' height='42' rx='9' fill='%23080a11'/%3E%3Cpath fill='%23adbeff' fill-rule='evenodd' d='M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z'/%3E%3C/svg%3E">
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -28,6 +32,8 @@
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" stroke-linecap="square" d="M8 6v12m8-12v12"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8z"/></symbol>
     <symbol id="system" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18v3m-5 0h10"/></symbol>
     <symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
     <symbol id="dark" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
@@ -86,10 +92,13 @@
             <button class="request quiet" aria-haspopup="dialog"><span data-t="request"></span><svg><use href="#plus"/></svg></button>
           </div>
         </div>
-        <div class="landscape" aria-hidden="true">
+        <div id="scene" class="landscape" aria-hidden="true">
           <div class="sky"></div>
+          <div class="afterglow"></div>
+          <div class="signal"></div>
           <svg id="horizon" class="visual" xmlns="http://www.w3.org/2000/svg" focusable="false"></svg>
         </div>
+        <button id="motion" hidden data-label="pauseMotion" aria-controls="scene"><svg aria-hidden="true"><use href="#pause"/></svg></button>
       </section>
       <p id="notice" class="wrap" role="status" hidden data-t="fallback"></p>
       <section class="wrap library" id="mods" aria-labelledby="libraryTitle" tabindex="-1">
@@ -170,9 +179,9 @@
       <a href="https://github.com/down1982/open-mod-template" target="_blank" rel="noopener noreferrer"><span data-t="template"></span><svg class="small"><use href="#external"/></svg></a>
     </div>
     <div class="themes" role="group" data-label="theme">
-      <button aria-pressed="true" data-mode="system" data-label="system"><svg><use href="#system"/></svg></button>
+      <button aria-pressed="false" data-mode="system" data-label="system"><svg><use href="#system"/></svg></button>
       <button aria-pressed="false" data-mode="light" data-label="light"><svg><use href="#light"/></svg></button>
-      <button aria-pressed="false" data-mode="dark" data-label="dark"><svg><use href="#dark"/></svg></button>
+      <button aria-pressed="true" data-mode="dark" data-label="dark"><svg><use href="#dark"/></svg></button>
     </div>
   </footer>
   <dialog id="languages" aria-labelledby="languageTitle">
@@ -193,6 +202,6 @@
       <div class="actions"><button type="button" class="close" data-t="cancel"></button><button class="primary" type="submit"><span data-t="submit"></span><svg><use href="#external"/></svg></button></div>
     </form>
   </dialog>
-  <script type="module" src="./app.js?v=20261226b"></script>
+  <script type="module" src="./app.js?v=20261226c"></script>
 </body>
 </html>

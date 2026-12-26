@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Usar el tema del sistema",
   "portal.light": "Claro",
-  "portal.dark": "Oscuro"
+  "portal.dark": "Oscuro",
+  "portal.pauseMotion": "Pausar la animación de fondo",
+  "portal.playMotion": "Reproducir la animación de fondo"
 }

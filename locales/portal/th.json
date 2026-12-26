@@ -55,5 +55,7 @@
   "portal.theme": "ธีม",
   "portal.system": "ตามระบบ",
   "portal.light": "สว่าง",
-  "portal.dark": "มืด"
+  "portal.dark": "มืด",
+  "portal.pauseMotion": "หยุดภาพเคลื่อนไหวพื้นหลังชั่วคราว",
+  "portal.playMotion": "เล่นภาพเคลื่อนไหวพื้นหลัง"
 }

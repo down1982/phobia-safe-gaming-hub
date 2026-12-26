@@ -55,5 +55,7 @@
   "portal.theme": "Téma",
   "portal.system": "Rendszerbeállítás követése",
   "portal.light": "Világos",
-  "portal.dark": "Sötét"
+  "portal.dark": "Sötét",
+  "portal.pauseMotion": "Háttéranimáció szüneteltetése",
+  "portal.playMotion": "Háttéranimáció lejátszása"
 }

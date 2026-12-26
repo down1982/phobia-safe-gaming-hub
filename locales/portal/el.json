@@ -55,5 +55,7 @@
   "portal.theme": "Θέμα",
   "portal.system": "Ρύθμιση συστήματος",
   "portal.light": "Ανοιχτόχρωμο",
-  "portal.dark": "Σκούρο"
+  "portal.dark": "Σκούρο",
+  "portal.pauseMotion": "Παύση κινούμενου φόντου",
+  "portal.playMotion": "Αναπαραγωγή κινούμενου φόντου"
 }

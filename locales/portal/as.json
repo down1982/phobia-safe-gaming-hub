@@ -55,5 +55,7 @@
   "portal.theme": "থীম",
   "portal.system": "চিষ্টেম থীম ব্যৱহাৰ কৰক",
   "portal.light": "পাতল",
-  "portal.dark": "গাঢ়"
+  "portal.dark": "গাঢ়",
+  "portal.pauseMotion": "পটভূমিৰ এনিমেচন থমকাওক",
+  "portal.playMotion": "পটভূমিৰ এনিমেচন চলাওক"
 }

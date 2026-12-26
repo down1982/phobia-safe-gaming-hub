@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Koristi sistemsku temu",
   "portal.light": "Svijetla",
-  "portal.dark": "Tamna"
+  "portal.dark": "Tamna",
+  "portal.pauseMotion": "Pauziraj animaciju pozadine",
+  "portal.playMotion": "Pokreni animaciju pozadine"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "테마",
   "portal.system": "시스템 설정 사용",
   "portal.light": "라이트",
-  "portal.dark": "다크"
+  "portal.dark": "다크",
+  "portal.pauseMotion": "배경 애니메이션 일시정지",
+  "portal.playMotion": "배경 애니메이션 재생"
 }

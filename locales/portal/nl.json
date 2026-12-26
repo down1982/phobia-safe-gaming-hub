@@ -55,5 +55,7 @@
   "portal.theme": "Thema",
   "portal.system": "Systeemthema gebruiken",
   "portal.light": "Licht",
-  "portal.dark": "Donker"
+  "portal.dark": "Donker",
+  "portal.pauseMotion": "Achtergrondanimatie pauzeren",
+  "portal.playMotion": "Achtergrondanimatie afspelen"
 }

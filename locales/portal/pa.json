@@ -55,5 +55,7 @@
   "portal.theme": "ਥੀਮ",
   "portal.system": "ਸਿਸਟਮ ਥੀਮ ਵਰਤੋ",
   "portal.light": "ਹਲਕਾ",
-  "portal.dark": "ਗੂੜ੍ਹਾ"
+  "portal.dark": "ਗੂੜ੍ਹਾ",
+  "portal.pauseMotion": "ਪਿਛੋਕੜ ਐਨੀਮੇਸ਼ਨ ਰੋਕੋ",
+  "portal.playMotion": "ਪਿਛੋਕੜ ਐਨੀਮੇਸ਼ਨ ਚਲਾਓ"
 }

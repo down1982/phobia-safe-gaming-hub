@@ -55,5 +55,7 @@
   "portal.theme": "Mavzu",
   "portal.system": "Tizim mavzusidan foydalanish",
   "portal.light": "Yorug‘",
-  "portal.dark": "Qorong‘i"
+  "portal.dark": "Qorong‘i",
+  "portal.pauseMotion": "Fon animatsiyasini pauza qilish",
+  "portal.playMotion": "Fon animatsiyasini ijro etish"
 }

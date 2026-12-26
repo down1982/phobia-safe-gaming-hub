@@ -55,5 +55,7 @@
   "portal.theme": "Endrika",
   "portal.system": "Araho ny endriky ny rafitra",
   "portal.light": "Mazava",
-  "portal.dark": "Maizina"
+  "portal.dark": "Maizina",
+  "portal.pauseMotion": "Atsaharo vetivety ny sary mihetsika ambadika",
+  "portal.playMotion": "Alefaso ny sary mihetsika ambadika"
 }

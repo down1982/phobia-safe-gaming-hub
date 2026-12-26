@@ -55,5 +55,7 @@
   "portal.theme": "پوسته",
   "portal.system": "استفاده از پوسته سیستم",
   "portal.light": "روشن",
-  "portal.dark": "تیره"
+  "portal.dark": "تیره",
+  "portal.pauseMotion": "توقف پویانمایی پس‌زمینه",
+  "portal.playMotion": "پخش پویانمایی پس‌زمینه"
 }

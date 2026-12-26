@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Uża t-tema tas-sistema",
   "portal.light": "Ċar",
-  "portal.dark": "Skur"
+  "portal.dark": "Skur",
+  "portal.pauseMotion": "Waqqaf l-animazzjoni fl-isfond",
+  "portal.playMotion": "Daqq l-animazzjoni fl-isfond"
 }

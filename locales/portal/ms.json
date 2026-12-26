@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Ikut tetapan sistem",
   "portal.light": "Cerah",
-  "portal.dark": "Gelap"
+  "portal.dark": "Gelap",
+  "portal.pauseMotion": "Jeda animasi latar",
+  "portal.playMotion": "Mainkan animasi latar"
 }

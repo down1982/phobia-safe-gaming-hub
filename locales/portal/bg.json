@@ -55,5 +55,7 @@
   "portal.theme": "Тема",
   "portal.system": "Според системата",
   "portal.light": "Светла",
-  "portal.dark": "Тъмна"
+  "portal.dark": "Тъмна",
+  "portal.pauseMotion": "Постави на пауза анимацията на фона",
+  "portal.playMotion": "Пусни анимацията на фона"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "بڼه",
   "portal.system": "د سیسټم بڼه وکاروئ",
   "portal.light": "روښانه",
-  "portal.dark": "تیاره"
+  "portal.dark": "تیاره",
+  "portal.pauseMotion": "د شالید خوځښت تم کړئ",
+  "portal.playMotion": "د شالید خوځښت وچلوئ"
 }

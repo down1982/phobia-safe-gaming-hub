@@ -55,5 +55,7 @@
   "portal.theme": "Etoso",
   "portal.system": "Uzi sisteman etoson",
   "portal.light": "Hela",
-  "portal.dark": "Malhela"
+  "portal.dark": "Malhela",
+  "portal.pauseMotion": "Paŭzigi la fonan animacion",
+  "portal.playMotion": "Ludi la fonan animacion"
 }

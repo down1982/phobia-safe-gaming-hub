@@ -55,5 +55,7 @@
   "portal.theme": "Teema",
   "portal.system": "Kasuta süsteemi teemat",
   "portal.light": "Hele",
-  "portal.dark": "Tume"
+  "portal.dark": "Tume",
+  "portal.pauseMotion": "Peata tausta animatsioon",
+  "portal.playMotion": "Esita tausta animatsioon"
 }

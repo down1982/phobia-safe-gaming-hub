@@ -55,5 +55,7 @@
   "portal.theme": "Autū",
   "portal.system": "Faaaogā le autū o le faiga",
   "portal.light": "Malamalama",
-  "portal.dark": "Pogisa"
+  "portal.dark": "Pogisa",
+  "portal.pauseMotion": "Taofi mo sina taimi le ata gaoioi i tua",
+  "portal.playMotion": "Ta le ata gaoioi i tua"
 }

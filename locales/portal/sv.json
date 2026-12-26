@@ -55,5 +55,7 @@
   "portal.theme": "Tema",
   "portal.system": "Använd systemtema",
   "portal.light": "Ljust",
-  "portal.dark": "Mörkt"
+  "portal.dark": "Mörkt",
+  "portal.pauseMotion": "Pausa bakgrundsanimationen",
+  "portal.playMotion": "Spela upp bakgrundsanimationen"
 }

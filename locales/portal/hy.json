@@ -55,5 +55,7 @@
   "portal.theme": "Թեմա",
   "portal.system": "Օգտագործել համակարգի թեման",
   "portal.light": "Բաց",
-  "portal.dark": "Մուգ"
+  "portal.dark": "Մուգ",
+  "portal.pauseMotion": "Դադարեցնել ֆոնային անիմացիան",
+  "portal.playMotion": "Միացնել ֆոնային անիմացիան"
 }

@@ -55,5 +55,7 @@
   "portal.theme": "Teema",
   "portal.system": "Käytä järjestelmän teemaa",
   "portal.light": "Vaalea",
-  "portal.dark": "Tumma"
+  "portal.dark": "Tumma",
+  "portal.pauseMotion": "Keskeytä taustaanimaatio",
+  "portal.playMotion": "Toista taustaanimaatio"
 }
