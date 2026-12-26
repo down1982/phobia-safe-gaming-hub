@@ -67,8 +67,7 @@ async function switchLanguage(choice, remember = false) {
   $('#notice').hidden = actual === selected;
   $('#langName').textContent = current.name;
   $('#langButton').title = t('language') + ' · ' + current.name;
-  $('#contribute').href = repo + '/blob/main/CONTRIBUTING' + (actual.startsWith('zh') ? '.zh-CN' : '') + '.md';
-  $('#footerContribute').href = $('#contribute').href;
+  $('#footerContribute').href = repo + '/blob/main/CONTRIBUTING' + (actual.startsWith('zh') ? '.zh-CN' : '') + '.md';
   translate(document);
   $('#langButton').setAttribute('aria-label', $('#langButton').title);
   $('#motion').title = t($('#motion').dataset.label);
@@ -118,6 +117,8 @@ function wireNavigation() {
     if (focus) (show ? menu.querySelector('a') : button).focus({preventScroll:true});
   }
   button.onclick = () => openMenu(!menu.classList.contains('open'), true);
+  // Return focus to the menu button when the dialog closes on narrow screens.
+  $('#navRequest').addEventListener('click', () => openMenu(false, true));
   document.addEventListener('click', event => {
     if (!button.contains(event.target)) openMenu(false);
   });
@@ -356,7 +357,7 @@ async function init() {
     $('#content').hidden = false;
     $('#loading').hidden = true;
     wire();
-    import('./horizon.js?v=20261226c').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
+    import('./horizon.js?v=20261226d').then(({drawHorizon}) => drawHorizon($('#horizon'), $('#motion'), t))
       .catch(() => { /* A CSS sunset stays in place if the illustration is unavailable. */ });
   } catch (error) {
     console.error(error);

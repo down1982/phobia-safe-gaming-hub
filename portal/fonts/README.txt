@@ -16,8 +16,8 @@ Latin display subset with optical size 54 and weights 400 to 600.
 sans.woff2 · HubSans
 Noto Sans SC 2.04, Adobe. See sans-OFL.txt.
 https://github.com/google/fonts/tree/main/ofl/notosanssc
-Weight 550, subset for the dark theme's zh-CN and zh-TW display headings.
-深色主题使用的简繁中文黑体标题子集，字重 550。
+Weight 410, subset for the dark theme's zh-CN and zh-TW display headings.
+深色主题使用的简繁中文黑体标题子集，字重 410。
 
 song.woff2 · HubSong
 Noto Serif SC 2.003, Google Inc. See song-OFL.txt.

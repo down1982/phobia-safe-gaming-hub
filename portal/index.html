@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Phobia-Safe Hub · Open-source accessibility project</title>
-  <meta name="description" content="We build visual filters for different games so players can avoid distressing content.">
+  <meta name="description" content="Open-source mods that filter out distressing visuals in games.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Phobia-Safe Hub · Open-source accessibility project">
-  <meta property="og:description" content="We build visual filters for different games so players can avoid distressing content.">
+  <meta property="og:description" content="Open-source mods that filter out distressing visuals in games.">
   <meta property="og:url" content="https://down1982.github.io/phobia-safe-gaming-hub/">
   <meta name="color-scheme" content="dark light">
   <script>
@@ -22,14 +22,14 @@
   </script>
   <link rel="preload" href="./fonts/reading.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="modulepreload" href="./i18n.js">
-  <link rel="modulepreload" href="./horizon.js?v=20261226c">
-  <link rel="stylesheet" href="./styles.css?v=20261226c">
+  <link rel="modulepreload" href="./horizon.js?v=20261226d">
+  <link rel="stylesheet" href="./styles.css?v=20261226d">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -5 42 42'%3E%3Crect x='-3' y='-5' width='42' height='42' rx='9' fill='%23080a11'/%3E%3Cpath fill='%23adbeff' fill-rule='evenodd' d='M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z'/%3E%3C/svg%3E">
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="logo" viewBox="0 0 36 32"><path fill="currentColor" fill-rule="evenodd" d="M0 32V12h4V8h4V4h4V0h12v4h4v4h4v4h4v20H22v-6h-8v6ZM15 9v5h-5v6h5v5h6v-5h5v-6h-5V9Z"/></symbol>
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
     <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" stroke-linecap="square" d="M8 6v12m8-12v12"/></symbol>
@@ -41,12 +41,8 @@
     <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
-    <symbol id="filter" viewBox="0 0 24 24"><path d="M4 7h4m4 0h8M4 17h8m4 0h4"/>
-      <circle cx="10" cy="7" r="2.3"/>
-      <circle cx="14" cy="17" r="2.3"/></symbol>
     <symbol id="checked" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="m8 12 3 3 5-6"/></symbol>
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
-    <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm-9 5 9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
     <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
   </svg>
@@ -57,11 +53,11 @@
         <div id="navigation">
           <a href="#mods" data-t="library"></a>
           <a href="#engines" data-t="roadmap"></a>
-          <a id="contribute" target="_blank" rel="noopener noreferrer"><span data-t="volunteer"></span><svg class="small"><use href="#external"/></svg></a>
+          <button id="navRequest" class="request" aria-haspopup="dialog" data-t="request"></button>
           <a class="mobile-github" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer"><span data-t="github"></span><svg class="small"><use href="#external"/></svg></a>
         </div>
         <div class="utilities">
-          <button id="langButton" aria-haspopup="dialog" data-label="language"><svg><use href="#globe"/></svg><bdi id="langName"></bdi><svg class="small"><use href="#down"/></svg></button>
+          <button id="langButton" aria-haspopup="dialog" data-label="language"><svg><use href="#globe"/></svg><bdi id="langName"></bdi></button>
           <a class="github" data-label="github" href="https://github.com/down1982/phobia-safe-gaming-hub" target="_blank" rel="noopener noreferrer"><span data-t="github"></span><svg class="small"><use href="#external"/></svg></a>
           <button id="navButton" aria-controls="navigation" aria-expanded="false" data-label="menu"><svg><use href="#menu"/></svg></button>
         </div>
@@ -72,7 +68,7 @@
     <noscript>
       <section class="wrap empty">
         <h1>Play with peace of mind.</h1>
-        <p>We build visual filters for different games so players can avoid distressing content.</p>
+        <p>Open-source mods that filter out distressing visuals in games.</p>
         <div class="links">
           <a href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/README.md">English</a>
           <a href="https://github.com/down1982/phobia-safe-gaming-hub/blob/main/README.zh-CN.md" lang="zh-CN">简体中文</a>
@@ -84,18 +80,13 @@
     <div id="content" hidden>
       <section class="hero" aria-labelledby="headline">
         <div class="wrap copy">
-          <p class="eyebrow" data-t="initiative"></p>
           <h1 id="headline" data-t="headline"></h1>
           <p class="mission" data-t="mission"></p>
-          <div class="actions">
-            <a class="primary" id="browse" href="#mods"><span data-t="browse"></span><svg class="forward"><use href="#arrow"/></svg></a>
-            <button class="request quiet" aria-haspopup="dialog"><span data-t="request"></span><svg><use href="#plus"/></svg></button>
-          </div>
+          <a id="browse" href="#mods"><span data-t="browse"></span><svg><use href="#arrow"/></svg></a>
         </div>
         <div id="scene" class="landscape" aria-hidden="true">
           <div class="sky"></div>
           <div class="afterglow"></div>
-          <div class="signal"></div>
           <svg id="horizon" class="visual" xmlns="http://www.w3.org/2000/svg" focusable="false"></svg>
         </div>
         <button id="motion" hidden data-label="pauseMotion" aria-controls="scene"><svg aria-hidden="true"><use href="#pause"/></svg></button>
@@ -103,13 +94,10 @@
       <p id="notice" class="wrap" role="status" hidden data-t="fallback"></p>
       <section class="wrap library" id="mods" aria-labelledby="libraryTitle" tabindex="-1">
         <div class="toolbar">
-          <div class="intro">
-            <h2 id="libraryTitle" data-t="library"></h2>
-            <p data-t="tagline"></p>
-          </div>
+          <div class="intro"><h2 id="libraryTitle" data-t="library"></h2></div>
           <div class="tools">
             <label class="control search"><svg><use href="#search"/></svg><input id="query" type="search" data-placeholder="search" data-label="search" autocomplete="off" dir="auto"></label>
-            <label class="control categories"><svg><use href="#filter"/></svg><select id="categories" data-label="category"></select><svg class="small"><use href="#down"/></svg></label>
+            <label class="control categories"><select id="categories" data-label="category"></select><svg class="small"><use href="#down"/></svg></label>
           </div>
         </div>
         <div id="results" aria-live="polite"></div>
@@ -145,7 +133,6 @@
   <template id="game">
     <article>
       <div class="mod-row">
-        <span class="badge"><svg><use href="#box"/></svg></span>
         <div class="identity">
           <div class="name"><h3><bdi></bdi></h3><a class="version release" target="_blank" rel="noopener noreferrer" data-label="release"><bdi></bdi></a></div>
           <div class="spec" dir="ltr"><bdi class="platform"></bdi><bdi class="loader-name"></bdi><bdi class="code"></bdi></div>
@@ -202,6 +189,6 @@
       <div class="actions"><button type="button" class="close" data-t="cancel"></button><button class="primary" type="submit"><span data-t="submit"></span><svg><use href="#external"/></svg></button></div>
     </form>
   </dialog>
-  <script type="module" src="./app.js?v=20261226c"></script>
+  <script type="module" src="./app.js?v=20261226d"></script>
 </body>
 </html>

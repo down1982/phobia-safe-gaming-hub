@@ -14,7 +14,9 @@ Unity Mono 已有通用适配器。Unreal Engine 和 Godot 处于规划阶段。
 
 门户提供 104 个语言及地区选项。点击地球图标，可按本地名称、英文名或语言代码搜索。使用 `?lang=ja` 等链接只影响本次访问，手动选择会保存在浏览器中。「跟随浏览器」会清除偏好。缺少译文时使用英语。部分译文由 AI 辅助生成，欢迎母语者校对。
 
-[模组目录](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#mods)和[引擎计划](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#engines)分区展示。网站默认使用深色主题，页脚可选择浅色、深色或跟随系统，浏览器会在本地保存偏好。网站自行托管[标题字体](portal/fonts/)。
+选择「浏览模组」即可搜索[模组目录](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#mods)。导航菜单和页面下方的[申请区](https://down1982.github.io/phobia-safe-gaming-hub/?lang=zh-CN#request)都有「申请适配」入口，贡献指南位于页脚。
+
+网站默认使用深色主题，页脚可选择浅色、深色或跟随系统，浏览器会在本地保存偏好。网站自行托管[标题字体](portal/fonts/)。
 
 点击落日画面角落的按钮可以暂停或继续播放。浏览器会记住手动暂停的选择。画面滚出视野、切到后台标签页或打开对话框时，动画会自动暂停。开启系统「减少动态效果」后画面默认静止，仍可在本次访问中手动播放。
 

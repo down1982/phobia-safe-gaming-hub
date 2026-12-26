@@ -1,15 +1,14 @@
-// Decorative pixel landscape. The hills use normalized ridgelines so that the
-// valley stays open around the sun, even on very narrow and very wide screens.
+// Each profile is a row of height samples from left to right. The open
+// center leaves room for the light and its reflection at any aspect ratio.
 const ridges = [
-  ['far',   [100,117,101,119,108,137,116,149,143,170,185,168,154,160,132,122,132,103,123,104,93]],
-  ['rose',  [94,110,136,127,153,145,162,159,183,188,196,190,174,161,166,149,138,147,116,128,109]],
-  ['blush', [76,107,93,119,135,158,174,178,194,199,209,201,188,176,152,140,141,121,102,116,85]],
-  ['slope', [105,122,152,143,171,181,190,202,213,225,239,217,207,194,187,173,170,147,136,123,127]],
-  ['base',  [132,157,171,190,183,198,209,219,230,246,258,244,228,219,210,191,194,172,158,163,143]],
-  ['shade', [171,184,190,217,213,228,233,254,265,278,290,276,269,249,232,223,219,203,199,176,159]],
+  ['far',   182,[92, 106,122,111,119,131,149,145,156,151,163,173,184,178,171,158,155,144,135,128,136,113,98,112,108]],
+  ['ridge', 192,[117,124,134,146,139,130,137,158,163,177,175,194,201,195,182,171,166,158,172,154,140,133,122,112,91]],
+  ['slope', 206,[91, 99,131,143,145,159,167,181,187,193,196,216,228,215,201,192,183,178,161,158,149,161,151,136,128]],
+  ['base',  226,[121,138,149,173,176,185,181,196,205,224,231,246,249,243,235,217,213,202,193,189,172,164,167,153,133]],
+  ['shade', 258,[162,169,177,186,203,210,213,224,238,250,267,271,280,276,266,259,243,236,225,213,201,187,183,180,158]],
 ];
 
-const height = 256, water = 180;
+const height = 256, water = 182;
 const svgNS = 'http://www.w3.org/2000/svg';
 
 function shape(tag, attrs, parent) {
@@ -21,96 +20,82 @@ function shape(tag, attrs, parent) {
 
 function paint(svg, width) {
   const scene = document.createDocumentFragment();
-  // A consistent sky across theme changes, screen resizing and repeat visits.
   let seed = 1409;
   const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   const center = width / 2;
   const pixel = width < 810 ? 3 : 4;
-  const round = n => Math.round(n / pixel) * pixel;
   const block = (x, y, w, h) => 'M' + x + ' ' + y + 'h' + w + 'v' + h + 'h-' + w + 'z';
   const path = (d, fill, opacity = 1, parent = scene) => shape('path',{d,fill,opacity},parent);
   const defs = shape('defs',{},scene);
-  const dots = shape('pattern',{id:'dots',width:6,height:6,patternUnits:'userSpaceOnUse'},defs);
-  path('M0 0h1.5v1.5H0z M3 3h1.5v1.5H3z','currentColor',.45,dots);
-  const glow = shape('radialGradient',{id:'halo'},defs);
-  shape('stop',{'stop-color':'var(--sun)'},glow);
-  shape('stop',{offset:.46,'stop-color':'var(--halo)','stop-opacity':.48},glow);
-  shape('stop',{offset:1,'stop-color':'var(--halo)','stop-opacity':0},glow);
-  shape('ellipse',{cx:center,cy:155,rx:258,ry:155,fill:'url(#halo)',class:'halo'},scene);
 
-  // Stagger a few paths instead of scheduling a timer for every pixel.
+  // Each band is one path with an independent phase. No per-pixel timers.
   function stagger(d, fill, opacity, name, delay) {
     const band = path(d,fill,opacity);
     band.setAttribute('class',name);
     band.style.setProperty('--delay',-delay + 's');
   }
 
-  // A sparse field of marks derived from the directional cross in the logo.
-  let points = '';
-  const glints = ['', '', ''];
-  for (let i=0;i<Math.floor(width / 4);i++) {
-    const x = Math.floor(random()*width), y = Math.floor(166*Math.sqrt(random()));
-    const size = random() < .9 ? 1.5 : 3;
-    points += block(x,y,size,size);
+  function gradient(id, attrs, stops, radial = false) {
+    const g = shape(radial ? 'radialGradient' : 'linearGradient',{id,...attrs},defs);
+    for (const [offset, color, alpha = 1] of stops) {
+      shape('stop',{offset,'stop-color':'var(--'+color+')','stop-opacity':alpha},g);
+    }
+    return 'url(#'+id+')';
   }
-  const stars = [[.045,45,2],[.15,85,1.5],[.25,20,2],[.29,108,2.5],[.39,59,1.5],
-    [.45,98,1],[.57,39,2],[.655,88,1.5],[.72,64,2.5],[.856,21,1.5],[.91,81,2]];
-  stars.forEach(([u,y,p],i) => {
-    const x = Math.floor(u*width);
-    glints[i%3] += block(x-2*p,y,5*p,p) + block(x,y-2*p,p,5*p);
-  });
-  path(points,'var(--star)',.55);
-  glints.forEach((d,i) => stagger(d,'var(--star)',.7,'glint',i*2.6));
+
+  const halo = gradient('halo',{},[[0,'sun',.74],[.34,'halo',.42],[1,'halo',0]],true);
+  shape('ellipse',{cx:center,cy:168,rx:224,ry:126,fill:halo,class:'halo'},scene);
+
+  const glints = ['', '', ''];
+  for (let i=0;i<Math.floor(width / 26);i++) {
+    const x = Math.floor(random()*width), y = Math.floor(22+random()*132);
+    const size = random() < .86 ? 1.4 : 2;
+    glints[i%3] += block(x,y,size,size);
+  }
+  glints.forEach((d,i) => stagger(d,'var(--star)',.4,'glint',i*2.6));
 
   const sunlight = shape('clipPath',{id:'sunlight'},defs);
-  let slits = block(0,0,width,133);
-  for (let i=0;i<6;i++) slits += block(0,135+8*i,width,7-i);
+  let slits = block(0,0,width,157);
+  for (let i=0;i<5;i++) slits += block(0,158+6*i,width,5-i*.68);
   path(slits,'white',1,sunlight);
-  const disc = shape('linearGradient',{id:'sun',x2:0,y2:1},defs);
-  shape('stop',{'stop-color':'var(--sun)'},disc);
-  shape('stop',{offset:.82,'stop-color':'var(--sunset)'},disc);
-  shape('circle',{cx:center,cy:146,r:57,fill:'url(#sun)',class:'disc','clip-path':'url(#sunlight)'},scene);
+  const disc = gradient('sun',{x2:0,y2:1},[[0,'sun'],[.82,'sunset']]);
+  shape('circle',{cx:center,cy:154,r:40,fill:disc,class:'disc','clip-path':'url(#sunlight)'},scene);
 
-  const lake = shape('linearGradient',{id:'lake'},defs);
-  for (const [offset,color] of [[.26,'lake-edge'],[.5,'lake-core'],[.74,'lake-edge']]) {
-    shape('stop',{offset,'stop-color':'var(--' + color + ')'},lake);
-  }
-  path(block(0,water,width,height-water),'url(#lake)');
+  const lake = gradient('lake',{},[[.28,'lake-edge'],[.5,'lake-core'],[.72,'lake-edge']]);
+  path(block(0,water,width,height-water),lake);
   const light = Array(6).fill(''), ripples = Array(4).fill('');
   for (let y=water;y<height;y+=4) {
     const row = (y-water)/4;
-    const w = Math.round(27 + 74 / (1 + (y-water)*.09) + random()*28);
-    light[row%6] += block(Math.round(center - w/2 + (random()-.5)*32),y,w,random()>.6?3:2);
-    for (let j=0;j<8;j++) {
-      const x = Math.round(center + (random()-.5)*width*.69);
-      ripples[(row+j)%4] += block(x,y,Math.floor(random()*47+6),random()>.6?2:1);
+    const w = Math.round(7 + 58 / (1 + row*.25) + random()*12);
+    light[row%6] += block(Math.round(center - w/2 + (random()-.5)*21),y,w,row<6?2:1.5);
+    for (let j=0;j<5;j++) {
+      const x = Math.round(center + (random()-.5)*width*.5);
+      ripples[(row+j)%4] += block(x,y,Math.floor(random()*32+4),1);
     }
   }
-  ripples.forEach((d,i) => stagger(d,'var(--ripple)',.4,'ripple',i*2));
-  light.forEach((d,i) => stagger(d,'var(--sun)',.81,'reflection',6-i));
+  ripples.forEach((d,i) => stagger(d,'var(--ripple)',.27,'ripple',i*2));
+  light.forEach((d,i) => stagger(d,'var(--sun)',.71,'reflection',6-i));
 
-  // Pixel steps follow the profile of each layer. One path per surface keeps
-  // the drawing compact, without a separate DOM node for every small square.
-  for (const [index,[color,levels]] of ridges.entries()) {
+  // The stepped edges are stationary. A narrow fringe catches light only
+  // where a ridge faces the center, leaving the far edges in shadow.
+  for (const [index,[color,bottom,levels]] of ridges.entries()) {
     const depth = index / (ridges.length-1);
-    const bottom = round(water + depth*depth*86 + index*2);
-    let d = 'M0 ' + bottom, top = '', shadow = '', prev = bottom;
+    const fill = gradient('layer-'+color,{},[[0,'shade'],[.5,color],[1,'shade']]);
+    let d = 'M0 ' + bottom, edge = '', prev = bottom;
     for (let x=0;x<width;x+=pixel) {
       const u = x/width * (levels.length-1), k = Math.floor(u);
       const base = levels[k] + (levels[k+1]-levels[k]) * (u-k);
-      const detail = Math.sin(x*.071+index)*3 + Math.sin(x*.029+index*5)*5 + (random()-.5)*6;
-      const y = Math.min(bottom,round(base + detail * Math.min(1,Math.abs(bottom-base)/14)));
-      if (y !== prev) d += 'H' + x + 'V' + y;
+      const detail = Math.sin(x*.057+index)*2 + Math.sin(x*.032+index*5)*3 + (random()-.5)*3;
+      const y = Math.min(bottom,2*Math.round((base + detail * Math.min(1,Math.abs(bottom-base)/14))/2));
+      if (y !== prev) {
+        d += 'H' + x + 'V' + y;
+        if ((x-center)*(y-prev)<0 && y<bottom) edge += block(x,y,pixel,1);
+      }
       prev = y;
-      if (y>=bottom) continue;
-      if (random()<.5) top += block(x,y,pixel,pixel);
-      if (random()<.25 && y+pixel*3<bottom) shadow += block(x,y+pixel*2,pixel,pixel);
     }
     d += 'H' + width + 'V' + bottom + 'Z';
-    path(d,'var(--' + color + ')');
-    path(d,'url(#dots)',.13 + depth*.25);
-    path(top,'var(--ripple)',.24 - depth*.12);
-    path(shadow,'var(--shade)',.17);
+    path(d,fill);
+    if (depth<1) path(edge,'var(--ripple)',.13*(1-depth));
   }
   svg.setAttribute('viewBox','0 0 ' + width + ' ' + height);
   svg.setAttribute('preserveAspectRatio','none');

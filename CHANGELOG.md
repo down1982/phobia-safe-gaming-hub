@@ -5,6 +5,7 @@
 All notable changes to Phobia-Safe Gaming Hub will be documented in this file.
 
 ## 2026-12-26
+- Simplified the homepage to one main action and a cool silver-blue horizon. Moved game requests to the navigation menu and simplified the mod list and search controls.
 - Made dark mode the default for the project homepage. Added an animated pixel sunset, a localized pause control, reduced motion support, locally served heading fonts and light and system theme options.
 - Gave the library and engine roadmap separate sections, keyboard navigation and direct links. Clarified that a game request is public once submitted on GitHub.
 - Added a picker for 104 locales, browser negotiation, language links, right-to-left layouts and automated translation checks.
